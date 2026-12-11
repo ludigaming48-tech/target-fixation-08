@@ -26,10 +26,10 @@ const LIMB = '#3a2a2c';                 // stick limbs (reference: dark sticks +
 const LIMB_INK = 0.0105;                // limb/hand/foot outline (was 9 mm)
 
 export type Who = 'goldman' | 'woman' | 'man' | 'grandma' | 'youngman' | 'youngwoman' | 'shopper' | 'shopper2' | 'kid' | 'magee' | 'preacher' | 'rancher' | 'cop'
-  | 'nurse' | 'teacher' | 'banker' | 'oldman' | 'paperboy' | 'mechanic' | 'baker' | 'mary' | 'rudi' | 'ratna' | 'pelanggan' | 'montir' | 'kakek' | 'koordinator' | 'penjual' | 'operator' | 'wiryo' | 'dina' | 'kades';
+  | 'nurse' | 'teacher' | 'banker' | 'oldman' | 'paperboy' | 'mechanic' | 'baker' | 'mary' | 'rudi' | 'ratna' | 'pelanggan' | 'montir' | 'kakek' | 'koordinator' | 'penjual' | 'operator' | 'wiryo' | 'dina' | 'kades' | 'bimo' | 'darma' | 'sari';
 export type View = 'front' | 'side' | 'back';
-type HairStyle = 'part' | 'bob' | 'bun' | 'slick' | 'kid' | 'wave';
-type HatKind = 'fedora' | 'cloche' | 'cap' | 'boater';
+type HairStyle = 'part' | 'bob' | 'bun' | 'slick' | 'kid' | 'wave' | 'ponytail';
+type HatKind = 'fedora' | 'cloche' | 'cap' | 'boater' | 'helmet';
 type Outfit = 'suit' | 'vest' | 'overalls' | 'dress' | 'kid';
 export type Look = {
   skin: string; hair: string; hairStyle: HairStyle; hat?: HatKind; hatCol?: string; hatBand?: string;
@@ -71,6 +71,10 @@ export const LOOKS: Record<Who, Look> = {
   wiryo: {skin: '#e8c49a', hair: '#3a3a3a', hairStyle: 'part', hat: 'boater', hatCol: '#d8b83a', hatBand: '#3a7a3a', outfit: 'vest', main: '#3a7a3a', second: '#f4ead6', accent: '#d8b83a', pants: '#5a4632', mustache: true, wide: 1.12, shoe: '#3a2620'},
   dina: {skin: '#f8e6d6', hair: '#1e1612', hairStyle: 'bob', outfit: 'dress', main: '#2a9a8c', second: '#fbf7ee', accent: '#f2c230', scale: 0.64, headK: 1.12, shoe: '#3a2620'},
   kades: {skin: '#eac8a8', hair: '#2a1f1a', hairStyle: 'part', hat: 'cap', hatCol: '#16141a', outfit: 'suit', main: '#7a2a3a', second: '#f4ead6', accent: '#d8b83a', pants: '#2c3449', mustache: true, wide: 1.06, shoe: '#16161c'},
+  // ---- 08_target_fixation pack (lane pisahkan-lane-video): Bimo/Darma/Sari, kostum baru, bukan daur ulang 07/acuan #24 ----
+  bimo: {skin: '#f0d2b6', hair: '#1e1612', hairStyle: 'slick', hat: 'helmet', hatCol: '#f4f4f4', outfit: 'vest', main: '#c0392b', second: '#222222', accent: '#f2c230', pants: '#2c3449', headK: 1.04, shoe: '#2a1d1a'},
+  darma: {skin: '#eac8a8', hair: '#2a1f1a', hairStyle: 'part', hat: 'cap', hatCol: '#f2c230', outfit: 'vest', main: '#f2c230', second: '#fbf7ee', accent: '#c0392b', pants: '#2c3449', mustache: true, headK: 1.06, shoe: '#2a1d1a'},
+  sari: {skin: '#f8e6d6', hair: '#1e1612', hairStyle: 'ponytail', outfit: 'vest', main: '#2a6fb8', second: '#fbf7ee', accent: '#2a6fb8', pants: '#2c3449', scale: 0.92, headK: 1.1, shoe: '#2a1d1a'},
 };
 
 // ---------- SHAPE language per character (see review_shape/SHAPE_GUIDE.md) ----------
@@ -112,6 +116,10 @@ export const SHAPES: Record<Who, Shape> = {   // FACES: all heads are balls now 
   wiryo:    {w: 1.04, h: 0.97, jaw: 0.1, sq: 2.3, sk: 0.02, lean: 0.012, tilt: -0.06},
   dina:     {w: 1.0, h: 1.0, jaw: -0.02, sq: 2.0, sk: -0.02, lean: 0.0, tilt: 0.08},
   kades:    {w: 1.03, h: 0.98, jaw: 0.08, sq: 2.35, sk: 0.0, lean: -0.01, tilt: 0.0},
+  // ---- 08_target_fixation pack (VISUALISASI §2: bimo lonjong 27%, darma kotak 28%, sari bulat 26%) ----
+  bimo:     {w: 1.03, h: 0.98, jaw: 0.09, sq: 2.2, sk: 0.02, lean: 0.01, tilt: -0.06},
+  darma:    {w: 1.04, h: 0.97, jaw: 0.08, sq: 2.35, sk: 0.0, lean: 0.0, tilt: 0.0},
+  sari:     {w: 1.0, h: 1.0, jaw: -0.02, sq: 2.0, sk: -0.02, lean: 0.0, tilt: 0.08},
 };
 type Pt = [number, number];
 /** filled brush stroke along a quadratic curve p0-c-p1 with width w0 -> wm (middle) -> w1 (pointed or blunt ends) */
@@ -544,6 +552,9 @@ function hairFront(g: G, L: Look, rx: number, ry: number) {
   if (st === 'bob' || st === 'wave' || st === 'bun') { brush(g, [rx * 0.22, -ry * 0.82], [-rx * 0.35, -ry * 0.75], [-rx * 0.85, -ry * 0.2], 0.002, 0.008, 0.001, SC); brush(g, [rx * 0.32, -ry * 0.8], [rx * 0.8, -ry * 0.7], [rx * 0.98, -ry * 0.15], 0.002, 0.007, 0.001, SC); }
   if (st === 'wave') { g.lineWidth = 0.007; for (const s of [-1, 1]) { g.beginPath(); g.moveTo(s * rx * 1.05, -ry * 0.1); g.quadraticCurveTo(s * rx * 0.92, ry * 0.05, s * rx * 1.08, ry * 0.2); g.quadraticCurveTo(s * rx * 1.2, ry * 0.32, s * rx * 1.0, ry * 0.45); g.stroke(); } }
   if (st === 'kid') { for (const [x, a] of [[-0.3, -0.5], [0.0, 0], [0.32, 0.5]]) { g.save(); g.translate(rx * x, -ry * 1.04); g.rotate(a); g.beginPath(); g.moveTo(-0.025, 0.02); g.lineTo(0.0, -0.05); g.lineTo(0.025, 0.02); g.closePath(); fillInk(g, col, 0.009); g.restore(); } }
+  if (st === 'ponytail') { // 08 sari: tail on the character's left (screen right in front view) + blue tie
+    brush(g, [rx * 0.95, -ry * 0.35], [rx * 1.25, ry * 0.1], [rx * 1.05, ry * 0.75], 0.02, 0.03, 0.008, col);
+    g.beginPath(); g.arc(rx * 0.98, -ry * 0.28, 0.02, 0, 7); fillInk(g, '#2a6fb8', 0.005); }
 }
 // path-only twin of hairFront (for the cel band + outline)
 function hairFront2(g: G, L: Look, rx: number, ry: number) {
@@ -598,8 +609,16 @@ function hairSideBack(g: G, L: Look, rx: number, ry: number, view: View) {
   };
   g.beginPath(); P(); g.fillStyle = L.hair; g.fill(); dynBand(g, P, 0.03, 0.02, '#c9bccc'); g.beginPath(); P(); inkS(g);   // FACE-AGENT: dynBand()
   g.lineWidth = 0.0055; g.strokeStyle = 'rgba(36,23,38,.5)';
-  if (view === 'back') { brush(g, [rx * 0.05, -ry * 0.75], [-rx * 0.2, -ry * 0.55], [-rx * 0.1, -ry * 0.3], 0.002, 0.008, 0.001, 'rgba(255,255,255,.22)'); return; }   // FACES: parting/whorl highlight
+  if (view === 'back') {
+    brush(g, [rx * 0.05, -ry * 0.75], [-rx * 0.2, -ry * 0.55], [-rx * 0.1, -ry * 0.3], 0.002, 0.008, 0.001, 'rgba(255,255,255,.22)');
+    if (L.hairStyle === 'ponytail') { // 08 sari: tail down the back + blue tie
+      brush(g, [rx * 0.25, -ry * 0.6], [rx * 0.45, ry * 0.1], [rx * 0.3, ry * 0.8], 0.02, 0.032, 0.008, L.hair);
+      g.beginPath(); g.arc(rx * 0.28, -ry * 0.5, 0.02, 0, 7); fillInk(g, '#2a6fb8', 0.005); }
+    return; }   // FACES: parting/whorl highlight
   g.beginPath(); g.moveTo(-rx * 0.2, -ry * 0.8); g.quadraticCurveTo(-rx * 0.7, -ry * 0.6, -rx * 0.8, -ry * 0.1); g.stroke();
+  if (L.hairStyle === 'ponytail') { // side view: tail hangs behind the nape (-x)
+    brush(g, [-rx * 0.85, -ry * 0.3], [-rx * 1.15, ry * 0.15], [-rx * 0.95, ry * 0.7], 0.02, 0.03, 0.008, L.hair);
+    g.beginPath(); g.arc(-rx * 0.88, -ry * 0.24, 0.02, 0, 7); fillInk(g, '#2a6fb8', 0.005); }
 }
 export function headTex(who: Who, view: View): PartTex {
   const L = LOOKS[who], k = L.headK ?? 1, rx = SK.RX * k, ry = SK.RY * k;
@@ -686,6 +705,17 @@ export function hatTex(who: Who, view: View): PartTex | null {
       if (sd) { g.moveTo(rx * 0.2, by + 0.015); g.lineTo(rx * 1.5, by + 0.07); g.quadraticCurveTo(rx * 1.0, by + 0.075, rx * 0.25, by + 0.05); g.closePath(); }
       else { g.moveTo(-rx * 0.8, by + 0.02); g.quadraticCurveTo(0, by - 0.005, rx * 0.8, by + 0.02); g.lineTo(rx * 0.66, by + 0.06); g.quadraticCurveTo(0, by + 0.09, -rx * 0.66, by + 0.06); g.closePath(); }
       fillInk(g, col);
+    } else if (L.hat === 'helmet') {
+      // 08 bimo: white dome over the crown + short peak + chin strap (no brim, no crown pinch)
+      const C = () => { g.moveTo(-rx * 1.08, by + 0.06); g.ellipse(0, by + 0.06, rx * 1.08, ry * 1.02, 0, Math.PI, Math.PI * 2); g.closePath(); };
+      inkUnder(g, C, 0.6);
+      g.beginPath(); C(); g.fillStyle = col; g.fill(); dynBand(g, C, 0.04, 0.02, '#c8bccf');   // FACE-AGENT: dynBand()
+      g.beginPath(); C(); inkS(g);
+      g.beginPath();
+      if (sd) { g.moveTo(rx * 0.2, by + 0.05); g.lineTo(rx * 1.5, by + 0.09); g.quadraticCurveTo(rx * 1.0, by + 0.12, rx * 0.25, by + 0.08); g.closePath(); }
+      else { g.moveTo(-rx * 0.8, by + 0.05); g.quadraticCurveTo(0, by + 0.02, rx * 0.8, by + 0.05); g.lineTo(rx * 0.66, by + 0.09); g.quadraticCurveTo(0, by + 0.12, -rx * 0.66, by + 0.09); g.closePath(); }
+      fillInk(g, col);
+      g.beginPath(); g.moveTo(-rx * 0.95, by + 0.1); g.lineTo(-rx * 0.7, ry * 0.55); g.lineWidth = 0.012; g.strokeStyle = INK; g.stroke();
     }
   });
 }

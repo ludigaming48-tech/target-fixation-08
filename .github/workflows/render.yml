@@ -20,6 +20,12 @@ on:
         required: true
         default: "0-29"
         type: string
+      look:
+        description: "Look mode test (diabaikan pada mode full: full selalu Lite lalu Full)"
+        required: true
+        default: lite
+        type: choice
+        options: [lite, full]
 
 permissions:
   contents: read
@@ -58,7 +64,7 @@ jobs:
         if: inputs.mode == 'test'
         env:
           VIDEO: 08_target_fixation
-          REMOTION_LOOK: lite
+          REMOTION_LOOK: ${{ inputs.look }}
           REMOTION_TMP: ${{ github.workspace }}/code/remotion-tmp
         run: |
           mkdir -p out/frames-test
@@ -76,6 +82,14 @@ jobs:
           npx remotion render src/index.ts Video out/08_target_fixation_v1_lite.mp4 --codec h264 --pixel-format=yuv420p --crf=16 --image-format=png --props=props_sharp.json --concurrency=2
           ls -lh out/08_target_fixation_v1_lite.mp4
           ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate,codec_name -of default=noprint_wrappers=1 out/08_target_fixation_v1_lite.mp4
+      - name: Upload checkpoint (Lite MP4)
+        if: inputs.mode == 'full'
+        uses: actions/upload-artifact@v4
+        with:
+          name: target-fixation-v1-lite-mp4
+          path: code/out/08_target_fixation_v1_lite.mp4
+          retention-days: 14
+          if-no-files-found: error
       - name: Render full MP4 Full (mode tajam)
         if: inputs.mode == 'full'
         env:
@@ -86,6 +100,14 @@ jobs:
           npx remotion render src/index.ts Video out/08_target_fixation_v1_full.mp4 --codec h264 --pixel-format=yuv420p --crf=16 --image-format=png --props=props_sharp.json --concurrency=2
           ls -lh out/08_target_fixation_v1_full.mp4
           ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate,codec_name -of default=noprint_wrappers=1 out/08_target_fixation_v1_full.mp4
+      - name: Upload checkpoint (Full MP4)
+        if: inputs.mode == 'full'
+        uses: actions/upload-artifact@v4
+        with:
+          name: target-fixation-v1-full-mp4
+          path: code/out/08_target_fixation_v1_full.mp4
+          retention-days: 14
+          if-no-files-found: error
       - name: Contact sheets + QA (full saja)
         if: inputs.mode == 'full'
         continue-on-error: true
@@ -99,7 +121,7 @@ jobs:
         if: inputs.mode == 'test'
         uses: actions/upload-artifact@v4
         with:
-          name: target-fixation-test-frames
+          name: target-fixation-test-${{ inputs.look }}-${{ inputs.frames }}
           path: code/out/frames-test
           retention-days: 5
           if-no-files-found: error
