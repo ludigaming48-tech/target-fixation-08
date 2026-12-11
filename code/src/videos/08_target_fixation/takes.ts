@@ -2,7 +2,10 @@
 import {K, type Take, type Kick, type Whip, type Flash, type Props, type Overlay} from '../../engine/camera/takes_api';
 import {T} from '../../engine/core/clock';
 import {SHOT_REAL as R} from './timeline';
-export const PROPS: Props = {diagram: [[7, 1.5, 0.5], 1.5], papan: [[9, 1.3, -2], 0.8], rambu: [[12, 2, -1], 1.2], stang: [[0, 1, 8], 0.8], tiang: [[10, 2.2, -2], 1.0], tunggul: [[10, 0.5, -2], 0.6]};
+// FIX test-run 48681843332: PROPS.tiang r 1.0 -> [1.5, 3.1, 1.5] = ukuran asli tiang (batang 4,4 m + kanopi s.d. y 6,2).
+// r=1.0 membuat solver kamera membingkai kotak 2 m saja: hook FS jadi close-up ekstrem (kanopi memenuhi frame,
+// papan terpotong tepi kiri, caption menabrak papan). Spec JSON sudah diperbaiki sama (factory akan menghasilkan ini).
+export const PROPS: Props = {diagram: [[7, 1.5, 0.5], 1.5], papan: [[9, 1.3, -2], 0.8], rambu: [[12, 2, -1], 1.2], stang: [[0, 1, 8], 0.8], tiang: [[10, 2.2, -2], [1.5, 3.1, 1.5]], tunggul: [[10, 0.5, -2], 0.6]};
 export const TAKES: Take[] = [
   {name: 'hook', why: "hook", keys: [K(R.hook, 'prop:tiang', 'FS', 0, 6, 48, {push: 1.05}), K(T('hook', 'nabrak'), 'bimo', 'MS', 10, 4, 42, {push: 1.05, move: 'arc', lead: 0.3, dur: 0.7})]},
   {name: 'setup', why: "setup", keys: [K(R.setup, 'bimo', 'WS', -15, 4, 40, {push: 0.94}), K(T('setup', 'tiang'), 'sari', 'MS', 10, 4, 42, {push: 1, move: 'arc', lead: 0.3, dur: 0.7})]},

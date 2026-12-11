@@ -199,7 +199,9 @@ export const Ground: React.FC = () => { const m = M(); return (<group>
   <mesh geometry={plane} material={m.concT} rotation={[-Math.PI / 2, 0, 0]} position={[-2, 0.005, 6]} scale={[72, 12, 1]} receiveShadow />
   <mesh geometry={plane} material={m.asph} rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.006, 16.6]} scale={[240, 9.2, 1]} receiveShadow />
   <B m={m.conc} p={[0, 0.06, 12.05]} s={[240, 0.12, 0.3]} shadow={false} />{Array.from({length: 24}, (_, i) => <mesh key={i} geometry={plane} material={m.white} rotation={[-Math.PI / 2, 0, 0]} position={[-60 + i * 5, 0.012, 16.6]} scale={[2.2, 0.14, 1]} />)}
-  {[[-9, -1.5, 1.1], [11, -2, 1.3], [-16, -2.5, 1.2], [31, -1.5, 1.2], [-31, -2, 1.1], [14, -1, 1.0]].map(([x, z, s], i) => <Tree key={i} p={[x, 0, z]} s={s} />)}
+  {/* FIX test-run 48681843332: 2 pohon dipindah menjauhi tiang (10,-2) — pohon (11,-2) berdiri 1 m dari tiang dan
+      menumpuk kanopinya di frame hook; (14,-1) di samping rambu. Posisi baru di rumput timur tikungan, tidak di jalan. */}
+  {[[-9, -1.5, 1.1], [19, -3, 1.3], [-16, -2.5, 1.2], [31, -1.5, 1.2], [-31, -2, 1.1], [24, -2.5, 1.0]].map(([x, z, s], i) => <Tree key={i} p={[x, 0, z]} s={s} />)}
   {[-20, 10, 40].map((x) => <Pole key={x} x={x} />)}<Wires />
 </group>); };
 /** a petrol station: ground + canopy/pumps + shops + warung + bengkel */
