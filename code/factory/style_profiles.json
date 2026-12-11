@@ -1,0 +1,596 @@
+{
+ "hard_cut": {
+  "measured": {
+   "n_references": 6,
+   "edit_style": [
+    "hard-cut"
+   ],
+   "duration_s": {
+    "p10": 53.6,
+    "median": 64.13,
+    "p90": 92.65
+   },
+   "hard_cuts_per_10s": {
+    "p10": 2.83,
+    "median": 3.904,
+    "p90": 4.753
+   },
+   "soft_transitions_per_10s": {
+    "p10": 3.7,
+    "median": 5.05,
+    "p90": 6.3
+   },
+   "shot_len_median_s": {
+    "p10": 1.59,
+    "median": 1.825,
+    "p90": 2.965
+   },
+   "shot_len_mean_s": {
+    "p10": 2.075,
+    "median": 2.46,
+    "p90": 3.425
+   },
+   "camera_window_share_pct": {
+    "push-in": {
+     "p10": 16.55,
+     "median": 21.3,
+     "p90": 29.8
+    },
+    "pull-out": {
+     "p10": 4.35,
+     "median": 8.55,
+     "p90": 18.1
+    },
+    "pan-L": {
+     "p10": 0.45,
+     "median": 1.85,
+     "p90": 5.65
+    },
+    "pan-R": {
+     "p10": 2.95,
+     "median": 5.15,
+     "p90": 7.6
+    },
+    "tilt-up": {
+     "p10": 0.0,
+     "median": 1.65,
+     "p90": 3.6
+    },
+    "tilt-down": {
+     "p10": 0.0,
+     "median": 0.0,
+     "p90": 3.25
+    },
+    "static": {
+     "p10": 0.0,
+     "median": 0.0,
+     "p90": 0.0
+    },
+    "object-motion": {
+     "p10": 14.55,
+     "median": 19.45,
+     "p90": 22.7
+    },
+    "shake": {
+     "p10": 0.0,
+     "median": 0.0,
+     "p90": 2.95
+    },
+    "whip": {
+     "p10": 0.0,
+     "median": 0.0,
+     "p90": 1.25
+    },
+    "cut": {
+     "p10": 25.8,
+     "median": 38.2,
+     "p90": 44.5
+    }
+   },
+   "camera_moving_windows_pct": {
+    "p10": 34.3,
+    "median": 43.65,
+    "p90": 54.05
+   },
+   "caption": {
+    "line_center_y_pct": {
+     "p10": 68.35,
+     "median": 70.15,
+     "p90": 71.5
+    },
+    "letter_height_pct_of_frame": {
+     "p10": 2.11,
+     "median": 2.5,
+     "p90": 2.5
+    },
+    "changes_per_s": {
+     "p10": 1.045,
+     "median": 1.805,
+     "p90": 2.715
+    }
+   },
+   "audio": {
+    "lufs": {
+     "p10": -14.45,
+     "median": -14.05,
+     "p90": -13.93
+    },
+    "onsets_per_min": {
+     "p10": 101.64,
+     "median": 121.0,
+     "p90": 136.3
+    },
+    "floor_db_p10": {
+     "p10": -33.0,
+     "median": -27.95,
+     "p90": -26.4
+    }
+   },
+   "color": {
+    "mean_saturation": {
+     "p10": 0.379,
+     "median": 0.509,
+     "p90": 0.534
+    },
+    "mean_value": {
+     "p10": 0.485,
+     "median": 0.552,
+     "p90": 0.612
+    },
+    "warm_share": {
+     "p10": 0.545,
+     "median": 0.585,
+     "p90": 0.785
+    },
+    "luma_contrast_std": {
+     "p10": 0.202,
+     "median": 0.219,
+     "p90": 0.247
+    }
+   },
+   "references": [
+    "vidssave_com_Kenapa_Ada_Orang_yang_Tiap_Hari_Bayar_Parkir__Padahal_Nggak_Bawa_Motor__720P.mp4",
+    "vidssave_com_Pengawas_SPBU_Ini_Nyolong_Bensin_Tanpa_Nyentuh_Tangki_480P.mp4",
+    "vidssave_com_Why_Did_a_Whole_Town_Dig_Up_One_Farmer_s_Field____480P.mp4",
+    "vidssave_com_Why_Warships_Were_Painted_Like_Zebras_720P.mp4",
+    "videoplayback__1_.mp4",
+    "videoplayback__4_.mp4"
+   ],
+   "note": "ranges are measured on downloaded copies (480p/720p); resolution/sharpness targets for OUR render are fixed by the 1080x1920 rule, not by these copies"
+  },
+  "targets": {
+   "label": "hardcut",
+   "hard_cuts_per_10s": [
+    2.2,
+    6.5
+   ],
+   "soft_per_10s": [
+    0,
+    9
+   ],
+   "push_share": [
+    0.1,
+    0.45
+   ],
+   "moving_share": [
+    0.25,
+    0.75
+   ],
+   "cu_ecu_share_min": 0.2,
+   "fs_ws_share_min": 0.05,
+   "refs": "SPBU, Parkir, Dig-up, Warships, videoplayback 1 & 4"
+  }
+ },
+ "mixed": {
+  "measured": {
+   "n_references": 4,
+   "edit_style": [
+    "mixed"
+   ],
+   "duration_s": {
+    "p10": 57.295,
+    "median": 59.9,
+    "p90": 72.151
+   },
+   "hard_cuts_per_10s": {
+    "p10": 1.139,
+    "median": 1.746,
+    "p90": 2.344
+   },
+   "soft_transitions_per_10s": {
+    "p10": 2.02,
+    "median": 2.6,
+    "p90": 3.18
+   },
+   "shot_len_median_s": {
+    "p10": 2.349,
+    "median": 3.25,
+    "p90": 4.97
+   },
+   "shot_len_mean_s": {
+    "p10": 4.03,
+    "median": 5.41,
+    "p90": 7.763
+   },
+   "camera_window_share_pct": {
+    "push-in": {
+     "p10": 22.93,
+     "median": 34.1,
+     "p90": 41.21
+    },
+    "pull-out": {
+     "p10": 5.8,
+     "median": 12.0,
+     "p90": 22.96
+    },
+    "pan-L": {
+     "p10": 3.48,
+     "median": 4.55,
+     "p90": 5.34
+    },
+    "pan-R": {
+     "p10": 0.78,
+     "median": 4.0,
+     "p90": 8.48
+    },
+    "tilt-up": {
+     "p10": 0.0,
+     "median": 0.65,
+     "p90": 1.58
+    },
+    "tilt-down": {
+     "p10": 0.0,
+     "median": 0.9,
+     "p90": 2.36
+    },
+    "static": {
+     "p10": 0.0,
+     "median": 0.0,
+     "p90": 0.0
+    },
+    "object-motion": {
+     "p10": 17.37,
+     "median": 22.4,
+     "p90": 34.57
+    },
+    "shake": {
+     "p10": 0.0,
+     "median": 0.8,
+     "p90": 3.21
+    },
+    "whip": {
+     "p10": 0.0,
+     "median": 0.0,
+     "p90": 1.12
+    },
+    "cut": {
+     "p10": 10.96,
+     "median": 14.8,
+     "p90": 22.35
+    }
+   },
+   "camera_moving_windows_pct": {
+    "p10": 52.9,
+    "median": 58.2,
+    "p90": 61.47
+   },
+   "caption": {
+    "line_center_y_pct": {
+     "p10": 69.81,
+     "median": 70.3,
+     "p90": 70.51
+    },
+    "letter_height_pct_of_frame": {
+     "p10": 2.078,
+     "median": 2.19,
+     "p90": 2.19
+    },
+    "changes_per_s": {
+     "p10": 0.691,
+     "median": 1.05,
+     "p90": 2.081
+    }
+   },
+   "audio": {
+    "lufs": {
+     "p10": -17.62,
+     "median": -14.1,
+     "p90": -14.02
+    },
+    "onsets_per_min": {
+     "p10": 98.38,
+     "median": 111.1,
+     "p90": 113.5
+    },
+    "floor_db_p10": {
+     "p10": -51.16,
+     "median": -33.0,
+     "p90": -28.2
+    }
+   },
+   "color": {
+    "mean_saturation": {
+     "p10": 0.406,
+     "median": 0.461,
+     "p90": 0.518
+    },
+    "mean_value": {
+     "p10": 0.544,
+     "median": 0.616,
+     "p90": 0.627
+    },
+    "warm_share": {
+     "p10": 0.236,
+     "median": 0.47,
+     "p90": 0.809
+    },
+    "luma_contrast_std": {
+     "p10": 0.178,
+     "median": 0.2,
+     "p90": 0.207
+    }
+   },
+   "references": [
+    "vidssave_com_He_Paid_His_Life_Savings_for_a_Pink_Cell_720P.mp4",
+    "vidssave_com_How_Mine_Salting_Worked_720P.mp4",
+    "Sudah_Panen__Kok_Batang_Padinya_Dipotong_Lagi__-_Jadi_Begini_Clips__854p__h264_.mp4",
+    "videoplayback__2_.mp4"
+   ],
+   "note": "ranges are measured on downloaded copies (480p/720p); resolution/sharpness targets for OUR render are fixed by the 1080x1920 rule, not by these copies"
+  },
+  "targets": {
+   "label": "mixed",
+   "hard_cuts_per_10s": [
+    0.8,
+    3.0
+   ],
+   "soft_per_10s": [
+    0.8,
+    8
+   ],
+   "push_share": [
+    0.15,
+    0.5
+   ],
+   "moving_share": [
+    0.4,
+    0.85
+   ],
+   "cu_ecu_share_min": 0.15,
+   "fs_ws_share_min": 0.08,
+   "refs": "Pink Cell, Mine Salting, Sudah Panen, videoplayback 2"
+  }
+ },
+ "continuous": {
+  "measured": {
+   "n_references": 6,
+   "edit_style": [
+    "continuous-camera"
+   ],
+   "duration_s": {
+    "p10": 61.3,
+    "median": 64.43,
+    "p90": 68.635
+   },
+   "hard_cuts_per_10s": {
+    "p10": 0.077,
+    "median": 0.246,
+    "p90": 0.598
+   },
+   "soft_transitions_per_10s": {
+    "p10": 1.0,
+    "median": 1.5,
+    "p90": 6.15
+   },
+   "shot_len_median_s": {
+    "p10": 8.615,
+    "median": 26.54,
+    "p90": 48.045
+   },
+   "shot_len_mean_s": {
+    "p10": 14.345,
+    "median": 26.055,
+    "p90": 48.045
+   },
+   "camera_window_share_pct": {
+    "push-in": {
+     "p10": 15.65,
+     "median": 22.15,
+     "p90": 39.5
+    },
+    "pull-out": {
+     "p10": 9.6,
+     "median": 18.65,
+     "p90": 25.2
+    },
+    "pan-L": {
+     "p10": 0.0,
+     "median": 5.55,
+     "p90": 10.25
+    },
+    "pan-R": {
+     "p10": 0.0,
+     "median": 2.5,
+     "p90": 11.4
+    },
+    "tilt-up": {
+     "p10": 0.0,
+     "median": 4.0,
+     "p90": 6.55
+    },
+    "tilt-down": {
+     "p10": 0.0,
+     "median": 2.35,
+     "p90": 8.6
+    },
+    "static": {
+     "p10": 0.0,
+     "median": 0.0,
+     "p90": 0.8
+    },
+    "object-motion": {
+     "p10": 18.75,
+     "median": 29.0,
+     "p90": 43.65
+    },
+    "shake": {
+     "p10": 1.6,
+     "median": 4.45,
+     "p90": 10.75
+    },
+    "whip": {
+     "p10": 0.0,
+     "median": 0.0,
+     "p90": 0.0
+    },
+    "cut": {
+     "p10": 0.75,
+     "median": 2.5,
+     "p90": 6.0
+    }
+   },
+   "camera_moving_windows_pct": {
+    "p10": 42.35,
+    "median": 63.75,
+    "p90": 75.8
+   },
+   "caption": {
+    "line_center_y_pct": {
+     "p10": 69.9,
+     "median": 70.5,
+     "p90": 70.7
+    },
+    "letter_height_pct_of_frame": {
+     "p10": 2.03,
+     "median": 2.03,
+     "p90": 2.265
+    },
+    "changes_per_s": {
+     "p10": 0.505,
+     "median": 1.315,
+     "p90": 1.745
+    }
+   },
+   "audio": {
+    "lufs": {
+     "p10": -15.25,
+     "median": -14.15,
+     "p90": -14.1
+    },
+    "onsets_per_min": {
+     "p10": 72.83,
+     "median": 95.1,
+     "p90": 111.7
+    },
+    "floor_db_p10": {
+     "p10": -34.88,
+     "median": -29.1,
+     "p90": -27.94
+    }
+   },
+   "color": {
+    "mean_saturation": {
+     "p10": 0.358,
+     "median": 0.486,
+     "p90": 0.549
+    },
+    "mean_value": {
+     "p10": 0.419,
+     "median": 0.579,
+     "p90": 0.643
+    },
+    "warm_share": {
+     "p10": 0.41,
+     "median": 0.58,
+     "p90": 0.625
+    },
+    "luma_contrast_std": {
+     "p10": 0.179,
+     "median": 0.19,
+     "p90": 0.211
+    }
+   },
+   "references": [
+    "vidssave_com_Levels_of_Pirate_Cannonballs_480P.mp4",
+    "vidssave_com_The_Ancient_Jar_That_Warned_an_Empire_480P.mp4",
+    "vidssave_com_Why_Big_Ships_Have_a_Bulb_on_the_Nose_720P.mp4",
+    "vidssave_com_how_to_make_a_Nepa_hut_720P.mp4",
+    "videoplayback__1___1_.mp4",
+    "videoplayback__3_.mp4"
+   ],
+   "note": "ranges are measured on downloaded copies (480p/720p); resolution/sharpness targets for OUR render are fixed by the 1080x1920 rule, not by these copies"
+  },
+  "targets": {
+   "label": "continuous",
+   "hard_cuts_per_10s": [
+    0,
+    1.2
+   ],
+   "soft_per_10s": [
+    0.8,
+    8
+   ],
+   "push_share": [
+    0.1,
+    0.5
+   ],
+   "moving_share": [
+    0.4,
+    0.9
+   ],
+   "cu_ecu_share_min": 0.1,
+   "fs_ws_share_min": 0.1,
+   "refs": "Pirate, Ancient Jar, Big Ships, Nepa hut, videoplayback 1(1) & 3"
+  }
+ },
+ "_mandatory": {
+  "output": {
+   "width": 1080,
+   "height": 1920,
+   "fps": 30,
+   "codec": "h264",
+   "pix_fmt": "yuv420p",
+   "min_bitrate_kbps": 8000
+  },
+  "hd_strict": true,
+  "caption": {
+   "line_center_y_pct": [
+    66,
+    73
+   ],
+   "letter_height_pct": [
+    1.8,
+    3.3
+   ],
+   "font": "Archivo Black 74px@1080, white, black outline, hard swap, 1-3 words",
+   "highlight_color": "#ffd83a"
+  },
+  "loudness": {
+   "lufs": -14.0,
+   "tolerance": 1.5,
+   "true_peak_max_dbfs": -1.0
+  },
+  "duration_s": [
+   45,
+   70
+  ],
+  "colour": {
+   "mean_saturation": [
+    0.25,
+    0.7
+   ],
+   "mean_value": [
+    0.35,
+    0.78
+   ]
+  },
+  "sharpness": {
+   "edge_fail_below": 0.3,
+   "edge_warn_below": 0.38,
+   "soft_frame_ratio": 0.6,
+   "soft_share_fail_pct": 5,
+   "lapvar_warn_below": 70,
+   "note": "corpus (480p-720p copies): edge ratio median 0.42-0.52 on clean videos; the whip/blur video had 9.4% soft frames, clean ones 1.4-1.7%"
+  }
+ }
+}

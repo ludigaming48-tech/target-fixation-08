@@ -1,0 +1,13 @@
+[hook] Ibu ini menawar sampai penjual buah hampir menangis.
+[lama] Penjualnya sudah dua puluh tahun berjualan.
+[tawar] Semangka dua puluh ribu. Ia menawar sepuluh ribu.
+[tertawa] Penjual tertawa: mana mungkin.
+[pergi] Ia pura-pura pergi. Penjual langsung memanggil.
+[turun] Penjual turun jadi lima belas ribu.
+[lima] Ia menawar lima ribu, sambil mengambil tiga buah.
+[keringat] Penjual berkeringat, kipasnya patah.
+[pasrah] Penjual pasrah. Ia malah menambah: sekalian dua belas buah.
+[antre] Pembeli lain mulai ikut antre menawar.
+[panitia] Ternyata ia panitia lomba tujuh belasan untuk seratus anak.
+[kalkulator] Penjual terdiam, lalu mengambil kalkulator.
+[akhir] Hasilnya, semangka sepuluh ribu dan senyum gratis.

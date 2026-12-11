@@ -1,0 +1,765 @@
+{
+ "id": "04_tawar_semangka",
+ "title": "Ibu yang menawar semangka",
+ "lang": "id",
+ "profile": "id-viral",
+ "style": "komedi",
+ "theme": "pasar",
+ "fiction": true,
+ "claims": [],
+ "world": {
+  "stalls": [
+   {
+    "name": "BUAH PAK JONO"
+   }
+  ]
+ },
+ "props": {
+  "buah": {
+   "at": [
+    -16,
+    1.05,
+    3.2
+   ],
+   "r": 0.55
+  }
+ },
+ "shots": [
+  {
+   "name": "hook",
+   "beat": "hook",
+   "text": "Ibu ini menawar sampai penjual buah hampir *menangis*.",
+   "people": [
+    {
+     "who": "penjual",
+     "at": "pasar.1.s",
+     "act": "slump",
+     "expr": "worried",
+     "gaze": "cam"
+    },
+    {
+     "who": "pelanggan",
+     "at": "pasar.1.C",
+     "act": "point",
+     "expr": "smug",
+     "talk": true
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "penjual",
+      "pelanggan"
+     ],
+     "size": "FS",
+     "az": 0,
+     "el": 5,
+     "fov": 46,
+     "push": 1.05
+    },
+    {
+     "sub": "penjual",
+     "size": "CU",
+     "az": 15,
+     "el": 3,
+     "fov": 32,
+     "at": "word:menangis",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "name": "lama",
+   "beat": "setup",
+   "text": "Penjualnya sudah dua puluh tahun berjualan.",
+   "people": [
+    {
+     "who": "penjual",
+     "at": "pasar.1.s",
+     "acts": [
+      [
+       0,
+       "idle",
+       "proud"
+      ],
+      [
+       40,
+       "present",
+       "proud"
+      ]
+     ]
+    },
+    {
+     "who": "pelanggan",
+     "at": "pasar.1.C",
+     "act": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "cam": [
+    {
+     "sub": "penjual",
+     "size": "CU",
+     "az": -15,
+     "el": 3,
+     "fov": 32
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "name": "tawar",
+   "beat": "setup",
+   "text": "Semangka *dua puluh ribu*. Ia menawar *sepuluh ribu*.",
+   "people": [
+    {
+     "who": "penjual",
+     "at": "pasar.1.s",
+     "act": "talk",
+     "expr": "neutral",
+     "talk": true
+    },
+    {
+     "who": "pelanggan",
+     "at": "pasar.1.C",
+     "act": "talk",
+     "expr": "smug",
+     "talk": true
+    }
+   ],
+   "cam": [
+    {
+     "sub": "penjual",
+     "size": "MCU",
+     "az": 15,
+     "el": 3,
+     "fov": 36,
+     "push": 1.04
+    },
+    {
+     "sub": "pelanggan",
+     "size": "CU",
+     "az": -15,
+     "el": 3,
+     "fov": 32,
+     "at": "word:menawar",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "+0.3",
+     "src": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "word:sepuluh",
+     "src": "pop",
+     "vol": 0.45
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "counter",
+     "text": "Rp20.000",
+     "at": "+0.3",
+     "dur": 1.7,
+     "pos": "mid"
+    },
+    {
+     "kind": "counter",
+     "text": "Rp10.000",
+     "at": "word:sepuluh",
+     "dur": 1.8,
+     "pos": "mid"
+    }
+   ]
+  },
+  {
+   "name": "tertawa",
+   "beat": "setup",
+   "text": "Penjual tertawa: mana mungkin.",
+   "people": [
+    {
+     "who": "penjual",
+     "at": "pasar.1.s",
+     "act": "bounce",
+     "expr": "happy"
+    },
+    {
+     "who": "pelanggan",
+     "at": "pasar.1.C",
+     "act": "idle",
+     "expr": "smug"
+    }
+   ],
+   "cam": [
+    {
+     "sub": "penjual",
+     "size": "MS",
+     "az": 0,
+     "el": 5,
+     "fov": 40
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "name": "pergi",
+   "beat": "eskalasi1",
+   "text": "Ia pura-pura pergi. Penjual langsung memanggil.",
+   "people": [
+    {
+     "who": "pelanggan",
+     "at": "pasar.1.C",
+     "path": [
+      [
+       0,
+       -16,
+       4.4
+      ],
+      [
+       70,
+       -11,
+       6.6
+      ]
+     ],
+     "act": "walk",
+     "expr": "smug"
+    },
+    {
+     "who": "penjual",
+     "at": "pasar.1.s",
+     "act": "point",
+     "expr": "surprised",
+     "talk": true
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "pelanggan",
+      "penjual"
+     ],
+     "size": "FS",
+     "az": -30,
+     "el": 6,
+     "fov": 44,
+     "push": 1.03
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "+0.2",
+     "src": "whoosh",
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "name": "turun",
+   "beat": "eskalasi1",
+   "text": "Penjual turun jadi *lima belas ribu*.",
+   "people": [
+    {
+     "who": "pelanggan",
+     "at": "pasar.1.C",
+     "act": "idle",
+     "expr": "smug"
+    },
+    {
+     "who": "penjual",
+     "at": "pasar.1.s",
+     "act": "shrug",
+     "expr": "worried",
+     "talk": true
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "penjual",
+      "pelanggan"
+     ],
+     "size": "MS",
+     "az": 10,
+     "el": 5,
+     "fov": 42
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "word:lima",
+     "src": "pop",
+     "vol": 0.45
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "counter",
+     "text": "Rp15.000",
+     "at": "word:lima",
+     "dur": 1.6,
+     "pos": "mid"
+    }
+   ]
+  },
+  {
+   "name": "lima",
+   "beat": "eskalasi2",
+   "text": "Ia menawar *lima ribu*, sambil mengambil tiga buah.",
+   "people": [
+    {
+     "who": "pelanggan",
+     "at": "pasar.1.C",
+     "acts": [
+      [
+       0,
+       "talk",
+       "smug"
+      ],
+      [
+       50,
+       "point",
+       "smug"
+      ]
+     ],
+     "talk": true
+    },
+    {
+     "who": "penjual",
+     "at": "pasar.1.s",
+     "act": "slump",
+     "expr": "sad"
+    }
+   ],
+   "cam": [
+    {
+     "sub": "pelanggan",
+     "size": "MCU",
+     "az": -15,
+     "el": 3,
+     "fov": 36
+    },
+    {
+     "sub": "penjual",
+     "size": "CU",
+     "az": 15,
+     "el": 3,
+     "fov": 32,
+     "at": "word:buah",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.7
+    },
+    {
+     "sub": "prop:buah",
+     "size": "ECU",
+     "az": 0,
+     "el": 38,
+     "fov": 30,
+     "at": "word:mengambil",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.6,
+     "ecu": true
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "word:lima",
+     "src": "pop",
+     "vol": 0.45
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "counter",
+     "text": "Rp5.000",
+     "at": "word:lima",
+     "dur": 1.6,
+     "pos": "mid"
+    }
+   ]
+  },
+  {
+   "name": "keringat",
+   "beat": "eskalasi2",
+   "text": "Penjual berkeringat, kipasnya patah.",
+   "people": [
+    {
+     "who": "penjual",
+     "at": "pasar.1.s",
+     "act": "tired",
+     "expr": "worried"
+    },
+    {
+     "who": "pelanggan",
+     "at": "pasar.1.C",
+     "act": "idle",
+     "expr": "smug"
+    }
+   ],
+   "cam": [
+    {
+     "sub": "penjual",
+     "size": "MCU",
+     "az": 0,
+     "el": 3,
+     "fov": 34
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "name": "pasrah",
+   "beat": "eskalasi3",
+   "text": "Penjual pasrah. Ia malah menambah: sekalian *dua belas buah*.",
+   "people": [
+    {
+     "who": "penjual",
+     "at": "pasar.1.s",
+     "act": "slump",
+     "expr": "surprised"
+    },
+    {
+     "who": "pelanggan",
+     "at": "pasar.1.C",
+     "act": "cheer",
+     "expr": "smug"
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "penjual",
+      "pelanggan"
+     ],
+     "size": "MS",
+     "az": -10,
+     "el": 5,
+     "fov": 42
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "word:dua",
+     "src": "hit",
+     "vol": 0.45
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "callout",
+     "text": "12 BUAH!",
+     "at": "word:dua",
+     "dur": 1.8,
+     "pos": "mid"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "kick",
+     "at": "word:pasrah",
+     "a": 1.2,
+     "z": 0.08
+    }
+   ]
+  },
+  {
+   "name": "antre",
+   "beat": "eskalasi3",
+   "text": "Pembeli lain mulai ikut antre menawar.",
+   "people": [
+    {
+     "who": "rudi",
+     "at": "pasar.1.L",
+     "dx": -0.5,
+     "act": "point",
+     "expr": "smug",
+     "talk": true
+    },
+    {
+     "who": "pelanggan",
+     "at": "pasar.1.C",
+     "act": "idle",
+     "expr": "smug"
+    },
+    {
+     "who": "kakek",
+     "at": "pasar.1.R",
+     "act": "talk",
+     "expr": "happy",
+     "talk": true
+    },
+    {
+     "who": "koordinator",
+     "at": "pasar.1.R",
+     "dx": 1.1,
+     "act": "idle",
+     "expr": "tired"
+    },
+    {
+     "who": "penjual",
+     "at": "pasar.1.s",
+     "act": "slump",
+     "expr": "sad"
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "rudi",
+      "pelanggan",
+      "kakek",
+      "koordinator"
+     ],
+     "size": "FS",
+     "az": 0,
+     "el": 6,
+     "fov": 46,
+     "push": 0.93
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "name": "panitia",
+   "beat": "ledakan",
+   "text": "Ternyata ia panitia lomba tujuh belasan untuk *seratus anak*.",
+   "people": [
+    {
+     "who": "pelanggan",
+     "at": "pasar.1.C",
+     "acts": [
+      [
+       0,
+       "idle",
+       "proud"
+      ],
+      [
+       40,
+       "present",
+       "proud"
+      ]
+     ]
+    },
+    {
+     "who": "penjual",
+     "at": "pasar.1.s",
+     "act": "idle",
+     "expr": "surprised"
+    },
+    {
+     "who": "kakek",
+     "at": "pasar.1.R",
+     "act": "idle",
+     "expr": "surprised"
+    }
+   ],
+   "cam": [
+    {
+     "sub": "pelanggan",
+     "size": "MCU",
+     "az": -10,
+     "el": 3,
+     "fov": 36,
+     "push": 0.93
+    },
+    {
+     "sub": [
+      "penjual",
+      "kakek"
+     ],
+     "size": "MS",
+     "az": 10,
+     "el": 5,
+     "fov": 40,
+     "at": "word:seratus",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "word:seratus",
+     "src": "hit",
+     "vol": 0.45
+    }
+   ],
+   "transition": "flash",
+   "overlays": [
+    {
+     "kind": "callout",
+     "text": "100 ANAK",
+     "at": "word:seratus",
+     "dur": 2.0,
+     "pos": "mid"
+    }
+   ]
+  },
+  {
+   "name": "kalkulator",
+   "beat": "ledakan",
+   "text": "Penjual terdiam, lalu mengambil kalkulator.",
+   "people": [
+    {
+     "who": "penjual",
+     "at": "pasar.1.s",
+     "acts": [
+      [
+       0,
+       "idle",
+       "surprised"
+      ],
+      [
+       40,
+       "think",
+       "worried"
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "sub": "penjual",
+     "size": "CU",
+     "az": 15,
+     "el": 3,
+     "fov": 32,
+     "push": 1.07
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "name": "akhir",
+   "beat": "tag",
+   "text": "Hasilnya, semangka sepuluh ribu dan *senyum gratis*.",
+   "people": [
+    {
+     "who": "penjual",
+     "at": "pasar.1.s",
+     "acts": [
+      [
+       0,
+       "idle",
+       "happy"
+      ],
+      [
+       60,
+       "wink",
+       "happy"
+      ]
+     ],
+     "gaze": "cam"
+    },
+    {
+     "who": "pelanggan",
+     "at": "pasar.1.C",
+     "act": "cheer",
+     "expr": "happy"
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "penjual",
+      "pelanggan"
+     ],
+     "size": "MS",
+     "az": 0,
+     "el": 5,
+     "fov": 42
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "word:senyum",
+     "src": "ding",
+     "vol": 0.45
+    }
+   ],
+   "tod": "golden"
+  }
+ ],
+ "look": "hardcut",
+ "hd": {
+  "strict": true
+ },
+ "output": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ }
+}

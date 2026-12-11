@@ -1,0 +1,181 @@
+{
+ "file": "vidssave_com_Why_Did_a_Whole_Town_Dig_Up_One_Farmer_s_Field____480P.mp4",
+ "video": {
+  "width": 480,
+  "height": 854,
+  "fps": 30.0,
+  "duration_s": 47.73,
+  "bitrate_kbps": 895,
+  "has_audio": true,
+  "codec": "h264"
+ },
+ "cuts": {
+  "count": 19,
+  "shot_len_mean_s": 2.39,
+  "median_s": 2.16,
+  "min_s": 0.63,
+  "max_s": 5.13,
+  "cv": 0.56,
+  "under_1s": 3,
+  "1_2s": 5,
+  "2_4s": 8,
+  "4s_plus": 4,
+  "first_5s_cuts": 0,
+  "cuts_per_10s": [
+   2,
+   6,
+   5,
+   3,
+   3
+  ],
+  "soft_events_thr0.1": 34,
+  "visual_change_events_per_10s": 7.1,
+  "edit_style": "hard-cut"
+ },
+ "camera": {
+  "shots_by_class": {
+   "object-motion": 8,
+   "push-in": 9,
+   "pull-out": 2,
+   "pan-R": 1
+  },
+  "seconds_by_class": {
+   "object-motion": 22.4,
+   "push-in": 19.0,
+   "pull-out": 4.5,
+   "pan-R": 2.0
+  },
+  "moving_share_pct": 53.4,
+  "median_push_zoom_per_s": 0.052,
+  "shake_median": 0.018,
+  "flash_frames": 0,
+  "pattern_first_14": [
+   "object-motion",
+   "object-motion",
+   "push-in",
+   "push-in",
+   "object-motion",
+   "push-in",
+   "push-in",
+   "push-in",
+   "pull-out",
+   "push-in",
+   "object-motion",
+   "push-in",
+   "object-motion",
+   "object-motion"
+  ],
+  "window_share_pct": {
+   "cut": 38.3,
+   "object-motion": 21.3,
+   "pan-L": 2.1,
+   "pan-R": 4.3,
+   "pull-out": 4.3,
+   "push-in": 23.4,
+   "shake": 4.3,
+   "tilt-up": 2.1
+  },
+  "moving_windows_pct": 36.2
+ },
+ "sharpness": {
+  "lapvar_native_median": 1537.2,
+  "lapvar_native_p10": 610.1,
+  "lapvar_at_1080w_median": 74.1,
+  "lapvar_at_1080w_p10": 29.8
+ },
+ "color": {
+  "palette": [
+   {
+    "hex": "#74562c",
+    "share": 0.233
+   },
+   {
+    "hex": "#8b7339",
+    "share": 0.142
+   },
+   {
+    "hex": "#4c3f37",
+    "share": 0.14
+   },
+   {
+    "hex": "#669dc4",
+    "share": 0.133
+   },
+   {
+    "hex": "#ced0c9",
+    "share": 0.107
+   },
+   {
+    "hex": "#6f7081",
+    "share": 0.102
+   },
+   {
+    "hex": "#162557",
+    "share": 0.083
+   },
+   {
+    "hex": "#a3ac46",
+    "share": 0.06
+   }
+  ],
+  "mean_saturation": 0.51,
+  "mean_value": 0.556,
+  "luma_contrast_std": 0.204,
+  "warm_share_of_saturated": 0.55,
+  "vignette_corner_to_center": 1.01
+ },
+ "composition_proxy": {
+  "ball_head_detected_pct": 13.3,
+  "head_diameter_pct_width_median": 11.3,
+  "shot_size_share": {
+   "FS": 50.0,
+   "MS": 50.0
+  },
+  "head_center_x_pct_median": 40.4,
+  "head_center_y_pct_median": 40.1,
+  "head_on_third_line_pct": 87.5
+ },
+ "captions": {
+  "present": true,
+  "line_center_y_pct": 72.3,
+  "letter_height_pct_of_frame": 2.5,
+  "frames_with_caption_pct": 82.4,
+  "caption_changes": 64,
+  "changes_per_s_when_on": 1.62,
+  "on_time_s": 39.4,
+  "sample_text": [
+   "‘buried",
+   "Then,",
+   "check.",
+   "screamed,",
+   "shiny",
+   ". gunrise, &",
+   "Shovels,",
+   "farmer, |",
+   "shovels,",
+   "' - 4 they : +"
+  ],
+  "text_rgb": [
+   255,
+   255,
+   255
+  ]
+ },
+ "audio": {
+  "present": true,
+  "lufs": -14.1,
+  "lra_lu": 2.1,
+  "true_peak_dbfs": 0.1,
+  "floor_db_p10": -27.8,
+  "median_db": -15.8,
+  "silence_pct(<-50dB)": 0.2,
+  "onsets_per_min": 112.0,
+  "spectral_centroid_hz": 2344,
+  "voice_band_share": 0.55
+ },
+ "edge": {
+  "edge_ratio_median": 0.507,
+  "edge_ratio_p10": 0.477,
+  "soft_share_pct(<0.6*median)": 2.1
+ }
+}

@@ -1,0 +1,11 @@
+[hook] Dulu, memesan ojek online berarti menelepon dan berdoa.
+[pangkalan] Ojek pangkalan menunggu penumpang, sementara penumpang sibuk mencari ojek.
+[kesal] Nadiem sendiri sering naik ojek dan kesal melihat waktu terbuang.
+[callcenter] Nadiem Makarim lalu membuka call center kecil dengan dua puluh pengemudi.
+[telepon] Pemesan menelepon, operator bilang tunggu sebentar, lalu menghubungi pengemudi satu per satu.
+[lima_belas] Kalau beruntung, ojeknya tiba dalam lima belas menit.
+[aplikasi] Aplikasinya baru meluncur pada Januari 2015.
+[ketuk] Sekarang, cukup satu ketukan di layar ponsel.
+[dua_juta] Pada 2019, mitra pengemudinya sudah lebih dari dua juta.
+[lima_tujuh] Kantor pertama Gojek hanya seluas lima kali tujuh meter.
+[doa] Sekarang tidak ada lagi yang perlu berdoa.

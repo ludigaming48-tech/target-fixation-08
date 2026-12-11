@@ -1,0 +1,187 @@
+{
+ "file": "vidssave_com_He_Paid_His_Life_Savings_for_a_Pink_Cell_720P.mp4",
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration_s": 76.9,
+  "bitrate_kbps": 1088,
+  "has_audio": true,
+  "codec": "h264"
+ },
+ "cuts": {
+  "count": 16,
+  "shot_len_mean_s": 4.52,
+  "median_s": 3.5,
+  "min_s": 0.03,
+  "max_s": 16.7,
+  "cv": 0.95,
+  "under_1s": 4,
+  "1_2s": 2,
+  "2_4s": 3,
+  "4s_plus": 8,
+  "first_5s_cuts": 1,
+  "cuts_per_10s": [
+   2,
+   2,
+   3,
+   4,
+   2,
+   2,
+   1,
+   0
+  ],
+  "soft_events_thr0.1": 22,
+  "visual_change_events_per_10s": 2.9,
+  "edit_style": "mixed"
+ },
+ "camera": {
+  "shots_by_class": {
+   "pan-L": 1,
+   "push-in": 8,
+   "object-motion": 4,
+   "flash-cut": 3,
+   "tilt-down": 1
+  },
+  "seconds_by_class": {
+   "pan-L": 3.5,
+   "push-in": 26.3,
+   "object-motion": 38.4,
+   "flash-cut": 0.4,
+   "tilt-down": 8.3
+  },
+  "moving_share_pct": 49.5,
+  "median_push_zoom_per_s": 0.08,
+  "shake_median": 0.014,
+  "flash_frames": 1,
+  "pattern_first_14": [
+   "pan-L",
+   "push-in",
+   "push-in",
+   "push-in",
+   "object-motion",
+   "object-motion",
+   "push-in",
+   "push-in",
+   "flash-cut",
+   "flash-cut",
+   "flash-cut",
+   "tilt-down",
+   "push-in",
+   "push-in"
+  ],
+  "window_share_pct": {
+   "cut": 17.1,
+   "object-motion": 17.1,
+   "pan-L": 3.9,
+   "pan-R": 2.6,
+   "pull-out": 7.9,
+   "push-in": 43.4,
+   "shake": 3.9,
+   "tilt-down": 2.6,
+   "tilt-up": 1.3
+  },
+  "moving_windows_pct": 61.8
+ },
+ "sharpness": {
+  "lapvar_native_median": 391.0,
+  "lapvar_native_p10": 159.2,
+  "lapvar_at_1080w_median": 64.5,
+  "lapvar_at_1080w_p10": 26.7
+ },
+ "color": {
+  "palette": [
+   {
+    "hex": "#59525a",
+    "share": 0.187
+   },
+   {
+    "hex": "#777b87",
+    "share": 0.176
+   },
+   {
+    "hex": "#362a53",
+    "share": 0.139
+   },
+   {
+    "hex": "#b0a8ae",
+    "share": 0.129
+   },
+   {
+    "hex": "#e95a97",
+    "share": 0.123
+   },
+   {
+    "hex": "#ebe3dc",
+    "share": 0.1
+   },
+   {
+    "hex": "#a93e6d",
+    "share": 0.098
+   },
+   {
+    "hex": "#c96d35",
+    "share": 0.047
+   }
+  ],
+  "mean_saturation": 0.389,
+  "mean_value": 0.628,
+  "luma_contrast_std": 0.198,
+  "warm_share_of_saturated": 0.48,
+  "vignette_corner_to_center": 0.83
+ },
+ "composition_proxy": {
+  "ball_head_detected_pct": 1.0,
+  "head_diameter_pct_width_median": 16.0,
+  "shot_size_share": {
+   "FS": 50.0,
+   "MCU": 50.0
+  },
+  "head_center_x_pct_median": 67.1,
+  "head_center_y_pct_median": 25.6,
+  "head_on_third_line_pct": 50.0
+ },
+ "captions": {
+  "present": true,
+  "line_center_y_pct": 69.6,
+  "letter_height_pct_of_frame": 2.19,
+  "frames_with_caption_pct": 98.7,
+  "caption_changes": 182,
+  "changes_per_s_when_on": 2.39,
+  "on_time_s": 76.0,
+  "sample_text": [
+   "_ _ WARDEN HIS ) .",
+   "TO PAINT",
+   "7 POCKETS THE",
+   "| eras a",
+   "THREE -",
+   "FROMTHAT ~~",
+   "His | WALL.",
+   ". soar AS",
+   "MONTHS GO",
+   ": CALMEST MAN"
+  ],
+  "text_rgb": [
+   253,
+   248,
+   245
+  ]
+ },
+ "audio": {
+  "present": true,
+  "lufs": -14.0,
+  "lra_lu": 5.3,
+  "true_peak_dbfs": -0.9,
+  "floor_db_p10": -33.0,
+  "median_db": -19.3,
+  "silence_pct(<-50dB)": 0.7,
+  "onsets_per_min": 95.2,
+  "spectral_centroid_hz": 1337,
+  "voice_band_share": 0.58
+ },
+ "edge": {
+  "edge_ratio_median": 0.387,
+  "edge_ratio_p10": 0.249,
+  "soft_share_pct(<0.6*median)": 6.5
+ }
+}

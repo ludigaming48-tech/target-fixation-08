@@ -1,0 +1,190 @@
+{
+ "file": "vidssave_com_Kenapa_Ada_Orang_yang_Tiap_Hari_Bayar_Parkir__Padahal_Nggak_Bawa_Motor__720P.mp4",
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration_s": 116.53,
+  "bitrate_kbps": 1159,
+  "has_audio": true,
+  "codec": "h264"
+ },
+ "cuts": {
+  "count": 30,
+  "shot_len_mean_s": 3.76,
+  "median_s": 3.77,
+  "min_s": 0.8,
+  "max_s": 8.16,
+  "cv": 0.51,
+  "under_1s": 1,
+  "1_2s": 6,
+  "2_4s": 9,
+  "4s_plus": 15,
+  "first_5s_cuts": 0,
+  "cuts_per_10s": [
+   1,
+   3,
+   2,
+   2,
+   4,
+   3,
+   2,
+   5,
+   3,
+   3,
+   2,
+   0
+  ],
+  "soft_events_thr0.1": 33,
+  "visual_change_events_per_10s": 2.8,
+  "edit_style": "hard-cut"
+ },
+ "camera": {
+  "shots_by_class": {
+   "object-motion": 8,
+   "push-in": 19,
+   "pull-out": 2,
+   "pan-R": 2
+  },
+  "seconds_by_class": {
+   "object-motion": 32.0,
+   "push-in": 65.7,
+   "pull-out": 10.6,
+   "pan-R": 8.4
+  },
+  "moving_share_pct": 72.7,
+  "median_push_zoom_per_s": 0.083,
+  "shake_median": 0.007,
+  "flash_frames": 0,
+  "pattern_first_14": [
+   "object-motion",
+   "push-in",
+   "object-motion",
+   "push-in",
+   "object-motion",
+   "push-in",
+   "push-in",
+   "push-in",
+   "pull-out",
+   "push-in",
+   "push-in",
+   "push-in",
+   "push-in",
+   "object-motion"
+  ],
+  "window_share_pct": {
+   "cut": 25.0,
+   "object-motion": 21.6,
+   "pan-L": 0.9,
+   "pan-R": 5.2,
+   "pull-out": 5.2,
+   "push-in": 36.2,
+   "tilt-down": 3.4,
+   "tilt-up": 1.7,
+   "whip": 0.9
+  },
+  "moving_windows_pct": 53.4
+ },
+ "sharpness": {
+  "lapvar_native_median": 1013.3,
+  "lapvar_native_p10": 403.6,
+  "lapvar_at_1080w_median": 166.4,
+  "lapvar_at_1080w_p10": 66.8
+ },
+ "color": {
+  "palette": [
+   {
+    "hex": "#6b6e78",
+    "share": 0.179
+   },
+   {
+    "hex": "#e0d6c0",
+    "share": 0.176
+   },
+   {
+    "hex": "#e59a32",
+    "share": 0.148
+   },
+   {
+    "hex": "#1b151d",
+    "share": 0.124
+   },
+   {
+    "hex": "#d86223",
+    "share": 0.118
+   },
+   {
+    "hex": "#433430",
+    "share": 0.113
+   },
+   {
+    "hex": "#883b18",
+    "share": 0.076
+   },
+   {
+    "hex": "#aba494",
+    "share": 0.066
+   }
+  ],
+  "mean_saturation": 0.508,
+  "mean_value": 0.621,
+  "luma_contrast_std": 0.242,
+  "warm_share_of_saturated": 0.71,
+  "vignette_corner_to_center": 0.74
+ },
+ "composition_proxy": {
+  "ball_head_detected_pct": 15.1,
+  "head_diameter_pct_width_median": 36.0,
+  "shot_size_share": {
+   "CU": 54.5,
+   "FS": 6.8,
+   "MCU": 38.6
+  },
+  "head_center_x_pct_median": 48.4,
+  "head_center_y_pct_median": 38.7,
+  "head_on_third_line_pct": 93.2
+ },
+ "captions": {
+  "present": true,
+  "line_center_y_pct": 70.1,
+  "letter_height_pct_of_frame": 2.5,
+  "frames_with_caption_pct": 60.5,
+  "caption_changes": 97,
+  "changes_per_s_when_on": 1.37,
+  "on_time_s": 70.6,
+  "sample_text": [
+   "bapak | a",
+   "padahal",
+   "kaki",
+   "~ fogak YY O&",
+   "te Jf veai\\ ;",
+   "f binguns— -_ -~ |",
+   ": diusir",
+   "sehari",
+   "sebelah . -",
+   "ngakak"
+  ],
+  "text_rgb": [
+   253,
+   253,
+   252
+  ]
+ },
+ "audio": {
+  "present": true,
+  "lufs": -14.6,
+  "lra_lu": 1.9,
+  "true_peak_dbfs": -1.5,
+  "floor_db_p10": -35.1,
+  "median_db": -16.9,
+  "silence_pct(<-50dB)": 0.2,
+  "onsets_per_min": 139.0,
+  "spectral_centroid_hz": 1834,
+  "voice_band_share": 0.52
+ },
+ "edge": {
+  "edge_ratio_median": 0.498,
+  "edge_ratio_p10": 0.387,
+  "soft_share_pct(<0.6*median)": 1.7
+ }
+}

@@ -1,0 +1,817 @@
+{
+ "id": "02_ojol_telat",
+ "title": "Ojol yang selalu telat",
+ "lang": "id",
+ "profile": "id-viral",
+ "theme": "kampung",
+ "fiction": true,
+ "claims": [],
+ "world": {
+  "warung": "WARUNG BU RATNA",
+  "bengkel": "BENGKEL JAYA ABADI",
+  "bengkelBg": "#2a5f9a"
+ },
+ "props": {
+  "gauge": {
+   "at": [
+    19,
+    0.97,
+    4.6
+   ],
+   "r": 0.14
+  }
+ },
+ "shots": [
+  {
+   "name": "hook",
+   "text": "Rating ojol ini *jeblok* tiap hari, tapi tidak ada yang tega memecatnya.",
+   "why": "hero on his scooter",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "park",
+     "at": "road.A",
+     "ry": "S",
+     "col": "cyan",
+     "box": "orange"
+    }
+   ],
+   "people": [
+    {
+     "who": "rudi",
+     "rider": "a",
+     "expr": "happy",
+     "gaze": "cam"
+    }
+   ],
+   "cam": [
+    {
+     "sub": "rudi",
+     "size": "FS",
+     "az": -25,
+     "el": 4,
+     "fov": 46,
+     "push": 1.06
+    },
+    {
+     "sub": "rudi",
+     "size": "CU",
+     "az": 15,
+     "el": 3,
+     "fov": 32,
+     "at": "word:tega",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.7
+    }
+   ],
+   "beat": "hook"
+  },
+  {
+   "name": "warung",
+   "text": "Namanya Rudi. Pesanannya selalu telat *dua puluh menit*.",
+   "people": [
+    {
+     "who": "pelanggan",
+     "at": "warung.R",
+     "acts": [
+      [
+       0,
+       "talk",
+       "angry"
+      ],
+      [
+       60,
+       "point",
+       "angry"
+      ]
+     ],
+     "talk": true
+    },
+    {
+     "who": "koordinator",
+     "at": "warung.L",
+     "act": "slump",
+     "expr": "tired"
+    },
+    {
+     "who": "ratna",
+     "at": "warung.back",
+     "act": "idle",
+     "expr": "worried"
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "pelanggan",
+      "koordinator"
+     ],
+     "size": "MS",
+     "az": 10,
+     "el": 5,
+     "fov": 42
+    }
+   ],
+   "beat": "tokoh",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "word:dua",
+     "src": "pop",
+     "vol": 0.45
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "counter",
+     "text": "20 MENIT",
+     "at": "word:dua",
+     "dur": 2.0,
+     "pos": "mid",
+     "sub": "SELALU TELAT"
+    }
+   ]
+  },
+  {
+   "name": "complain",
+   "text": "Pelanggan marah, dan koordinator pangkalan sampai pusing.",
+   "people": [
+    {
+     "who": "pelanggan",
+     "at": "warung.R",
+     "act": "point",
+     "expr": "angry",
+     "talk": true
+    },
+    {
+     "who": "koordinator",
+     "at": "warung.L",
+     "act": "tired",
+     "expr": "tired"
+    },
+    {
+     "who": "ratna",
+     "at": "warung.back",
+     "acts": [
+      [
+       0,
+       "idle",
+       "worried"
+      ],
+      [
+       50,
+       "shrug",
+       "worried"
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "sub": "pelanggan",
+     "size": "MCU",
+     "az": -15,
+     "el": 3,
+     "fov": 38,
+     "push": 1.05
+    },
+    {
+     "sub": "koordinator",
+     "size": "CU",
+     "az": 20,
+     "el": 3,
+     "fov": 32,
+     "at": "word:koordinator",
+     "lead": 0.3,
+     "dur": 0.7
+    }
+   ],
+   "beat": "keluhan",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "name": "bengkel",
+   "text": "Rudi servis motornya. Kata montir, mesinnya sehat.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "park",
+     "at": "bengkel.park",
+     "ry": "N",
+     "col": "cyan",
+     "box": "orange",
+     "fuel": 0.9
+    }
+   ],
+   "people": [
+    {
+     "who": "montir",
+     "at": "bengkel.back",
+     "act": "talk",
+     "expr": "neutral",
+     "talk": true
+    },
+    {
+     "who": "rudi",
+     "at": "bengkel.cust",
+     "acts": [
+      [
+       0,
+       "idle",
+       "happy"
+      ],
+      [
+       60,
+       "wave",
+       "happy"
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "montir",
+      "rudi"
+     ],
+     "size": "MS",
+     "az": 0,
+     "el": 5,
+     "fov": 42
+    }
+   ],
+   "beat": "usaha",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "name": "gauge",
+   "text": "Bensinnya pun penuh.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "park",
+     "at": "bengkel.park",
+     "ry": "N",
+     "col": "cyan",
+     "box": "orange",
+     "fuel": [
+      0.45,
+      0.95,
+      45
+     ]
+    }
+   ],
+   "people": [
+    {
+     "who": "montir",
+     "at": "bengkel.back",
+     "act": "talk",
+     "expr": "neutral",
+     "talk": true
+    },
+    {
+     "who": "rudi",
+     "at": "bengkel.cust",
+     "acts": [
+      [
+       0,
+       "idle",
+       "happy"
+      ],
+      [
+       60,
+       "wave",
+       "happy"
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "sub": "prop:gauge",
+     "size": "CU",
+     "az": 0,
+     "el": 48,
+     "fov": 34,
+     "push": 1.08,
+     "ecu": true
+    }
+   ],
+   "beat": "usaha",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "name": "decide",
+   "text": "Akhirnya koordinator memutuskan membuntuti Rudi.",
+   "people": [
+    {
+     "who": "koordinator",
+     "at": [
+      -24.6,
+      3.5
+     ],
+     "acts": [
+      [
+       0,
+       "idle",
+       "tired"
+      ],
+      [
+       30,
+       "point",
+       "proud"
+      ]
+     ],
+     "gaze": "cam"
+    },
+    {
+     "who": "ratna",
+     "at": [
+      -23.2,
+      3.2
+     ],
+     "act": "idle",
+     "expr": "surprised"
+    }
+   ],
+   "cam": [
+    {
+     "sub": "koordinator",
+     "size": "MCU",
+     "az": -20,
+     "el": 3,
+     "fov": 38
+    }
+   ],
+   "beat": "usaha",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "name": "follow",
+   "text": "Rudi melaju kencang, lalu mendadak berhenti.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "ride",
+     "path": [
+      [
+       0,
+       -14,
+       14.6
+      ],
+      [
+       96,
+       4,
+       14.6
+      ]
+     ],
+     "col": "cyan",
+     "box": "orange"
+    },
+    {
+     "id": "b",
+     "kind": "ride",
+     "path": [
+      [
+       0,
+       -19,
+       14.6
+      ],
+      [
+       96,
+       -1,
+       14.6
+      ]
+     ],
+     "col": "rust"
+    }
+   ],
+   "people": [
+    {
+     "who": "rudi",
+     "rider": "a",
+     "expr": "happy"
+    },
+    {
+     "who": "koordinator",
+     "rider": "b",
+     "expr": "worried"
+    }
+   ],
+   "cam": [
+    {
+     "sub": "rudi",
+     "size": "FS",
+     "az": -60,
+     "el": 6,
+     "fov": 44
+    }
+   ],
+   "beat": "usaha",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "name": "stop",
+   "text": "Seorang kakek kesulitan menyeberang. Rudi menuntunnya pelan-pelan.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "park",
+     "at": [
+      8,
+      13.4
+     ],
+     "ry": "E",
+     "col": "cyan",
+     "box": "orange"
+    },
+    {
+     "id": "b",
+     "kind": "park",
+     "at": [
+      -2,
+      13.2
+     ],
+     "ry": "E",
+     "col": "rust"
+    }
+   ],
+   "people": [
+    {
+     "who": "kakek",
+     "path": [
+      [
+       0,
+       5.3,
+       12.6
+      ],
+      [
+       125,
+       5.3,
+       19.6
+      ]
+     ],
+     "act": "tiredWalk",
+     "expr": "worried"
+    },
+    {
+     "who": "rudi",
+     "path": [
+      [
+       0,
+       5.95,
+       12.6
+      ],
+      [
+       125,
+       5.95,
+       19.6
+      ]
+     ],
+     "act": "walk",
+     "expr": "happy"
+    },
+    {
+     "who": "koordinator",
+     "rider": "b",
+     "expr": "surprised"
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "rudi",
+      "kakek"
+     ],
+     "size": "FS",
+     "az": -35,
+     "el": 6,
+     "fov": 44,
+     "push": 0.93
+    }
+   ],
+   "beat": "kejutan",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "name": "push",
+   "text": "Lalu motor Bu Ratna mogok. Rudi ikut mendorong.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "ride",
+     "path": [
+      [
+       0,
+       -3,
+       15.5
+      ],
+      [
+       120,
+       3,
+       15.5
+      ]
+     ],
+     "col": "orange",
+     "fuel": 0.05
+    }
+   ],
+   "people": [
+    {
+     "who": "rudi",
+     "follow": {
+      "car": "a",
+      "dx": -0.95,
+      "dz": -0.2
+     },
+     "act": "push",
+     "expr": "happy",
+     "dir": 1
+    },
+    {
+     "who": "ratna",
+     "follow": {
+      "car": "a",
+      "dx": -1.45,
+      "dz": 0.4
+     },
+     "act": "push",
+     "expr": "tired",
+     "dir": 1
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "rudi",
+      "ratna"
+     ],
+     "size": "FS",
+     "az": 25,
+     "el": 5,
+     "fov": 44
+    }
+   ],
+   "beat": "kejutan",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "name": "arrive",
+   "text": "Rudi tiba terlambat, dan pelanggan sudah siap marah.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "park",
+     "at": "road.B",
+     "ry": "W",
+     "col": "cyan",
+     "box": "orange"
+    }
+   ],
+   "people": [
+    {
+     "who": "pelanggan",
+     "at": "road.kerbL",
+     "act": "point",
+     "expr": "angry",
+     "talk": true
+    },
+    {
+     "who": "rudi",
+     "at": "road.kerb0",
+     "act": "idle",
+     "expr": "worried"
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "rudi",
+      "pelanggan"
+     ],
+     "size": "MS",
+     "az": 0,
+     "el": 5,
+     "fov": 42
+    }
+   ],
+   "beat": "kejutan",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "name": "twist",
+   "text": "Tapi kakek tadi ternyata *ayahnya*, dan ia berterima kasih.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "park",
+     "at": "road.B",
+     "ry": "W",
+     "col": "cyan",
+     "box": "orange"
+    }
+   ],
+   "people": [
+    {
+     "who": "pelanggan",
+     "at": "road.kerbL",
+     "acts": [
+      [
+       0,
+       "idle",
+       "surprised"
+      ],
+      [
+       45,
+       "shrug",
+       "happy"
+      ]
+     ]
+    },
+    {
+     "who": "rudi",
+     "at": "road.kerb0",
+     "act": "idle",
+     "expr": "surprised"
+    },
+    {
+     "who": "kakek",
+     "path": [
+      [
+       0,
+       4,
+       12.9
+      ],
+      [
+       40,
+       1.2,
+       12.9
+      ]
+     ],
+     "acts": [
+      [
+       0,
+       "tiredWalk",
+       "happy"
+      ],
+      [
+       40,
+       "present",
+       "happy"
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "kakek",
+      "pelanggan"
+     ],
+     "size": "MS",
+     "az": -10,
+     "el": 5,
+     "fov": 40,
+     "push": 0.93
+    }
+   ],
+   "beat": "penjelasan",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ],
+   "fx": [
+    {
+     "kind": "kick",
+     "at": "word:ayahnya",
+     "a": 1,
+     "z": 0.07
+    }
+   ],
+   "transition": "flash"
+  },
+  {
+   "name": "end",
+   "text": "Rating naik jadi *lima*, tapi besoknya Rudi tetap telat.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "park",
+     "at": "road.C",
+     "ry": "S",
+     "col": "cyan",
+     "box": "orange"
+    }
+   ],
+   "people": [
+    {
+     "who": "rudi",
+     "rider": "a",
+     "acts": [
+      [
+       0,
+       "idle",
+       "happy"
+      ],
+      [
+       70,
+       "wink",
+       "smug"
+      ]
+     ],
+     "gaze": "cam"
+    }
+   ],
+   "cam": [
+    {
+     "sub": "rudi",
+     "size": "CU",
+     "az": 10,
+     "el": 3,
+     "fov": 32,
+     "push": 1.06
+    }
+   ],
+   "beat": "penutup",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "word:lima",
+     "src": "ding",
+     "vol": 0.4
+    }
+   ],
+   "tod": "golden"
+  }
+ ],
+ "style": "hangat",
+ "look": "hardcut",
+ "hd": {
+  "strict": true
+ },
+ "output": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ }
+}

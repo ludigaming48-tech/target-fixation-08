@@ -1,0 +1,167 @@
+{
+ "file": "vidssave_com_The_Ancient_Jar_That_Warned_an_Empire_480P.mp4",
+ "video": {
+  "width": 480,
+  "height": 854,
+  "fps": 30.0,
+  "duration_s": 64.83,
+  "bitrate_kbps": 1209,
+  "has_audio": true,
+  "codec": "h264"
+ },
+ "cuts": {
+  "count": 1,
+  "shot_len_mean_s": 32.41,
+  "median_s": 32.41,
+  "min_s": 3.07,
+  "max_s": 61.76,
+  "cv": 0.91,
+  "under_1s": 0,
+  "1_2s": 0,
+  "2_4s": 1,
+  "4s_plus": 1,
+  "first_5s_cuts": 1,
+  "cuts_per_10s": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "soft_events_thr0.1": 5,
+  "visual_change_events_per_10s": 0.8,
+  "edit_style": "continuous-camera"
+ },
+ "camera": {
+  "shots_by_class": {
+   "object-motion": 2
+  },
+  "seconds_by_class": {
+   "object-motion": 64.9
+  },
+  "moving_share_pct": 0.0,
+  "median_push_zoom_per_s": 0.0,
+  "shake_median": 0.055,
+  "flash_frames": 0,
+  "pattern_first_14": [
+   "object-motion",
+   "object-motion"
+  ],
+  "window_share_pct": {
+   "cut": 1.6,
+   "object-motion": 21.9,
+   "pan-L": 1.6,
+   "pan-R": 1.6,
+   "pull-out": 26.6,
+   "push-in": 37.5,
+   "shake": 4.7,
+   "tilt-down": 4.7
+  },
+  "moving_windows_pct": 71.9
+ },
+ "sharpness": {
+  "lapvar_native_median": 638.6,
+  "lapvar_native_p10": 234.3,
+  "lapvar_at_1080w_median": 29.5,
+  "lapvar_at_1080w_p10": 11.8
+ },
+ "color": {
+  "palette": [
+   {
+    "hex": "#7b6057",
+    "share": 0.182
+   },
+   {
+    "hex": "#544046",
+    "share": 0.176
+   },
+   {
+    "hex": "#aa7756",
+    "share": 0.135
+   },
+   {
+    "hex": "#31273f",
+    "share": 0.128
+   },
+   {
+    "hex": "#4b55a2",
+    "share": 0.117
+   },
+   {
+    "hex": "#e5aa7c",
+    "share": 0.107
+   },
+   {
+    "hex": "#a192a0",
+    "share": 0.087
+   },
+   {
+    "hex": "#e2d9cd",
+    "share": 0.068
+   }
+  ],
+  "mean_saturation": 0.407,
+  "mean_value": 0.572,
+  "luma_contrast_std": 0.179,
+  "warm_share_of_saturated": 0.62,
+  "vignette_corner_to_center": 0.73
+ },
+ "composition_proxy": {
+  "ball_head_detected_pct": 14.2,
+  "head_diameter_pct_width_median": 24.3,
+  "shot_size_share": {
+   "CU": 8.7,
+   "FS": 39.1,
+   "MCU": 43.5,
+   "MS": 8.7
+  },
+  "head_center_x_pct_median": 44.5,
+  "head_center_y_pct_median": 46.4,
+  "head_on_third_line_pct": 47.8
+ },
+ "captions": {
+  "present": true,
+  "line_center_y_pct": 70.5,
+  "letter_height_pct_of_frame": 2.03,
+  "frames_with_caption_pct": 99.1,
+  "caption_changes": 79,
+  "changes_per_s_when_on": 1.23,
+  "on_time_s": 64.2,
+  "sample_text": [
+   "a x re’ ballin’ :",
+   "the emperor,",
+   "laughing.",
+   "—_ coiled . -",
+   "mouth.",
+   "7 “Fell, < \\ ;",
+   "ripple",
+   "they laughed",
+   "the world's",
+   "heen threw v |"
+  ],
+  "text_rgb": [
+   255,
+   255,
+   255
+  ]
+ },
+ "audio": {
+  "present": true,
+  "lufs": -14.1,
+  "lra_lu": 2.1,
+  "true_peak_dbfs": -0.8,
+  "floor_db_p10": -29.7,
+  "median_db": -14.9,
+  "silence_pct(<-50dB)": 0.2,
+  "onsets_per_min": 113.8,
+  "spectral_centroid_hz": 1492,
+  "voice_band_share": 0.5
+ },
+ "edge": {
+  "edge_ratio_median": 0.374,
+  "edge_ratio_p10": 0.315,
+  "soft_share_pct(<0.6*median)": 0.0
+ }
+}

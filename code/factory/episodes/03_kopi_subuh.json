@@ -1,0 +1,602 @@
+{
+ "id": "03_kopi_subuh",
+ "title": "Kopi yang selalu habis sebelum jam tujuh",
+ "lang": "id",
+ "profile": "id-viral",
+ "theme": "kampung",
+ "fiction": true,
+ "claims": [],
+ "world": {
+  "warung": "WARUNG KOPI SUBUH",
+  "bengkel": "BENGKEL SINAR",
+  "bengkelBg": "#6a3a8a"
+ },
+ "props": {
+  "papan": {
+   "at": [
+    -24,
+    2.45,
+    1.75
+   ],
+   "r": 1.1
+  }
+ },
+ "shots": [
+  {
+   "name": "hook",
+   "text": "Warung kopi ini selalu kehabisan kopi sebelum *jam tujuh pagi*.",
+   "people": [
+    {
+     "who": "ratna",
+     "at": "warung.back",
+     "acts": [
+      [
+       0,
+       "idle",
+       "worried"
+      ],
+      [
+       40,
+       "shrug",
+       "worried"
+      ]
+     ],
+     "gaze": "cam"
+    },
+    {
+     "who": "pelanggan",
+     "at": "warung.R",
+     "act": "talk",
+     "expr": "angry",
+     "talk": true
+    }
+   ],
+   "cam": [
+    {
+     "sub": "ratna",
+     "size": "FS",
+     "az": 15,
+     "el": 4,
+     "fov": 46,
+     "push": 1.06
+    },
+    {
+     "sub": "pelanggan",
+     "size": "CU",
+     "az": -15,
+     "el": 3,
+     "fov": 32,
+     "at": "word:pagi",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.7
+    }
+   ],
+   "beat": "hook"
+  },
+  {
+   "name": "suspect",
+   "text": "Bu Ratna curiga ada yang mencuri kopinya setiap malam.",
+   "people": [
+    {
+     "who": "ratna",
+     "at": "warung.C",
+     "act": "point",
+     "expr": "angry",
+     "talk": true
+    },
+    {
+     "who": "koordinator",
+     "at": "warung.L",
+     "act": "point",
+     "expr": "surprised"
+    }
+   ],
+   "cam": [
+    {
+     "sub": "ratna",
+     "size": "MCU",
+     "az": -20,
+     "el": 3,
+     "fov": 38
+    },
+    {
+     "sub": "koordinator",
+     "size": "CU",
+     "az": 15,
+     "el": 3,
+     "fov": 32,
+     "at": "word:mencuri",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.6
+    }
+   ],
+   "beat": "keanehan",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "name": "montir",
+   "text": "Montir bengkel sebelah menawarkan diri berjaga semalaman.",
+   "people": [
+    {
+     "who": "montir",
+     "at": "warung.R",
+     "acts": [
+      [
+       0,
+       "talk",
+       "smug"
+      ],
+      [
+       50,
+       "flex",
+       "proud"
+      ]
+     ],
+     "talk": true
+    },
+    {
+     "who": "ratna",
+     "at": "warung.C",
+     "act": "shrug",
+     "expr": "happy"
+    }
+   ],
+   "cam": [
+    {
+     "sub": "montir",
+     "size": "MS",
+     "az": 10,
+     "el": 4,
+     "fov": 40,
+     "push": 1.05
+    }
+   ],
+   "beat": "saksi",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "name": "stakeout",
+   "text": "Subuh, mereka mengintip dari balik tiang warung.",
+   "people": [
+    {
+     "who": "montir",
+     "at": "warung.back2",
+     "act": "think",
+     "expr": "worried",
+     "gaze": "warung.C"
+    },
+    {
+     "who": "ratna",
+     "at": "warung.back",
+     "act": "bounce",
+     "expr": "worried",
+     "gaze": "warung.C"
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "montir",
+      "ratna"
+     ],
+     "size": "FS",
+     "az": -25,
+     "el": 5,
+     "fov": 46
+    },
+    {
+     "sub": [
+      "montir",
+      "ratna"
+     ],
+     "size": "CU",
+     "az": 10,
+     "el": 3,
+     "fov": 32,
+     "at": "word:warung",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.7
+    }
+   ],
+   "beat": "penyelidikan",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.3
+    }
+   ],
+   "transition": "whip"
+  },
+  {
+   "name": "arrive",
+   "text": "Rudi dan teman-temannya datang, lalu minum kopi dengan tenang.",
+   "people": [
+    {
+     "who": "rudi",
+     "at": "warung.C",
+     "acts": [
+      [
+       0,
+       "idle",
+       "tired"
+      ],
+      [
+       50,
+       "cheer",
+       "happy"
+      ]
+     ]
+    },
+    {
+     "who": "koordinator",
+     "at": "warung.L",
+     "act": "flex",
+     "expr": "tired"
+    },
+    {
+     "who": "pelanggan",
+     "at": "warung.R",
+     "act": "present",
+     "expr": "tired"
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "rudi",
+      "koordinator",
+      "pelanggan"
+     ],
+     "size": "MS",
+     "az": 0,
+     "el": 5,
+     "fov": 44,
+     "push": 1.04
+    },
+    {
+     "sub": "rudi",
+     "size": "CU",
+     "az": -10,
+     "el": 3,
+     "fov": 32,
+     "at": "word:minum",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.6
+    }
+   ],
+   "beat": "petunjuk",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "name": "reveal",
+   "text": "Ternyata para langganan diam-diam membayar kopi untuk mereka.",
+   "people": [
+    {
+     "who": "kakek",
+     "at": "warung.C",
+     "acts": [
+      [
+       0,
+       "idle",
+       "proud"
+      ],
+      [
+       40,
+       "present",
+       "proud"
+      ]
+     ]
+    },
+    {
+     "who": "ratna",
+     "at": "warung.back",
+     "act": "point",
+     "expr": "surprised"
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "kakek",
+      "ratna"
+     ],
+     "size": "MS",
+     "az": -10,
+     "el": 4,
+     "fov": 40,
+     "push": 0.93
+    }
+   ],
+   "beat": "jawaban",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.3
+    }
+   ],
+   "transition": "whip",
+   "fx": [
+    {
+     "kind": "kick",
+     "at": "+0.3",
+     "a": 0.8,
+     "z": 0.06
+    }
+   ]
+  },
+  {
+   "name": "gantung",
+   "text": "Kata kakek, itu namanya *kopi gantung*.",
+   "people": [
+    {
+     "who": "kakek",
+     "at": "warung.C",
+     "act": "talk",
+     "expr": "happy",
+     "talk": true,
+     "gaze": "cam"
+    }
+   ],
+   "cam": [
+    {
+     "sub": "kakek",
+     "size": "MCU",
+     "az": 10,
+     "el": 3,
+     "fov": 36
+    },
+    {
+     "sub": "prop:papan",
+     "size": "CU",
+     "az": 0,
+     "el": -4,
+     "fov": 34,
+     "at": "word:namanya",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.6,
+     "ecu": false
+    }
+   ],
+   "beat": "jawaban",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.3
+    },
+    {
+     "at": "word:kopi",
+     "src": "ding",
+     "vol": 0.45
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "callout",
+     "text": "KOPI GANTUNG",
+     "at": "word:kopi",
+     "dur": 2.2,
+     "pos": "mid"
+    }
+   ]
+  },
+  {
+   "name": "soften",
+   "text": "Bu Ratna tidak jadi marah, malah menambah satu teko.",
+   "people": [
+    {
+     "who": "ratna",
+     "at": "warung.C",
+     "acts": [
+      [
+       0,
+       "idle",
+       "surprised"
+      ],
+      [
+       40,
+       "cheer",
+       "happy"
+      ]
+     ]
+    },
+    {
+     "who": "montir",
+     "at": "warung.R",
+     "act": "idle",
+     "expr": "happy"
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "ratna",
+      "montir"
+     ],
+     "size": "MS",
+     "az": 15,
+     "el": 4,
+     "fov": 40,
+     "push": 0.93
+    }
+   ],
+   "beat": "penutup",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "name": "papan",
+   "beat": "penutup",
+   "text": "Bu Ratna lalu menulis di papan: hari ini, kopi gantung tersedia.",
+   "people": [
+    {
+     "who": "ratna",
+     "at": "warung.C",
+     "acts": [
+      [
+       0,
+       "point",
+       "happy"
+      ],
+      [
+       60,
+       "idle",
+       "proud"
+      ]
+     ],
+     "talk": true
+    },
+    {
+     "who": "rudi",
+     "at": "warung.L",
+     "act": "idle",
+     "expr": "happy"
+    }
+   ],
+   "cam": [
+    {
+     "sub": "ratna",
+     "size": "MCU",
+     "az": -15,
+     "el": 3,
+     "fov": 36
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.3
+    }
+   ],
+   "transition": "whip"
+  },
+  {
+   "name": "tomorrow",
+   "text": "Besoknya kopi habis jam enam, dan warungnya penuh tawa.",
+   "people": [
+    {
+     "who": "rudi",
+     "at": "warung.L",
+     "act": "cheer",
+     "expr": "happy"
+    },
+    {
+     "who": "pelanggan",
+     "at": "warung.C",
+     "act": "cheer",
+     "expr": "happy"
+    },
+    {
+     "who": "koordinator",
+     "at": "warung.R",
+     "act": "cheer",
+     "expr": "happy"
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "rudi",
+      "pelanggan",
+      "koordinator"
+     ],
+     "size": "MS",
+     "az": 0,
+     "el": 5,
+     "fov": 44
+    }
+   ],
+   "beat": "penutup",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "name": "end",
+   "text": "Sejak itu, kata habis di warung itu artinya kabar baik.",
+   "people": [
+    {
+     "who": "ratna",
+     "at": "warung.C",
+     "acts": [
+      [
+       0,
+       "idle",
+       "happy"
+      ],
+      [
+       60,
+       "wink",
+       "proud"
+      ]
+     ],
+     "gaze": "cam"
+    }
+   ],
+   "cam": [
+    {
+     "sub": "ratna",
+     "size": "CU",
+     "az": 10,
+     "el": 3,
+     "fov": 32,
+     "push": 1.06
+    }
+   ],
+   "beat": "penutup",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.3
+    }
+   ],
+   "tod": "golden"
+  }
+ ],
+ "style": "misteri",
+ "look": "mixed",
+ "hd": {
+  "strict": true
+ },
+ "output": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ }
+}

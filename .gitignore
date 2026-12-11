@@ -1,0 +1,8 @@
+node_modules/
+code/node_modules/
+code/out/
+code/remotion-tmp/
+**/out/
+.DS_Store
+__pycache__/
+*.pyc

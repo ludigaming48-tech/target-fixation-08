@@ -1,0 +1,187 @@
+{
+ "file": "vidssave_com_How_Mine_Salting_Worked_720P.mp4",
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration_s": 61.07,
+  "bitrate_kbps": 1368,
+  "has_audio": true,
+  "codec": "h264"
+ },
+ "cuts": {
+  "count": 15,
+  "shot_len_mean_s": 3.82,
+  "median_s": 3.0,
+  "min_s": 0.9,
+  "max_s": 9.2,
+  "cv": 0.64,
+  "under_1s": 2,
+  "1_2s": 3,
+  "2_4s": 4,
+  "4s_plus": 7,
+  "first_5s_cuts": 0,
+  "cuts_per_10s": [
+   1,
+   2,
+   4,
+   2,
+   3,
+   3,
+   0
+  ],
+  "soft_events_thr0.1": 20,
+  "visual_change_events_per_10s": 3.3,
+  "edit_style": "mixed"
+ },
+ "camera": {
+  "shots_by_class": {
+   "object-motion": 4,
+   "push-in": 8,
+   "tilt-up": 1,
+   "pan-R": 1,
+   "pan-L": 1,
+   "pull-out": 1
+  },
+  "seconds_by_class": {
+   "object-motion": 20.8,
+   "push-in": 28.0,
+   "tilt-up": 1.4,
+   "pan-R": 7.5,
+   "pan-L": 0.9,
+   "pull-out": 2.6
+  },
+  "moving_share_pct": 66.2,
+  "median_push_zoom_per_s": 0.084,
+  "shake_median": 0.044,
+  "flash_frames": 1,
+  "pattern_first_14": [
+   "object-motion",
+   "push-in",
+   "push-in",
+   "push-in",
+   "object-motion",
+   "push-in",
+   "tilt-up",
+   "push-in",
+   "push-in",
+   "pan-R",
+   "object-motion",
+   "pan-L",
+   "push-in",
+   "pull-out"
+  ],
+  "window_share_pct": {
+   "cut": 24.6,
+   "object-motion": 18.0,
+   "pan-L": 3.3,
+   "pan-R": 9.8,
+   "pull-out": 4.9,
+   "push-in": 36.1,
+   "shake": 1.6,
+   "whip": 1.6
+  },
+  "moving_windows_pct": 55.7
+ },
+ "sharpness": {
+  "lapvar_native_median": 787.0,
+  "lapvar_native_p10": 401.9,
+  "lapvar_at_1080w_median": 126.7,
+  "lapvar_at_1080w_p10": 64.8
+ },
+ "color": {
+  "palette": [
+   {
+    "hex": "#6d442b",
+    "share": 0.205
+   },
+   {
+    "hex": "#4b2d22",
+    "share": 0.173
+   },
+   {
+    "hex": "#b48152",
+    "share": 0.149
+   },
+   {
+    "hex": "#925c34",
+    "share": 0.147
+   },
+   {
+    "hex": "#cda77d",
+    "share": 0.118
+   },
+   {
+    "hex": "#251714",
+    "share": 0.102
+   },
+   {
+    "hex": "#757985",
+    "share": 0.062
+   },
+   {
+    "hex": "#eddfcc",
+    "share": 0.044
+   }
+  ],
+  "mean_saturation": 0.537,
+  "mean_value": 0.517,
+  "luma_contrast_std": 0.201,
+  "warm_share_of_saturated": 0.95,
+  "vignette_corner_to_center": 0.71
+ },
+ "composition_proxy": {
+  "ball_head_detected_pct": 2.0,
+  "head_diameter_pct_width_median": 17.1,
+  "shot_size_share": {
+   "FS": 33.3,
+   "MS": 66.7
+  },
+  "head_center_x_pct_median": 58.2,
+  "head_center_y_pct_median": 48.8,
+  "head_on_third_line_pct": 33.3
+ },
+ "captions": {
+  "present": true,
+  "line_center_y_pct": 70.6,
+  "letter_height_pct_of_frame": 2.03,
+  "frames_with_caption_pct": 95.1,
+  "caption_changes": 79,
+  "changes_per_s_when_on": 1.36,
+  "on_time_s": 58.0,
+  "sample_text": [
+   "- 8 walls",
+   ": the gold",
+   "nothing» — 7",
+   "vo hundred °",
+   "Next",
+   "_ beam. | °",
+   "a the expert",
+   "gold",
+   "a his _",
+   "A . into the wall,"
+  ],
+  "text_rgb": [
+   255,
+   252,
+   254
+  ]
+ },
+ "audio": {
+  "present": true,
+  "lufs": -14.1,
+  "lra_lu": 2.8,
+  "true_peak_dbfs": -1.8,
+  "floor_db_p10": -27.0,
+  "median_db": -15.4,
+  "silence_pct(<-50dB)": 0.2,
+  "onsets_per_min": 114.1,
+  "spectral_centroid_hz": 1634,
+  "voice_band_share": 0.49
+ },
+ "edge": {
+  "edge_ratio_median": 0.435,
+  "edge_ratio_p10": 0.372,
+  "soft_share_pct(<0.6*median)": 0.0
+ }
+}

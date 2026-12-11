@@ -1,0 +1,67 @@
+{
+  "id": "NN_slug",
+  "title": "Judul pendek",
+  "lang": "id",
+  "profile": "id-viral",
+  "theme": "kampung",
+  "fiction": true,
+  "claims": [],
+  "world": {
+    "warung": "WARUNG PAK DARTO",
+    "bengkel": "BENGKEL SINAR",
+    "bengkelBg": "#2a5f9a"
+  },
+  "props": {},
+  "shots": [
+    {
+      "name": "hook",
+      "text": "Satu kalimat hook yang terdengar mustahil.",
+      "cars": [
+        {
+          "id": "a",
+          "kind": "park",
+          "at": "road.A",
+          "ry": "W",
+          "col": "cyan",
+          "box": "orange"
+        }
+      ],
+      "people": [
+        {
+          "who": "rudi",
+          "rider": "a",
+          "expr": "happy",
+          "gaze": "cam"
+        }
+      ],
+      "cam": [
+        {
+          "sub": "rudi",
+          "size": "MS",
+          "az": -25,
+          "el": 4,
+          "fov": 40,
+          "push": 1.06
+        }
+      ],
+      "beat": "hook",
+      "sfx": [
+        {
+          "at": "+0",
+          "src": "whoosh",
+          "vol": 0.5
+        }
+      ]
+    }
+  ],
+  "style": "hangat",
+  "look": "hardcut",
+  "hd": {
+    "strict": true
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  }
+}

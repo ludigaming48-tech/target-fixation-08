@@ -1,0 +1,165 @@
+{
+ "file": "vidssave_com_Why_Big_Ships_Have_a_Bulb_on_the_Nose_720P.mp4",
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration_s": 64.03,
+  "bitrate_kbps": 1271,
+  "has_audio": true,
+  "codec": "h264"
+ },
+ "cuts": {
+  "count": 5,
+  "shot_len_mean_s": 10.67,
+  "median_s": 11.1,
+  "min_s": 0.93,
+  "max_s": 25.63,
+  "cv": 0.78,
+  "under_1s": 1,
+  "1_2s": 1,
+  "2_4s": 0,
+  "4s_plus": 4,
+  "first_5s_cuts": 0,
+  "cuts_per_10s": [
+   0,
+   0,
+   1,
+   3,
+   0,
+   1,
+   0
+  ],
+  "soft_events_thr0.1": 46,
+  "visual_change_events_per_10s": 7.2,
+  "edit_style": "continuous-camera"
+ },
+ "camera": {
+  "shots_by_class": {
+   "object-motion": 5,
+   "pull-out": 1
+  },
+  "seconds_by_class": {
+   "object-motion": 62.5,
+   "pull-out": 1.4
+  },
+  "moving_share_pct": 2.2,
+  "median_push_zoom_per_s": 0.0,
+  "shake_median": 0.011,
+  "flash_frames": 1,
+  "pattern_first_14": [
+   "object-motion",
+   "object-motion",
+   "object-motion",
+   "pull-out",
+   "object-motion",
+   "object-motion"
+  ],
+  "window_share_pct": {
+   "cut": 7.8,
+   "object-motion": 50.0,
+   "pull-out": 21.9,
+   "push-in": 18.8,
+   "shake": 1.6
+  },
+  "moving_windows_pct": 40.6
+ },
+ "sharpness": {
+  "lapvar_native_median": 551.8,
+  "lapvar_native_p10": 175.8,
+  "lapvar_at_1080w_median": 90.6,
+  "lapvar_at_1080w_p10": 29.1
+ },
+ "color": {
+  "palette": [
+   {
+    "hex": "#555054",
+    "share": 0.156
+   },
+   {
+    "hex": "#6fa6dc",
+    "share": 0.153
+   },
+   {
+    "hex": "#173e60",
+    "share": 0.141
+   },
+   {
+    "hex": "#291d2b",
+    "share": 0.122
+   },
+   {
+    "hex": "#3872bf",
+    "share": 0.118
+   },
+   {
+    "hex": "#bb9e8a",
+    "share": 0.112
+   },
+   {
+    "hex": "#827879",
+    "share": 0.104
+   },
+   {
+    "hex": "#dbcdc0",
+    "share": 0.093
+   }
+  ],
+  "mean_saturation": 0.49,
+  "mean_value": 0.587,
+  "luma_contrast_std": 0.221,
+  "warm_share_of_saturated": 0.27,
+  "vignette_corner_to_center": 0.75
+ },
+ "composition_proxy": {
+  "ball_head_detected_pct": 0.6,
+  "head_diameter_pct_width_median": 9.8,
+  "shot_size_share": {
+   "FS": 100.0
+  },
+  "head_center_x_pct_median": 36.6,
+  "head_center_y_pct_median": 46.8,
+  "head_on_third_line_pct": 100.0
+ },
+ "captions": {
+  "present": true,
+  "line_center_y_pct": 70.4,
+  "letter_height_pct_of_frame": 2.03,
+  "frames_with_caption_pct": 95.3,
+  "caption_changes": 4,
+  "changes_per_s_when_on": 0.07,
+  "on_time_s": 61.0,
+  "sample_text": [
+   "The owner",
+   "_ | Sx) ship",
+   "a ; has one, |",
+   "prettiest",
+   "for scrap.",
+   "nd bright",
+   "her wave,",
+   "the way,"
+  ],
+  "text_rgb": [
+   255,
+   255,
+   255
+  ]
+ },
+ "audio": {
+  "present": true,
+  "lufs": -15.7,
+  "lra_lu": 2.7,
+  "true_peak_dbfs": -1.1,
+  "floor_db_p10": -37.1,
+  "median_db": -20.4,
+  "silence_pct(<-50dB)": 0.9,
+  "onsets_per_min": 83.4,
+  "spectral_centroid_hz": 1363,
+  "voice_band_share": 0.58
+ },
+ "edge": {
+  "edge_ratio_median": 0.422,
+  "edge_ratio_p10": 0.261,
+  "soft_share_pct(<0.6*median)": 9.4
+ }
+}

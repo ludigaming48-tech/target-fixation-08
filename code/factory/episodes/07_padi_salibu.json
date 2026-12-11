@@ -1,0 +1,659 @@
+{
+  "claims": [
+    {
+      "source": "https://iopscience.iop.org/article/10.1088/1755-1315/694/1/012030/pdf",
+      "text": "Salibu: tunggul setelah panen dipotong ulang, tunas baru tumbuh dari ruas/buku di dalam tanah dan berakar baru, tanpa tanam ulang."
+    },
+    {
+      "source": "https://iopscience.iop.org/article/10.1088/1755-1315/694/1/012030/pdf",
+      "text": "Panen induk dipotong sekitar 20 cm; potong ulang 7 hari setelah panen pada 3-5 cm di atas permukaan tanah."
+    },
+    {
+      "source": "https://iopscience.iop.org/article/10.1088/1755-1315/694/1/012030/pdf",
+      "text": "Hasil salibu sekitar 60 persen panen induk (Batang Piaman 60 persen generasi pertama, 62,5 persen generasi kedua)."
+    },
+    {
+      "source": "https://bernasnews.com/2024/06/03/budidaya-padi-sistem-salibu/",
+      "text": "Padi salibu memungkinkan panen 3-4 kali per tahun tanpa pengolahan tanah dan penanaman ulang."
+    },
+    {
+      "source": "https://pangannews.id/berita/1669524541/tanam-padi-sekali-panen-berkali-kali",
+      "text": "Salibu singkatan dari salinan ibu: tanam sekali, panen berkali-kali; varietas tertentu hasilnya menyamai panen induk."
+    }
+  ],
+  "fiction": false,
+  "hd": {
+    "strict": true
+  },
+  "id": "07_padi_salibu",
+  "lang": "id",
+  "look": "mixed",
+  "output": {
+    "fps": 30,
+    "height": 1920,
+    "width": 1080
+  },
+  "profile": "id-viral",
+  "props": {
+    "batang": {
+      "at": [
+        -10,
+        0.8,
+        0.5
+      ],
+      "r": 0.7
+    },
+    "karung": {
+      "at": [
+        12.5,
+        1.15,
+        3.6
+      ],
+      "r": 0.9
+    },
+    "papan": {
+      "at": [
+        3,
+        1.3,
+        2.55
+      ],
+      "r": 1.0
+    },
+    "sabit": {
+      "at": [
+        -0.6,
+        1.25,
+        4.2
+      ],
+      "r": 0.5
+    },
+    "tunas": {
+      "at": [
+        1,
+        0.5,
+        2.6
+      ],
+      "r": 0.6
+    }
+  },
+  "shots": [
+    {
+      "beat": "hook",
+      "cam": [
+        {
+          "az": 0,
+          "el": 6,
+          "fov": 48,
+          "push": 1.02,
+          "size": "WS",
+          "sub": "wiryo"
+        },
+        {
+          "at": "word:panennya",
+          "az": 10,
+          "dur": 0.7,
+          "el": 4,
+          "fov": 42,
+          "lead": 0.3,
+          "move": "arc",
+          "push": 1.06,
+          "size": "MS",
+          "sub": "wiryo"
+        }
+      ],
+      "name": "hook",
+      "overlays": [
+        {
+          "at": "+0",
+          "dur": 2.5,
+          "kind": "chip",
+          "pos": "tl",
+          "text": "SALIBU"
+        }
+      ],
+      "people": [
+        {
+          "act": "present",
+          "at": "sawah.A",
+          "expr": "smug",
+          "gaze": "cam",
+          "who": "wiryo"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "+0",
+          "src": "whoosh",
+          "vol": 0.5
+        },
+        {
+          "at": "word:dua",
+          "src": "pop",
+          "vol": 0.5
+        }
+      ],
+      "text": "Sawah ini dipanen, lalu *dipotong* lagi — dan panennya datang *dua kali*.",
+      "tod": "day"
+    },
+    {
+      "beat": "masalah",
+      "cam": [
+        {
+          "az": -15,
+          "el": 4,
+          "fov": 40,
+          "size": "MS",
+          "sub": "wiryo"
+        },
+        {
+          "at": "word:mati",
+          "az": 15,
+          "dur": 0.7,
+          "el": 3,
+          "fov": 32,
+          "lead": 0.3,
+          "move": "arc",
+          "push": 1.04,
+          "size": "CU",
+          "sub": "kades"
+        }
+      ],
+      "name": "masalah",
+      "people": [
+        {
+          "act": "shrug",
+          "at": "sawah.B",
+          "expr": "worried",
+          "who": "wiryo"
+        },
+        {
+          "act": "cross",
+          "at": [
+            3.5,
+            4.6
+          ],
+          "expr": "worried",
+          "who": "kades"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "+0",
+          "src": "tick",
+          "vol": 0.3
+        }
+      ],
+      "text": "Tetangga Wiryo mengira sawahnya mati, karena tunggulnya tinggal sejengkal.",
+      "tod": "day"
+    },
+    {
+      "beat": "tokoh",
+      "cam": [
+        {
+          "az": 10,
+          "el": 3,
+          "fov": 36,
+          "push": 1.0,
+          "size": "MCU",
+          "sub": "wiryo"
+        },
+        {
+          "at": "word:tidak",
+          "az": -10,
+          "dur": 0.7,
+          "el": 4,
+          "fov": 42,
+          "lead": 0.3,
+          "move": "arc",
+          "size": "MS",
+          "sub": "dina"
+        }
+      ],
+      "name": "tokoh",
+      "overlays": [
+        {
+          "at": "word:namanya",
+          "dur": 2.5,
+          "kind": "chip",
+          "pos": "tl",
+          "text": "TOKOH FIKTIF"
+        }
+      ],
+      "people": [
+        {
+          "act": "talk",
+          "at": "sawah.B",
+          "expr": "neutral",
+          "gaze": "cam",
+          "talk": true,
+          "who": "wiryo"
+        },
+        {
+          "act": "point",
+          "at": [
+            2.6,
+            4.6
+          ],
+          "expr": "happy",
+          "who": "dina"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "+0",
+          "src": "whoosh",
+          "vol": 0.4
+        }
+      ],
+      "text": "Namanya Pak Wiryo, petani di Tanah Datar, yang tidak mau menanam ulang.",
+      "tod": "day"
+    },
+    {
+      "beat": "rintangan",
+      "cam": [
+        {
+          "az": 0,
+          "el": 5,
+          "fov": 44,
+          "push": 0.94,
+          "size": "MS",
+          "sub": "wiryo"
+        },
+        {
+          "at": "word:menunggu",
+          "az": -20,
+          "dur": 0.7,
+          "el": 6,
+          "fov": 48,
+          "lead": 0.3,
+          "move": "dolly",
+          "size": "FS",
+          "sub": "wiryo"
+        }
+      ],
+      "name": "rintangan",
+      "people": [
+        {
+          "acts": [
+            [
+              0,
+              "flex",
+              "tired"
+            ],
+            [
+              50,
+              "slump",
+              "tired"
+            ]
+          ],
+          "at": "sawah.gubuk",
+          "who": "wiryo"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "+0",
+          "src": "whoosh",
+          "vol": 0.5
+        }
+      ],
+      "text": "Menanam ulang butuh benih baru, olah tanah, dan menunggu berbulan-bulan.",
+      "tod": "day",
+      "transition": "whip"
+    },
+    {
+      "beat": "terobosan",
+      "cam": [
+        {
+          "az": -10,
+          "el": 4,
+          "fov": 40,
+          "push": 1.05,
+          "size": "MS",
+          "sub": "wiryo"
+        },
+        {
+          "at": "word:tiga",
+          "az": 0,
+          "dur": 0.7,
+          "ecu": true,
+          "el": -4,
+          "fov": 30,
+          "lead": 0.3,
+          "move": "arc",
+          "size": "ECU",
+          "sub": "prop:sabit"
+        }
+      ],
+      "name": "terobosan",
+      "overlays": [
+        {
+          "at": "word:dua",
+          "dur": 2.2,
+          "kind": "callout",
+          "pos": "mid",
+          "sub": "POTONG PANEN",
+          "text": "20 CM"
+        }
+      ],
+      "people": [
+        {
+          "acts": [
+            [
+              0,
+              "point",
+              "proud"
+            ],
+            [
+              50,
+              "push",
+              "proud"
+            ]
+          ],
+          "at": "sawah.B",
+          "who": "wiryo"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "word:dua",
+          "src": "hit",
+          "vol": 0.5
+        },
+        {
+          "at": "word:tiga",
+          "src": "pop",
+          "vol": 0.5
+        }
+      ],
+      "text": "Wiryo memotong tunggulnya *dua puluh senti*, lalu tujuh hari kemudian memangkasnya sampai *tiga senti*.",
+      "tod": "day"
+    },
+    {
+      "beat": "terobosan",
+      "cam": [
+        {
+          "az": 0,
+          "el": 6,
+          "fov": 36,
+          "push": 1.03,
+          "size": "CU",
+          "sub": "prop:tunas"
+        },
+        {
+          "at": "word:berakar",
+          "az": 10,
+          "dur": 0.7,
+          "el": 3,
+          "fov": 36,
+          "lead": 0.3,
+          "move": "arc",
+          "size": "MCU",
+          "sub": "dina"
+        }
+      ],
+      "name": "tunas",
+      "overlays": [
+        {
+          "at": "word:tunas",
+          "dur": 2.2,
+          "kind": "callout",
+          "pos": "mid",
+          "text": "TUNAS BARU"
+        }
+      ],
+      "people": [
+        {
+          "act": "point",
+          "at": [
+            -0.8,
+            3.6
+          ],
+          "expr": "surprised",
+          "who": "wiryo"
+        },
+        {
+          "act": "think",
+          "at": [
+            3.4,
+            3.6
+          ],
+          "expr": "happy",
+          "who": "dina"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "word:tunas",
+          "src": "pop",
+          "vol": 0.5
+        }
+      ],
+      "text": "Dari ruas bawah, *tunas* hijau tumbuh dan berakar baru, tanpa benih baru.",
+      "tod": "day",
+      "transition": "whip"
+    },
+    {
+      "beat": "dampak",
+      "cam": [
+        {
+          "az": 0,
+          "el": 6,
+          "fov": 50,
+          "push": 0.93,
+          "size": "EWS",
+          "sub": [
+            "wiryo",
+            "dina",
+            "kades"
+          ]
+        },
+        {
+          "at": "word:lima",
+          "az": 0,
+          "dur": 0.7,
+          "el": -2,
+          "fov": 32,
+          "lead": 0.3,
+          "move": "arc",
+          "size": "CU",
+          "sub": "prop:karung"
+        }
+      ],
+      "name": "dampak",
+      "overlays": [
+        {
+          "at": "word:lima",
+          "dur": 2.5,
+          "kind": "counter",
+          "pos": "mid",
+          "sub": "PANEN KEDUA",
+          "text": "5 KARUNG"
+        }
+      ],
+      "people": [
+        {
+          "act": "walk",
+          "at": [
+            6.5,
+            5.4
+          ],
+          "expr": "happy",
+          "who": "wiryo"
+        },
+        {
+          "act": "cheer",
+          "at": [
+            7.8,
+            5.4
+          ],
+          "expr": "happy",
+          "who": "dina"
+        },
+        {
+          "act": "cheer",
+          "at": [
+            9.0,
+            5.4
+          ],
+          "expr": "proud",
+          "who": "kades"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "+0",
+          "src": "whoosh",
+          "vol": 0.5
+        },
+        {
+          "at": "word:lima",
+          "src": "ding",
+          "vol": 0.45
+        }
+      ],
+      "text": "Dua bulan kemudian, padi itu menguning lagi, dan karungnya terisi lima dari delapan.",
+      "tod": "golden",
+      "transition": "flash"
+    },
+    {
+      "beat": "dampak",
+      "cam": [
+        {
+          "az": 0,
+          "el": 0,
+          "fov": 34,
+          "push": 1.0,
+          "size": "CU",
+          "sub": "prop:papan"
+        },
+        {
+          "at": "word:persen",
+          "az": -15,
+          "dur": 0.7,
+          "el": 3,
+          "fov": 36,
+          "lead": 0.3,
+          "size": "MCU",
+          "sub": "wiryo"
+        }
+      ],
+      "name": "angka",
+      "overlays": [
+        {
+          "at": "+0",
+          "dur": 3.0,
+          "from": 0,
+          "kind": "bar",
+          "text": "PANEN 1 — 8 KARUNG",
+          "to": 100
+        },
+        {
+          "at": "word:sekitar",
+          "dur": 3.0,
+          "from": 0,
+          "kind": "bar",
+          "text": "PANEN 2 — 5 KARUNG",
+          "to": 62
+        }
+      ],
+      "people": [
+        {
+          "act": "point",
+          "at": [
+            1.2,
+            3.6
+          ],
+          "expr": "proud",
+          "who": "wiryo"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "word:persen",
+          "src": "tick",
+          "vol": 0.4
+        }
+      ],
+      "text": "Panen kedua ini sekitar *enam puluh dua persen* dari panen pertama.",
+      "tod": "golden"
+    },
+    {
+      "beat": "twist",
+      "cam": [
+        {
+          "az": 0,
+          "el": 5,
+          "fov": 44,
+          "size": "MS",
+          "sub": [
+            "wiryo",
+            "kades"
+          ]
+        },
+        {
+          "at": "word:dua",
+          "az": 10,
+          "dur": 0.7,
+          "el": 3,
+          "fov": 32,
+          "lead": 0.3,
+          "move": "arc",
+          "push": 1.06,
+          "size": "CU",
+          "sub": "wiryo"
+        }
+      ],
+      "fx": [
+        {
+          "a": 0.8,
+          "at": "+0.3",
+          "kind": "kick",
+          "z": 0.06
+        }
+      ],
+      "name": "twist",
+      "people": [
+        {
+          "act": "present",
+          "at": "sawah.C",
+          "expr": "proud",
+          "gaze": "cam",
+          "who": "wiryo"
+        },
+        {
+          "act": "cheer",
+          "at": [
+            12.6,
+            5.4
+          ],
+          "expr": "happy",
+          "who": "kades"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "word:dua",
+          "src": "hit",
+          "vol": 0.5
+        },
+        {
+          "at": "word:lagi",
+          "src": "ding",
+          "vol": 0.45
+        }
+      ],
+      "text": "Jadi satu kali tanam, bisa panen *dua kali*, tanpa olah tanah lagi.",
+      "tod": "golden"
+    }
+  ],
+  "style": "sejarah",
+  "theme": "kampung",
+  "title": "Dipotong, Malah Panen Lagi",
+  "world": {
+    "bengkel": "BENGKEL SAWAH",
+    "bengkelBg": "#3a7a3a",
+    "sawah": true,
+    "warung": "GUBUK SAWAH"
+  }
+}

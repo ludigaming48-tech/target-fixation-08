@@ -1,0 +1,15 @@
+{
+  "note": "Benih ide (BELUM diverifikasi). Sebelum jadi spec: cari duplikat di YouTube/TikTok, cek fakta bila 'needs_facts', lalu `factory.py new`. Status diperbarui manual atau lewat `factory.py report`.",
+  "seeds": [
+    {"theme": "pasar", "style": "komedi", "hook": "Penjual ikan ini punya timbangan yang selalu tepat, kecuali hari Jumat.", "needs_facts": false},
+    {"theme": "pasar", "style": "misteri", "hook": "Setiap pagi, satu ikat kangkung di lapak ini hilang tanpa bekas.", "needs_facts": false},
+    {"theme": "pasar", "style": "hangat", "hook": "Penjual sayur ini selalu memberi bonus, tapi hanya pada pembeli yang cemberut.", "needs_facts": false},
+    {"theme": "kampung", "style": "komedi", "hook": "Montir ini tidak pernah memperbaiki motor, tapi bengkelnya selalu penuh.", "needs_facts": false},
+    {"theme": "kampung", "style": "misteri", "hook": "Jarum jam di warung ini selalu menunjuk jam tujuh, dan tidak ada yang berani memperbaikinya.", "needs_facts": false},
+    {"theme": "kampung", "style": "sejarah", "hook": "Sebelum ada kalkulator, pedagang pasar menghitung dengan sempoa.", "needs_facts": true},
+    {"theme": "spbu", "style": "komedi", "hook": "Pengendara ini mengisi bensin seribu rupiah, setiap hari, selama sepuluh tahun.", "needs_facts": false},
+    {"theme": "spbu", "style": "misteri", "hook": "Pompa nomor tiga selalu kosong, padahal antrean di pompa lain mengular.", "needs_facts": false},
+    {"theme": "spbu", "style": "sejarah", "hook": "Dulu, bensin dijual dalam botol di warung pinggir jalan.", "needs_facts": true},
+    {"theme": "kampung", "style": "bongkar", "hook": "Tukang parkir ini bilang karcisnya hilang, tapi kantongnya tidak pernah kosong.", "needs_facts": false}
+  ]
+}

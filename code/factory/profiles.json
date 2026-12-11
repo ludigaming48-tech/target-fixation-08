@@ -1,0 +1,6 @@
+{
+  "id-viral": {"min_s": 45, "max_s": 65, "wps": [2.0, 2.8], "hook_max_words": 16, "avg_setup_max_s": 3.6, "shot_min_s": 1.6,
+    "banned_openers": ["pada suatu hari", "dahulu kala", "once upon", "alkisah", "tahun "], "est_wps": 2.4},
+  "en-viral": {"min_s": 45, "max_s": 65, "wps": [2.8, 3.9], "hook_max_words": 18, "avg_setup_max_s": 4.5, "shot_min_s": 1.6,
+    "banned_openers": ["once upon", "long ago", "in the year"], "est_wps": 3.4}
+}

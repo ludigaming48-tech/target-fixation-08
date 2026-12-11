@@ -1,0 +1,65 @@
+{
+ "02_ojol_telat": {
+  "title": "Ojol yang selalu telat",
+  "hook": "Rating ojol ini jeblok tiap hari, tapi tidak ada yang tega memecatnya.",
+  "text": "Rating ojol ini jeblok tiap hari, tapi tidak ada yang tega memecatnya. Namanya Rudi. Pesanannya selalu telat dua puluh menit. Pelanggan marah, dan koordinator pangkalan sampai pusing. Rudi servis motornya. Kata montir, mesinnya sehat. Bensinnya pun penuh. Akhirnya koordinator memutuskan membuntuti Rudi. Rudi melaju kencang, lalu mendadak berhenti. Seorang kakek kesulitan menyeberang. Rudi menuntunnya pelan-pelan. Lalu motor Bu Ratna mogok. Rudi ikut mendorong. Rudi tiba terlambat, dan pelanggan sudah siap marah. Tapi kakek tadi ternyata ayahnya, dan ia berterima kasih. Rating naik jadi lima, tapi besoknya Rudi tetap telat.",
+  "theme": "kampung",
+  "built": "2026-12-09",
+  "dur": 46.8,
+  "wps": 1.9
+ },
+ "03_kopi_subuh": {
+  "title": "Kopi yang selalu habis sebelum jam tujuh",
+  "hook": "Warung kopi ini selalu kehabisan kopi sebelum jam tujuh pagi.",
+  "text": "Warung kopi ini selalu kehabisan kopi sebelum jam tujuh pagi. Bu Ratna curiga ada yang mencuri kopinya setiap malam. Montir bengkel sebelah menawarkan diri berjaga semalaman. Subuh, mereka mengintip dari balik tiang warung. Rudi dan teman-temannya datang, lalu minum kopi dengan tenang. Ternyata para langganan diam-diam membayar kopi untuk mereka. Kata kakek, itu namanya kopi gantung. Bu Ratna tidak jadi marah, malah menambah satu teko. Bu Ratna lalu menulis di papan: hari ini, kopi gantung tersedia. Besoknya kopi habis jam enam, dan warungnya penuh tawa. Sejak itu, kata habis di warung itu artinya kabar baik.",
+  "theme": "kampung",
+  "built": "2026-12-09",
+  "dur": 48.6,
+  "wps": 1.95
+ },
+ "04_tawar_semangka": {
+  "title": "Ibu yang menawar semangka",
+  "hook": "Ibu ini menawar sampai penjual buah hampir menangis.",
+  "text": "Ibu ini menawar sampai penjual buah hampir menangis. Penjualnya sudah dua puluh tahun berjualan. Semangka dua puluh ribu. Ia menawar sepuluh ribu. Penjual tertawa: mana mungkin. Ia pura-pura pergi. Penjual langsung memanggil. Penjual turun jadi lima belas ribu. Ia menawar lima ribu, sambil mengambil tiga buah. Penjual berkeringat, kipasnya patah. Penjual pasrah. Ia malah menambah: sekalian dua belas buah. Pembeli lain mulai ikut antre menawar. Ternyata ia panitia lomba tujuh belasan untuk seratus anak. Penjual terdiam, lalu mengambil kalkulator. Hasilnya, semangka sepuluh ribu dan senyum gratis.",
+  "theme": "pasar",
+  "built": "2026-12-09",
+  "dur": 46.5,
+  "wps": 1.85
+ },
+ "05_nama_pelanggan": {
+  "title": "Petugas yang hafal nama",
+  "hook": "Petugas SPBU ini hafal nama semua pelanggan, kecuali satu.",
+  "text": "Petugas SPBU ini hafal nama semua pelanggan, kecuali satu. Namanya Dimas. Ia menyapa pelanggan satu per satu dengan nama. Tapi ada satu pengendara bertopi hitam yang selalu ia panggil: Pak. Dimas mencoba menebak: Budi? Andi? Joko? Selalu salah. Setiap kali Dimas salah, si topi hitam malah tertawa kecil. Si topi hitam hanya tersenyum, lalu pergi. Berbulan-bulan Dimas penasaran sampai tidak bisa tidur. Suatu pagi, ia akhirnya berkata: Nak, kembaliannya simpan saja. Ternyata itu ayah Dimas, yang diam-diam mampir setiap hari. Ia hanya ingin melihat anaknya bekerja dengan bangga. Besoknya, Dimas menyapa: selamat pagi, Bapak.",
+  "theme": "spbu",
+  "built": "2026-12-09",
+  "dur": 48.2,
+  "wps": 1.95
+ },
+ "06_ojek_telepon": {
+  "title": "Dulu ojek online artinya menelepon",
+  "hook": "Dulu, memesan ojek online berarti menelepon dan berdoa.",
+  "text": "Dulu, memesan ojek online berarti menelepon dan berdoa. Ojek pangkalan menunggu penumpang, sementara penumpang sibuk mencari ojek. Nadiem sendiri sering naik ojek dan kesal melihat waktu terbuang. Nadiem Makarim lalu membuka call center kecil dengan dua puluh pengemudi. Pemesan menelepon, operator bilang tunggu sebentar, lalu menghubungi pengemudi satu per satu. Kalau beruntung, ojeknya tiba dalam lima belas menit. Aplikasinya baru meluncur pada Januari 2015. Sekarang, cukup satu ketukan di layar ponsel. Pada 2019, mitra pengemudinya sudah lebih dari dua juta. Kantor pertama Gojek hanya seluas lima kali tujuh meter. Sekarang tidak ada lagi yang perlu berdoa.",
+  "theme": "kampung",
+  "built": "2026-12-09",
+  "dur": 49.0,
+  "wps": 1.96
+ },
+ "07_padi_salibu": {
+  "title": "Dipotong, Malah Panen Lagi",
+  "hook": "Sawah ini dipanen, lalu dipotong lagi — dan panennya datang dua kali.",
+  "text": "Sawah ini dipanen, lalu dipotong lagi — dan panennya datang dua kali. Tetangga Wiryo mengira sawahnya mati, karena tunggulnya tinggal sejengkal. Namanya Pak Wiryo, petani di Tanah Datar, yang tidak mau menanam ulang. Menanam ulang butuh benih baru, olah tanah, dan menunggu berbulan-bulan. Wiryo memotong tunggulnya dua puluh senti, lalu tujuh hari kemudian memangkasnya sampai tiga senti. Dari ruas bawah, tunas hijau tumbuh dan berakar baru, tanpa benih baru. Dua bulan kemudian, padi itu menguning lagi, dan karungnya terisi lima dari delapan. Panen kedua ini sekitar enam puluh dua persen dari panen pertama. Jadi satu kali tanam, bisa panen dua kali, tanpa olah tanah lagi.",
+  "theme": "kampung",
+  "built": "2026-12-10",
+  "dur": 51.3,
+  "wps": 2.05
+ },
+ "08_target_fixation": {
+  "title": "Makin Ditatap, Makin Nabrak",
+  "hook": "Makin ditatap, makin nabrak.",
+  "text": "Makin ditatap, makin nabrak. Jalan ini lurus, sepi, dan di ujung tikungannya berdiri satu tiang sendirian. Satu-satunya benda di sepanjang jalan. Tidak ada rumah, tidak ada pohon, tidak ada apa-apa. Tikungan kosong begini, masa ada yang nabrak tiang? kata Pak Darma, instruktur paling galak di lapangan ini. Bimo, muridnya, pasang rambu raksasa: JANGAN LIHAT TIANG. Di bawahnya papan: tujuh hari tanpa tabrakan. Bimo yakin rambu sebesar itu tidak mungkin dilewatkan mata. Seminggu kemudian, tiga motor sudah menabrak tiang yang sama. Satu demi satu, persis di titik yang sama. Papan itu berubah: tujuh jadi nol. Pak Darma turun tangan. Dua puluh empat kilometer per jam, dua tangan di stang, mata lurus ke depan, dan tetap saja, bruk, menabrak tiang. Tiang ditebang sampai tinggal tunggul. Seminggu kemudian, tunggul itu pun ditabrak lagi. Ini namanya target fixation. Setelah jalan kosong bermil-mil, mata kita mengunci ke satu-satunya benda yang menonjol. Cukup dua detik mata terkunci, tangan ikut membelokkan stang ke arah yang ditatap. Otak kita mengira mata sedang menghindar, padahal mata sedang memandu tangan. Mata mengunci, tangan mengikuti. Makin keras kau menatap tiang itu, makin lurus motormu menuju tiang itu. Bukan remnya yang gagal, bukan jalannya yang licin. Jadi kalau ada tiang di tikungan, lihat jalannya, bukan tiangnya.",
+  "theme": "kampung",
+  "built": "2026-12-10",
+  "dur": 64.7,
+  "wps": 3.15
+ }
+}

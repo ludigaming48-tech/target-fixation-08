@@ -1,0 +1,120 @@
+# Render 08_target_fixation "Makin Ditatap, Makin Nabrak" (animated-shorts-kit v2.3, lane isolasi)
+# 83,42 dtk, 2503 frame, 1080x1920 @30fps, komposisi "Video", VIDEO=08_target_fixation.
+# Suara: narator pria muda Indonesia (TTS gratis avocado_v2:vg_id_m41, -14,08 LUFS, TP -1,49) + SFX kit, tanpa bed musik.
+# Gates (hard=0) WAJIB lolos sebelum render. Mode test = 30 frame pertama (validasi pipeline:
+# frame harus tokoh/set, BUKAN blank/hitam). Mode full = MP4 penuh Lite + Full mode tajam +
+# contact sheet + qa_render.py. TIDAK ada mining / crypto — render video biasa (Remotion + Three.js).
+name: Render 08 target fixation
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = 30 frame pertama; full = MP4 penuh 2503 frame + QA"
+        required: true
+        default: test
+        type: choice
+        options: [test, full]
+      frames:
+        description: "Rentang frame mode test (diabaikan pada mode full)"
+        required: true
+        default: "0-29"
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    defaults:
+      run:
+        working-directory: code
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: code/package-lock.json
+      - name: Install headless-Chrome deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 libpango-1.0-0 libcairo2 ffmpeg python3
+          python3 -c "import numpy, PIL, cv2, sklearn; print('py deps OK')" || pip install --quiet numpy Pillow opencv-python-headless scikit-learn
+      - name: npm ci
+        run: npm ci --no-audit --no-fund
+      - name: Locate chrome-headless-shell
+        run: |
+          CHROME=$(ls node_modules/.remotion/chrome-headless-shell/*/linux64/chrome-headless-shell-linux64/chrome-headless-shell 2>/dev/null | head -1)
+          if [ -z "$CHROME" ]; then npx remotion browser ensure; CHROME=$(ls node_modules/.remotion/chrome-headless-shell/*/linux64/chrome-headless-shell-linux64/chrome-headless-shell | head -1); fi
+          echo "CHROME_EXECUTABLE=$CHROME" >> "$GITHUB_ENV"
+          test -x "$CHROME" && echo "chrome OK: $CHROME" || (echo "chrome NOT FOUND"; exit 1)
+      - name: Gates (hard=0 sebelum render)
+        run: npm run gates:target_fixation
+      - name: Render test frames
+        if: inputs.mode == 'test'
+        env:
+          VIDEO: 08_target_fixation
+          REMOTION_LOOK: lite
+          REMOTION_TMP: ${{ github.workspace }}/code/remotion-tmp
+        run: |
+          mkdir -p out/frames-test
+          npx remotion render src/index.ts Video out/chunk-test.mp4 --frames="${{ inputs.frames }}" --concurrency=2 --props=props_sharp.json
+          START="${{ inputs.frames }}"; START="${START%%-*}"
+          ffmpeg -y -v error -i out/chunk-test.mp4 -start_number "$START" out/frames-test/element-%04d.jpeg
+          echo "frames rendered:"; ls out/frames-test | wc -l
+      - name: Render full MP4 Lite (mode tajam)
+        if: inputs.mode == 'full'
+        env:
+          VIDEO: 08_target_fixation
+          REMOTION_LOOK: lite
+          REMOTION_TMP: ${{ github.workspace }}/code/remotion-tmp
+        run: |
+          npx remotion render src/index.ts Video out/08_target_fixation_v1_lite.mp4 --codec h264 --pixel-format=yuv420p --crf=16 --image-format=png --props=props_sharp.json --concurrency=2
+          ls -lh out/08_target_fixation_v1_lite.mp4
+          ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate,codec_name -of default=noprint_wrappers=1 out/08_target_fixation_v1_lite.mp4
+      - name: Render full MP4 Full (mode tajam)
+        if: inputs.mode == 'full'
+        env:
+          VIDEO: 08_target_fixation
+          REMOTION_LOOK: full
+          REMOTION_TMP: ${{ github.workspace }}/code/remotion-tmp
+        run: |
+          npx remotion render src/index.ts Video out/08_target_fixation_v1_full.mp4 --codec h264 --pixel-format=yuv420p --crf=16 --image-format=png --props=props_sharp.json --concurrency=2
+          ls -lh out/08_target_fixation_v1_full.mp4
+          ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate,codec_name -of default=noprint_wrappers=1 out/08_target_fixation_v1_full.mp4
+      - name: Contact sheets + QA (full saja)
+        if: inputs.mode == 'full'
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          python3 src/engine/tools/sheet.py out/08_target_fixation_v1_lite.mp4 out/v1_lite_sheets 0.5
+          python3 src/engine/tools/qa_render.py out/08_target_fixation_v1_lite.mp4 --look mixed --json out/v1_lite_qa.json 2>&1 | tee out/v1_lite_qa.txt
+          python3 src/engine/tools/qa_render.py out/08_target_fixation_v1_full.mp4 --look mixed --json out/v1_full_qa.json 2>&1 | tee out/v1_full_qa.txt
+          echo "QA selesai (lihat qa json/txt; PASS/FAIL tercatat di sana)"
+      - name: Upload artifact (test frames)
+        if: inputs.mode == 'test'
+        uses: actions/upload-artifact@v4
+        with:
+          name: target-fixation-test-frames
+          path: code/out/frames-test
+          retention-days: 5
+          if-no-files-found: error
+      - name: Upload artifact (full MP4 + QA + sheets)
+        if: inputs.mode == 'full'
+        uses: actions/upload-artifact@v4
+        with:
+          name: target-fixation-v1-mp4
+          path: |
+            code/out/08_target_fixation_v1_lite.mp4
+            code/out/08_target_fixation_v1_full.mp4
+            code/out/v1_lite_qa.json
+            code/out/v1_full_qa.json
+            code/out/v1_lite_qa.txt
+            code/out/v1_full_qa.txt
+            code/out/v1_lite_sheets
+          retention-days: 14
+          if-no-files-found: error

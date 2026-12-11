@@ -1,0 +1,12 @@
+{
+  "note": "Things the factory refuses to repeat from the analysed reference (references/09). Add every new reference you study here.",
+  "phrases": ["nyolong bensin", "tanpa nyentuh tangki", "kotak kecil nyambung", "layar pompa", "nol, pak", "mulai, pak", "kurang sebotol", "berita acara uji tera", "pengawas spbu"],
+  "costumes": [
+    {"name": "petugas SPBU (ref)", "main": "#2f9a8a", "hat": "#26324e"},
+    {"name": "pengawas (ref)", "main": "#e0a62a", "hat": null},
+    {"name": "ojol hijau (ref)", "main": "#2f8a50", "hat": "#2e8b57"},
+    {"name": "polisi cokelat (ref)", "main": "#7a4a2a", "hat": "#5a3a22"},
+    {"name": "montir (ref)", "main": "#2a3a66", "hat": "#a8322a"},
+    {"name": "penera khaki (ref)", "main": "#c9a45c", "hat": null}
+  ]
+}

@@ -1,0 +1,12 @@
+[hook] Rating ojol ini jeblok tiap hari, tapi tidak ada yang tega memecatnya.
+[warung] Namanya Rudi. Pesanannya selalu telat dua puluh menit.
+[complain] Pelanggan marah, dan koordinator pangkalan sampai pusing.
+[bengkel] Rudi servis motornya. Kata montir, mesinnya sehat.
+[gauge] Bensinnya pun penuh.
+[decide] Akhirnya koordinator memutuskan membuntuti Rudi.
+[follow] Rudi melaju kencang, lalu mendadak berhenti.
+[stop] Seorang kakek kesulitan menyeberang. Rudi menuntunnya pelan-pelan.
+[push] Lalu motor Bu Ratna mogok. Rudi ikut mendorong.
+[arrive] Rudi tiba terlambat, dan pelanggan sudah siap marah.
+[twist] Tapi kakek tadi ternyata ayahnya, dan ia berterima kasih.
+[end] Rating naik jadi lima, tapi besoknya Rudi tetap telat.

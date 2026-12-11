@@ -1,0 +1,974 @@
+{
+ "_note": "Spec 08_target_fixation v1 (LEMBAR + VISUALISASI 11 Des 2026). Durasi per shot (dur) adalah ESTIMASI factory yang dikompresi agar total <= 65 dtk (batas keras profil id-viral): jumlah dur 64,3 dtk + 0,4 = 64,7 dtk. Naskah asli 204 kata butuh ~82,5 dtk pada 2,47 kata/dtk (LEMBAR §A, alasan tertulis); timeline nyata akan diganti timeline.py dari episodes/08_target_fixation/voice.wav + words.json saat suara jadi (build ulang). Karena kompresi ini, wps estimasi 3,15 (warning, bukan FAIL). Teks TANPA penanda *kata* (sengaja): sistem caption episode ini kata-per-kata TANPA kata kuning (VISUALISASI §6); *kata* di LEMBAR hanya penanda penekanan narator. Whip diletakkan di S7 (batas S6->S7, LEMBAR §B #18). Theme 'kampung' = placeholder factory (THEMES hanya kampung/spbu/pasar); set.tsx me-render KampungWorld sampai TikunganWorld dibangun di kit (LEMBAR §E #2). Aksi LEMBAR yang tidak ada di rig dipetakan: ride->rider+motor, crash->slump, count->point/think, saw->push, nod->proud.",
+ "claims": [],
+ "fiction": true,
+ "hd": {
+  "strict": true
+ },
+ "id": "08_target_fixation",
+ "lang": "id",
+ "look": "mixed",
+ "output": {
+  "fps": 30,
+  "height": 1920,
+  "width": 1080
+ },
+ "profile": "id-viral",
+ "props": {
+  "diagram": {
+   "at": [
+    7,
+    1.5,
+    0.5
+   ],
+   "r": 1.5
+  },
+  "papan": {
+   "at": [
+    9,
+    1.3,
+    -2
+   ],
+   "r": 0.8
+  },
+  "rambu": {
+   "at": [
+    12,
+    2.0,
+    -1
+   ],
+   "r": 1.2
+  },
+  "stang": {
+   "at": [
+    0,
+    1.0,
+    8
+   ],
+   "r": 0.8
+  },
+  "tiang": {
+   "at": [
+    10,
+    2.2,
+    -2
+   ],
+   "r": 1.0
+  },
+  "tunggul": {
+   "at": [
+    10,
+    0.5,
+    -2
+   ],
+   "r": 0.6
+  }
+ },
+ "shots": [
+  {
+   "beat": "hook",
+   "cam": [
+    {
+     "az": 0,
+     "el": 6,
+     "fov": 48,
+     "push": 1.05,
+     "size": "FS",
+     "sub": "prop:tiang"
+    },
+    {
+     "at": "word:nabrak",
+     "az": 10,
+     "dur": 0.7,
+     "el": 4,
+     "fov": 42,
+     "lead": 0.3,
+     "move": "arc",
+     "push": 1.05,
+     "size": "MS",
+     "sub": "bimo"
+    }
+   ],
+   "cars": [
+    {
+     "col": "#c0392b",
+     "id": "a",
+     "kind": "ride",
+     "path": [
+      [
+       0,
+       -8,
+       0
+      ],
+      [
+       69,
+       9,
+       -1.5
+      ]
+     ]
+    }
+   ],
+   "dur": 2.3,
+   "name": "hook",
+   "people": [
+    {
+     "expr": "smug",
+     "rider": "a",
+     "who": "bimo"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "whoosh",
+     "vol": 0.5
+    }
+   ],
+   "text": "Makin ditatap, makin nabrak.",
+   "tod": "day"
+  },
+  {
+   "beat": "keanehan",
+   "cam": [
+    {
+     "az": -15,
+     "el": 4,
+     "fov": 40,
+     "push": 0.94,
+     "size": "WS",
+     "sub": "bimo"
+    },
+    {
+     "at": "word:tiang",
+     "az": 10,
+     "dur": 0.7,
+     "el": 4,
+     "fov": 42,
+     "lead": 0.3,
+     "move": "arc",
+     "push": 1.0,
+     "size": "MS",
+     "sub": "sari"
+    }
+   ],
+   "cars": [
+    {
+     "col": "#c0392b",
+     "id": "a",
+     "kind": "ride",
+     "path": [
+      [
+       0,
+       -14,
+       0
+      ],
+      [
+       210,
+       8,
+       -1
+      ]
+     ]
+    }
+   ],
+   "dur": 7.0,
+   "name": "setup",
+   "people": [
+    {
+     "expr": "neutral",
+     "rider": "a",
+     "who": "bimo"
+    },
+    {
+     "act": "point",
+     "at": [
+      -8,
+      2.5
+     ],
+     "expr": "worried",
+     "gaze": [
+      10,
+      -2
+     ],
+     "who": "sari"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "word:tiang",
+     "src": "tick",
+     "vol": 0.3
+    }
+   ],
+   "text": "Jalan ini lurus, sepi, dan di ujung tikungannya berdiri satu tiang sendirian. Satu-satunya benda di sepanjang jalan. Tidak ada rumah, tidak ada pohon, tidak ada apa-apa.",
+   "tod": "day"
+  },
+  {
+   "beat": "saksi",
+   "cam": [
+    {
+     "az": 10,
+     "el": 3,
+     "fov": 36,
+     "push": 1.05,
+     "size": "MCU",
+     "sub": "darma"
+    },
+    {
+     "at": "word:galak",
+     "az": -10,
+     "dur": 0.7,
+     "el": 4,
+     "fov": 42,
+     "lead": 0.3,
+     "move": "arc",
+     "push": 1.0,
+     "size": "MCU",
+     "sub": "sari"
+    }
+   ],
+   "dur": 5.1,
+   "name": "mengejek",
+   "overlays": [
+    {
+     "at": "+0",
+     "dur": 2.5,
+     "kind": "chip",
+     "pos": "tl",
+     "text": "TOKOH FIKTIF"
+    }
+   ],
+   "people": [
+    {
+     "acts": [
+      [
+       0,
+       "talk",
+       "smug"
+      ],
+      [
+       76,
+       "shrug",
+       "smug"
+      ]
+     ],
+     "at": [
+      -6,
+      2.5
+     ],
+     "talk": true,
+     "who": "darma"
+    },
+    {
+     "act": "lookSide",
+     "at": [
+      -4,
+      2.5
+     ],
+     "expr": "neutral",
+     "who": "sari"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "word:nabrak",
+     "src": "pop",
+     "vol": 0.5
+    }
+   ],
+   "text": "Tikungan kosong begini, masa ada yang nabrak tiang? kata Pak Darma, instruktur paling galak di lapangan ini.",
+   "tod": "day"
+  },
+  {
+   "beat": "penyelidikan",
+   "cam": [
+    {
+     "az": 0,
+     "el": 5,
+     "fov": 44,
+     "push": 1.0,
+     "size": "MS",
+     "sub": "bimo"
+    },
+    {
+     "at": "word:tiang",
+     "az": 0,
+     "dur": 0.7,
+     "el": 5,
+     "fov": 36,
+     "lead": 0.3,
+     "move": "arc",
+     "push": 1.03,
+     "size": "CU",
+     "sub": "prop:rambu"
+    }
+   ],
+   "dur": 2.7,
+   "name": "rambu",
+   "people": [
+    {
+     "acts": [
+      [
+       0,
+       "present",
+       "proud"
+      ],
+      [
+       40,
+       "point",
+       "proud"
+      ]
+     ],
+     "at": [
+      11,
+      0.5
+     ],
+     "who": "bimo"
+    },
+    {
+     "act": "point",
+     "at": [
+      9,
+      1.0
+     ],
+     "expr": "neutral",
+     "who": "sari"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "word:tiang",
+     "src": "stamp",
+     "vol": 0.5
+    }
+   ],
+   "text": "Bimo, muridnya, pasang rambu raksasa: JANGAN LIHAT TIANG.",
+   "tod": "day"
+  },
+  {
+   "beat": "petunjuk",
+   "cam": [
+    {
+     "az": 0,
+     "el": 5,
+     "fov": 36,
+     "push": 1.0,
+     "size": "CU",
+     "sub": "prop:papan"
+    },
+    {
+     "at": "word:tujuh",
+     "az": -10,
+     "dur": 0.7,
+     "el": 4,
+     "fov": 42,
+     "lead": 0.3,
+     "move": "arc",
+     "push": 1.04,
+     "size": "MCU",
+     "sub": "sari"
+    }
+   ],
+   "dur": 5.1,
+   "name": "papan",
+   "overlays": [
+    {
+     "at": "word:tujuh",
+     "dur": 2.5,
+     "kind": "counter",
+     "pos": "mid",
+     "sub": "TANPA TABRAKAN",
+     "text": "7 HARI"
+    }
+   ],
+   "people": [
+    {
+     "act": "point",
+     "at": [
+      7.0,
+      0.3
+     ],
+     "expr": "proud",
+     "who": "bimo"
+    },
+    {
+     "acts": [
+      [
+       0,
+       "point",
+       "happy"
+      ],
+      [
+       76,
+       "think",
+       "happy"
+      ]
+     ],
+     "at": [
+      7,
+      1.5
+     ],
+     "who": "sari"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "word:tujuh",
+     "src": "tick",
+     "vol": 0.4
+    }
+   ],
+   "text": "Di bawahnya papan: tujuh hari tanpa tabrakan. Bimo yakin rambu sebesar itu tidak mungkin dilewatkan mata.",
+   "tod": "day"
+  },
+  {
+   "beat": "petunjuk",
+   "cam": [
+    {
+     "az": 0,
+     "el": 6,
+     "fov": 36,
+     "push": 1.0,
+     "size": "CU",
+     "sub": "prop:tiang"
+    },
+    {
+     "at": "word:nol",
+     "az": 10,
+     "dur": 0.7,
+     "el": 3,
+     "fov": 36,
+     "lead": 0.3,
+     "move": "arc",
+     "push": 1.0,
+     "size": "CU",
+     "sub": "prop:papan"
+    }
+   ],
+   "cars": [
+    {
+     "col": "#e9ecf2",
+     "id": "a",
+     "kind": "ride",
+     "path": [
+      [
+       0,
+       -14,
+       0
+      ],
+      [
+       60,
+       9,
+       -1.5
+      ]
+     ]
+    },
+    {
+     "col": "#3a7fd0",
+     "id": "b",
+     "kind": "ride",
+     "path": [
+      [
+       70,
+       -14,
+       1.2
+      ],
+      [
+       130,
+       9,
+       -0.3
+      ]
+     ]
+    },
+    {
+     "col": "#f2c230",
+     "id": "c",
+     "kind": "ride",
+     "path": [
+      [
+       140,
+       -14,
+       -1.2
+      ],
+      [
+       189,
+       9,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "dur": 6.3,
+   "name": "montase",
+   "overlays": [
+    {
+     "at": "word:tiga",
+     "dur": 2.5,
+     "kind": "counter",
+     "pos": "mid",
+     "text": "TABRAKAN: 3"
+    },
+    {
+     "at": "word:nol",
+     "dur": 2.5,
+     "kind": "counter",
+     "pos": "mid",
+     "sub": "HARI TANPA TABRAKAN",
+     "text": "7 → 0"
+    }
+   ],
+   "people": [
+    {
+     "acts": [
+      [
+       0,
+       "point",
+       "surprised"
+      ],
+      [
+       94,
+       "think",
+       "worried"
+      ]
+     ],
+     "at": [
+      -8,
+      2.5
+     ],
+     "who": "sari"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "word:menabrak",
+     "src": "hit",
+     "vol": 0.5
+    },
+    {
+     "at": "word:nol",
+     "src": "pop",
+     "vol": 0.5
+    }
+   ],
+   "text": "Seminggu kemudian, tiga motor sudah menabrak tiang yang sama. Satu demi satu, persis di titik yang sama. Papan itu berubah: tujuh jadi nol.",
+   "tod": "day"
+  },
+  {
+   "beat": "petunjuk",
+   "cam": [
+    {
+     "az": 0,
+     "el": 5,
+     "fov": 44,
+     "push": 1.0,
+     "size": "MS",
+     "sub": "darma"
+    },
+    {
+     "at": "word:bruk",
+     "az": 10,
+     "dur": 0.7,
+     "el": 3,
+     "fov": 32,
+     "lead": 0.3,
+     "move": "arc",
+     "push": 1.04,
+     "size": "CU",
+     "sub": "darma"
+    }
+   ],
+   "cars": [
+    {
+     "col": "#4f7a5a",
+     "id": "a",
+     "kind": "ride",
+     "path": [
+      [
+       0,
+       -14,
+       0
+      ],
+      [
+       210,
+       9,
+       -1.5
+      ]
+     ]
+    }
+   ],
+   "dur": 7.0,
+   "fx": [
+    {
+     "a": 0.8,
+     "at": "word:bruk",
+     "kind": "kick",
+     "z": 0.06
+    }
+   ],
+   "name": "tabrakan",
+   "overlays": [
+    {
+     "at": "word:empat",
+     "dur": 2.5,
+     "kind": "counter",
+     "pos": "mid",
+     "text": "24 KM/JAM"
+    }
+   ],
+   "people": [
+    {
+     "acts": [
+      [
+       0,
+       "idle",
+       "smug"
+      ],
+      [
+       160,
+       "slump",
+       "angry"
+      ]
+     ],
+     "rider": "a",
+     "who": "darma"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "riser",
+     "vol": 0.4
+    },
+    {
+     "at": "word:bruk",
+     "src": "hit",
+     "vol": 0.5
+    }
+   ],
+   "text": "Pak Darma turun tangan. Dua puluh empat kilometer per jam, dua tangan di stang, mata lurus ke depan, dan tetap saja, bruk, menabrak tiang.",
+   "tod": "day",
+   "transition": "whip"
+  },
+  {
+   "beat": "petunjuk",
+   "cam": [
+    {
+     "az": 0,
+     "el": 6,
+     "fov": 50,
+     "push": 0.96,
+     "size": "WS",
+     "sub": "darma"
+    },
+    {
+     "at": "word:tunggul",
+     "az": 0,
+     "dur": 0.7,
+     "el": 3,
+     "fov": 36,
+     "lead": 0.3,
+     "move": "arc",
+     "push": 1.03,
+     "size": "CU",
+     "sub": "prop:tunggul"
+    }
+   ],
+   "cars": [
+    {
+     "col": "#c0392b",
+     "id": "b",
+     "kind": "ride",
+     "path": [
+      [
+       100,
+       -14,
+       0
+      ],
+      [
+       210,
+       9,
+       -1.2
+      ]
+     ]
+    }
+   ],
+   "dur": 7.0,
+   "fx": [
+    {
+     "a": 0.8,
+     "at": "word:ditabrak",
+     "kind": "kick",
+     "z": 0.06
+    }
+   ],
+   "name": "tunggul",
+   "people": [
+    {
+     "acts": [
+      [
+       0,
+       "push",
+       "angry"
+      ],
+      [
+       105,
+       "tired",
+       "tired"
+      ]
+     ],
+     "at": [
+      8,
+      0
+     ],
+     "who": "darma"
+    },
+    {
+     "acts": [
+      [
+       0,
+       "idle",
+       "worried"
+      ],
+      [
+       180,
+       "slump",
+       "surprised"
+      ]
+     ],
+     "rider": "b",
+     "who": "bimo"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "riser",
+     "vol": 0.4
+    },
+    {
+     "at": "word:ditabrak",
+     "src": "hit",
+     "vol": 0.5
+    }
+   ],
+   "text": "Tiang ditebang sampai tinggal tunggul. Seminggu kemudian, tunggul itu pun ditabrak lagi.",
+   "tod": "day"
+  },
+  {
+   "beat": "jawaban",
+   "cam": [
+    {
+     "az": 0,
+     "el": 6,
+     "fov": 36,
+     "push": 1.03,
+     "size": "ECU",
+     "sub": "prop:diagram"
+    },
+    {
+     "at": "word:dua",
+     "az": 10,
+     "dur": 0.7,
+     "el": 3,
+     "fov": 36,
+     "lead": 0.3,
+     "move": "arc",
+     "push": 1.03,
+     "size": "ECU",
+     "sub": "prop:diagram"
+    }
+   ],
+   "dur": 11.7,
+   "name": "mekanisme",
+   "overlays": [
+    {
+     "at": "+0",
+     "dur": 3.0,
+     "kind": "chip",
+     "pos": "tl",
+     "text": "TARGET FIXATION"
+    },
+    {
+     "at": "word:target",
+     "dur": 3.0,
+     "kind": "callout",
+     "pos": "mid",
+     "text": "MATA → TANGAN → STANG"
+    },
+    {
+     "at": "word:dua",
+     "dur": 2.5,
+     "kind": "counter",
+     "pos": "mid",
+     "text": "2 DETIK"
+    }
+   ],
+   "people": [
+    {
+     "act": "present",
+     "at": [
+      7,
+      0.5
+     ],
+     "expr": "neutral",
+     "who": "bimo"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "word:target",
+     "src": "pop",
+     "vol": 0.5
+    },
+    {
+     "at": "word:dua",
+     "src": "tick",
+     "vol": 0.4
+    }
+   ],
+   "text": "Ini namanya target fixation. Setelah jalan kosong bermil-mil, mata kita mengunci ke satu-satunya benda yang menonjol. Cukup dua detik mata terkunci, tangan ikut membelokkan stang ke arah yang ditatap. Otak kita mengira mata sedang menghindar, padahal mata sedang memandu tangan.",
+   "tod": "golden",
+   "transition": "flash"
+  },
+  {
+   "beat": "jawaban",
+   "cam": [
+    {
+     "az": 0,
+     "el": 0,
+     "fov": 34,
+     "push": 1.0,
+     "size": "MS",
+     "sub": "prop:stang"
+    },
+    {
+     "at": "word:tiang",
+     "az": 0,
+     "dur": 0.7,
+     "el": 0,
+     "fov": 34,
+     "lead": 0.3,
+     "move": "arc",
+     "push": 1.0,
+     "size": "CU",
+     "sub": "prop:tiang"
+    }
+   ],
+   "cars": [
+    {
+     "col": "#c0392b",
+     "id": "a",
+     "kind": "ride",
+     "path": [
+      [
+       0,
+       -6,
+       0
+      ],
+      [
+       210,
+       8,
+       -1
+      ]
+     ]
+    }
+   ],
+   "dur": 7.0,
+   "name": "pov",
+   "people": [
+    {
+     "expr": "worried",
+     "rider": "a",
+     "who": "bimo"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "whoosh",
+     "vol": 0.5
+    }
+   ],
+   "text": "Mata mengunci, tangan mengikuti. Makin keras kau menatap tiang itu, makin lurus motormu menuju tiang itu. Bukan remnya yang gagal, bukan jalannya yang licin.",
+   "tod": "golden"
+  },
+  {
+   "beat": "penutup",
+   "cam": [
+    {
+     "az": 0,
+     "el": 5,
+     "fov": 44,
+     "push": 1.06,
+     "size": "MS",
+     "sub": "bimo"
+    },
+    {
+     "at": "word:jalannya",
+     "az": 10,
+     "dur": 0.7,
+     "el": 3,
+     "fov": 32,
+     "lead": 0.3,
+     "move": "arc",
+     "push": 1.06,
+     "size": "CU",
+     "sub": "bimo"
+    }
+   ],
+   "dur": 3.1,
+   "name": "penutup",
+   "people": [
+    {
+     "act": "present",
+     "at": [
+      6,
+      1.5
+     ],
+     "expr": "happy",
+     "who": "bimo"
+    },
+    {
+     "act": "proud",
+     "at": [
+      8,
+      1.5
+     ],
+     "expr": "proud",
+     "who": "darma"
+    },
+    {
+     "act": "cheer",
+     "at": [
+      7,
+      2.5
+     ],
+     "expr": "happy",
+     "who": "sari"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "word:jalannya",
+     "src": "ding",
+     "vol": 0.45
+    }
+   ],
+   "text": "Jadi kalau ada tiang di tikungan, lihat jalannya, bukan tiangnya.",
+   "tod": "golden"
+  }
+ ],
+ "style": "misteri",
+ "theme": "kampung",
+ "title": "Makin Ditatap, Makin Nabrak",
+ "world": {
+  "bengkel": "BENGKEL KECIL",
+  "bengkelBg": "#474542",
+  "warung": "POS LATIHAN",
+  "tikungan": true
+ }
+}

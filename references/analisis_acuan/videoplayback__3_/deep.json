@@ -1,0 +1,156 @@
+{
+ "file": "videoplayback__3_.mp4",
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration_s": 59.1,
+  "bitrate_kbps": 1061,
+  "has_audio": false,
+  "codec": "h264"
+ },
+ "cuts": {
+  "count": 2,
+  "shot_len_mean_s": 19.7,
+  "median_s": 20.67,
+  "min_s": 17.43,
+  "max_s": 21.0,
+  "cv": 0.08,
+  "under_1s": 0,
+  "1_2s": 0,
+  "2_4s": 0,
+  "4s_plus": 3,
+  "first_5s_cuts": 0,
+  "cuts_per_10s": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   0
+  ],
+  "soft_events_thr0.1": 30,
+  "visual_change_events_per_10s": 5.1,
+  "edit_style": "continuous-camera"
+ },
+ "camera": {
+  "shots_by_class": {
+   "object-motion": 3
+  },
+  "seconds_by_class": {
+   "object-motion": 59.1
+  },
+  "moving_share_pct": 0.0,
+  "median_push_zoom_per_s": 0.0,
+  "shake_median": 0.059,
+  "flash_frames": 1,
+  "pattern_first_14": [
+   "object-motion",
+   "object-motion",
+   "object-motion"
+  ],
+  "window_share_pct": {
+   "cut": 3.4,
+   "object-motion": 37.3,
+   "pan-R": 3.4,
+   "pull-out": 13.6,
+   "push-in": 23.7,
+   "shake": 15.3,
+   "tilt-up": 3.4
+  },
+  "moving_windows_pct": 44.1
+ },
+ "sharpness": {
+  "lapvar_native_median": 200.7,
+  "lapvar_native_p10": 87.6,
+  "lapvar_at_1080w_median": 32.2,
+  "lapvar_at_1080w_p10": 14.9
+ },
+ "color": {
+  "palette": [
+   {
+    "hex": "#383139",
+    "share": 0.223
+   },
+   {
+    "hex": "#504645",
+    "share": 0.192
+   },
+   {
+    "hex": "#25202b",
+    "share": 0.184
+   },
+   {
+    "hex": "#6e5e54",
+    "share": 0.147
+   },
+   {
+    "hex": "#917d6c",
+    "share": 0.11
+   },
+   {
+    "hex": "#c3a685",
+    "share": 0.064
+   },
+   {
+    "hex": "#eadac6",
+    "share": 0.055
+   },
+   {
+    "hex": "#4fa4f3",
+    "share": 0.025
+   }
+  ],
+  "mean_saturation": 0.309,
+  "mean_value": 0.41,
+  "luma_contrast_std": 0.196,
+  "warm_share_of_saturated": 0.55,
+  "vignette_corner_to_center": 0.75
+ },
+ "composition_proxy": {
+  "ball_head_detected_pct": 13.5,
+  "head_diameter_pct_width_median": 18.8,
+  "shot_size_share": {
+   "FS": 20.0,
+   "MCU": 35.0,
+   "MS": 45.0
+  },
+  "head_center_x_pct_median": 51.4,
+  "head_center_y_pct_median": 50.7,
+  "head_on_third_line_pct": 65.0
+ },
+ "captions": {
+  "present": true,
+  "line_center_y_pct": 69.4,
+  "letter_height_pct_of_frame": 2.19,
+  "frames_with_caption_pct": 86.5,
+  "caption_changes": 48,
+  "changes_per_s_when_on": 0.94,
+  "on_time_s": 51.2,
+  "sample_text": [
+   "$ ; a ‘two rote,",
+   "down",
+   "— because",
+   "holds",
+   "friend!",
+   "whether",
+   "spins",
+   "haircut",
+   "barber",
+   "disaster"
+  ],
+  "text_rgb": [
+   255,
+   255,
+   255
+  ]
+ },
+ "audio": {
+  "present": false
+ },
+ "edge": {
+  "edge_ratio_median": 0.328,
+  "edge_ratio_p10": 0.228,
+  "soft_share_pct(<0.6*median)": 3.4
+ }
+}

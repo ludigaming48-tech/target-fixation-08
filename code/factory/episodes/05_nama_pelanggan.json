@@ -1,0 +1,835 @@
+{
+ "id": "05_nama_pelanggan",
+ "title": "Petugas yang hafal nama",
+ "lang": "id",
+ "profile": "id-viral",
+ "style": "hangat",
+ "theme": "spbu",
+ "fiction": true,
+ "claims": [],
+ "world": {},
+ "props": {
+  "layar": {
+   "at": [
+    0,
+    1.4,
+    7.5
+   ],
+   "r": 0.42
+  }
+ },
+ "shots": [
+  {
+   "name": "hook",
+   "beat": "hook",
+   "text": "Petugas SPBU ini hafal nama semua pelanggan, *kecuali satu*.",
+   "people": [
+    {
+     "who": "operator",
+     "at": "spbu.p2",
+     "dx": 1.0,
+     "act": "idle",
+     "expr": "happy",
+     "gaze": "cam"
+    }
+   ],
+   "pumps": [
+    {
+     "n": 2,
+     "at": "pump.2",
+     "rp": 0,
+     "liter": 0,
+     "dur": 60
+    }
+   ],
+   "cam": [
+    {
+     "sub": "operator",
+     "size": "FS",
+     "az": -20,
+     "el": 4,
+     "fov": 46,
+     "push": 1.06
+    }
+   ]
+  },
+  {
+   "name": "dimas",
+   "beat": "tokoh",
+   "text": "Namanya Dimas. Ia menyapa pelanggan satu per satu dengan nama.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "park",
+     "at": [
+      0,
+      9.7
+     ],
+     "ry": "S",
+     "col": "violet",
+     "box": "orange"
+    }
+   ],
+   "people": [
+    {
+     "who": "operator",
+     "at": "spbu.p2",
+     "dx": 1.0,
+     "act": "talk",
+     "expr": "happy",
+     "talk": true
+    },
+    {
+     "who": "rudi",
+     "rider": "a",
+     "expr": "happy"
+    }
+   ],
+   "pumps": [
+    {
+     "n": 2,
+     "at": "pump.2",
+     "rp": 0,
+     "liter": 0,
+     "dur": 60
+    }
+   ],
+   "cam": [
+    {
+     "sub": "operator",
+     "size": "MCU",
+     "az": -15,
+     "el": 3,
+     "fov": 36
+    },
+    {
+     "sub": "rudi",
+     "size": "CU",
+     "az": 25,
+     "el": 3,
+     "fov": 32,
+     "at": "word:satu",
+     "lead": 0.3,
+     "dur": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "name": "topi",
+   "beat": "keluhan",
+   "text": "Tapi ada satu pengendara ber*topi hitam* yang selalu ia panggil: Pak.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "park",
+     "at": [
+      0,
+      9.7
+     ],
+     "ry": "S",
+     "col": "teal",
+     "box": "orange"
+    }
+   ],
+   "people": [
+    {
+     "who": "operator",
+     "at": "spbu.p2",
+     "dx": 1.0,
+     "act": "point",
+     "expr": "worried",
+     "talk": true
+    },
+    {
+     "who": "kakek",
+     "rider": "a",
+     "expr": "happy"
+    }
+   ],
+   "pumps": [
+    {
+     "n": 2,
+     "at": "pump.2",
+     "rp": 0,
+     "liter": 0,
+     "dur": 60
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "operator",
+      "kakek"
+     ],
+     "size": "MS",
+     "az": -30,
+     "el": 5,
+     "fov": 42,
+     "push": 1.04
+    },
+    {
+     "sub": "kakek",
+     "size": "CU",
+     "az": 20,
+     "el": 3,
+     "fov": 32,
+     "at": "word:hitam",
+     "lead": 0.3,
+     "dur": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "+0.2",
+     "src": "pop",
+     "vol": 0.45
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "SI TOPI HITAM",
+     "at": "+0.2",
+     "dur": 2.4,
+     "pos": "tl"
+    }
+   ]
+  },
+  {
+   "name": "tebak",
+   "beat": "usaha",
+   "text": "Dimas mencoba menebak: Budi? Andi? Joko? Selalu salah.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "park",
+     "at": [
+      0,
+      9.7
+     ],
+     "ry": "S",
+     "col": "teal",
+     "box": "orange"
+    }
+   ],
+   "people": [
+    {
+     "who": "operator",
+     "at": "spbu.p2",
+     "dx": 1.0,
+     "acts": [
+      [
+       0,
+       "think",
+       "worried"
+      ],
+      [
+       60,
+       "shrug",
+       "sad"
+      ]
+     ]
+    },
+    {
+     "who": "kakek",
+     "rider": "a",
+     "expr": "smirk"
+    }
+   ],
+   "pumps": [
+    {
+     "n": 2,
+     "at": "pump.2",
+     "rp": 0,
+     "liter": 0,
+     "dur": 60
+    }
+   ],
+   "cam": [
+    {
+     "sub": "operator",
+     "size": "MCU",
+     "az": -15,
+     "el": 3,
+     "fov": 36
+    },
+    {
+     "sub": "kakek",
+     "size": "CU",
+     "az": 20,
+     "el": 3,
+     "fov": 32,
+     "at": "word:joko",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "name": "tertawa",
+   "beat": "usaha",
+   "text": "Setiap kali Dimas salah, si topi hitam malah tertawa kecil.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "park",
+     "at": [
+      0,
+      9.7
+     ],
+     "ry": "S",
+     "col": "teal",
+     "box": "orange"
+    }
+   ],
+   "people": [
+    {
+     "who": "kakek",
+     "rider": "a",
+     "acts": [
+      [
+       0,
+       "idle",
+       "happy"
+      ],
+      [
+       40,
+       "bounce",
+       "happy"
+      ]
+     ]
+    },
+    {
+     "who": "operator",
+     "at": "spbu.p2",
+     "dx": 1.0,
+     "act": "shrug",
+     "expr": "sad"
+    }
+   ],
+   "pumps": [
+    {
+     "n": 2,
+     "at": "pump.2",
+     "rp": 0,
+     "liter": 0,
+     "dur": 60
+    }
+   ],
+   "cam": [
+    {
+     "sub": "kakek",
+     "size": "MCU",
+     "az": 20,
+     "el": 3,
+     "fov": 36
+    },
+    {
+     "sub": "operator",
+     "size": "CU",
+     "az": -20,
+     "el": 3,
+     "fov": 32,
+     "at": "word:malah",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "name": "pergi",
+   "beat": "usaha",
+   "text": "Si topi hitam hanya tersenyum, lalu pergi.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "ride",
+     "path": [
+      [
+       0,
+       0,
+       9.7
+      ],
+      [
+       40,
+       0,
+       11.8
+      ],
+      [
+       110,
+       12,
+       14.6
+      ]
+     ],
+     "col": "teal",
+     "box": "orange"
+    }
+   ],
+   "people": [
+    {
+     "who": "kakek",
+     "rider": "a",
+     "expr": "happy"
+    },
+    {
+     "who": "operator",
+     "at": "spbu.p2",
+     "dx": 1.0,
+     "act": "idle",
+     "expr": "surprised"
+    }
+   ],
+   "pumps": [
+    {
+     "n": 2,
+     "at": "pump.2",
+     "rp": [
+      0,
+      60000,
+      60
+     ],
+     "liter": [
+      0,
+      6,
+      60
+     ],
+     "dur": 60,
+     "run": true
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "kakek",
+      "operator"
+     ],
+     "size": "FS",
+     "az": -35,
+     "el": 6,
+     "fov": 44,
+     "push": 1.03
+    },
+    {
+     "sub": "prop:layar",
+     "size": "ECU",
+     "az": 0,
+     "el": 10,
+     "fov": 30,
+     "at": "word:tersenyum",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.6,
+     "ecu": true
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "name": "insomnia",
+   "beat": "usaha",
+   "text": "Berbulan-bulan Dimas penasaran sampai tidak bisa tidur.",
+   "people": [
+    {
+     "who": "operator",
+     "at": "spbu.p2",
+     "dx": 1.0,
+     "act": "slump",
+     "expr": "tired",
+     "gaze": "cam"
+    }
+   ],
+   "pumps": [
+    {
+     "n": 2,
+     "at": "pump.2",
+     "rp": 0,
+     "liter": 0,
+     "dur": 60
+    }
+   ],
+   "cam": [
+    {
+     "sub": "operator",
+     "size": "MCU",
+     "az": 15,
+     "el": 3,
+     "fov": 36
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "name": "nak",
+   "beat": "kejutan",
+   "text": "Suatu pagi, ia akhirnya berkata: Nak, kembaliannya simpan saja.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "park",
+     "at": [
+      0,
+      9.7
+     ],
+     "ry": "S",
+     "col": "teal",
+     "box": "orange"
+    }
+   ],
+   "people": [
+    {
+     "who": "kakek",
+     "rider": "a",
+     "acts": [
+      [
+       0,
+       "talk",
+       "happy"
+      ]
+     ],
+     "talk": true
+    },
+    {
+     "who": "operator",
+     "at": "spbu.p2",
+     "dx": 1.0,
+     "act": "idle",
+     "expr": "surprised"
+    }
+   ],
+   "pumps": [
+    {
+     "n": 2,
+     "at": "pump.2",
+     "rp": 0,
+     "liter": 0,
+     "dur": 60
+    }
+   ],
+   "cam": [
+    {
+     "sub": "kakek",
+     "size": "MCU",
+     "az": 20,
+     "el": 3,
+     "fov": 36
+    },
+    {
+     "sub": "operator",
+     "size": "CU",
+     "az": -20,
+     "el": 3,
+     "fov": 32,
+     "at": "word:simpan",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "name": "ayah",
+   "beat": "kejutan",
+   "text": "Ternyata itu *ayah Dimas*, yang diam-diam mampir setiap hari.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "park",
+     "at": [
+      0,
+      9.7
+     ],
+     "ry": "S",
+     "col": "teal",
+     "box": "orange"
+    }
+   ],
+   "people": [
+    {
+     "who": "kakek",
+     "rider": "a",
+     "acts": [
+      [
+       0,
+       "idle",
+       "proud"
+      ]
+     ]
+    },
+    {
+     "who": "operator",
+     "at": "spbu.p2",
+     "dx": 1.0,
+     "acts": [
+      [
+       0,
+       "idle",
+       "surprised"
+      ],
+      [
+       50,
+       "cheer",
+       "happy"
+      ]
+     ]
+    }
+   ],
+   "pumps": [
+    {
+     "n": 2,
+     "at": "pump.2",
+     "rp": 0,
+     "liter": 0,
+     "dur": 60
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "operator",
+      "kakek"
+     ],
+     "size": "MS",
+     "az": -25,
+     "el": 5,
+     "fov": 42,
+     "push": 0.93
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "+0",
+     "src": "hit",
+     "vol": 0.5
+    }
+   ],
+   "fx": [
+    {
+     "kind": "kick",
+     "at": "word:ayah",
+     "a": 1,
+     "z": 0.07
+    }
+   ],
+   "transition": "flash"
+  },
+  {
+   "name": "bangga",
+   "beat": "penjelasan",
+   "text": "Ia hanya ingin melihat anaknya bekerja dengan bangga.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "park",
+     "at": [
+      0,
+      9.7
+     ],
+     "ry": "S",
+     "col": "teal",
+     "box": "orange"
+    }
+   ],
+   "people": [
+    {
+     "who": "kakek",
+     "rider": "a",
+     "acts": [
+      [
+       0,
+       "idle",
+       "proud"
+      ],
+      [
+       50,
+       "present",
+       "proud"
+      ]
+     ]
+    },
+    {
+     "who": "operator",
+     "at": "spbu.p2",
+     "dx": 1.0,
+     "act": "idle",
+     "expr": "happy"
+    }
+   ],
+   "pumps": [
+    {
+     "n": 2,
+     "at": "pump.2",
+     "rp": 0,
+     "liter": 0,
+     "dur": 60
+    }
+   ],
+   "cam": [
+    {
+     "sub": "kakek",
+     "size": "MCU",
+     "az": 20,
+     "el": 3,
+     "fov": 36,
+     "push": 0.93
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "name": "bapak",
+   "beat": "penutup",
+   "text": "Besoknya, Dimas menyapa: selamat pagi, *Bapak*.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "park",
+     "at": [
+      0,
+      9.7
+     ],
+     "ry": "S",
+     "col": "teal",
+     "box": "orange"
+    }
+   ],
+   "people": [
+    {
+     "who": "operator",
+     "at": "spbu.p2",
+     "dx": 1.0,
+     "acts": [
+      [
+       0,
+       "talk",
+       "happy"
+      ],
+      [
+       60,
+       "cheer",
+       "happy"
+      ]
+     ],
+     "talk": true
+    },
+    {
+     "who": "kakek",
+     "rider": "a",
+     "acts": [
+      [
+       0,
+       "idle",
+       "happy"
+      ],
+      [
+       70,
+       "wink",
+       "happy"
+      ]
+     ]
+    }
+   ],
+   "pumps": [
+    {
+     "n": 2,
+     "at": "pump.2",
+     "rp": 0,
+     "liter": 0,
+     "dur": 60
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "operator",
+      "kakek"
+     ],
+     "size": "MS",
+     "az": -20,
+     "el": 5,
+     "fov": 42,
+     "push": 1.06
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "word:bapak",
+     "src": "ding",
+     "vol": 0.4
+    }
+   ],
+   "tod": "golden"
+  }
+ ],
+ "look": "hardcut",
+ "hd": {
+  "strict": true
+ },
+ "output": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "file": "vidssave_com_how_to_make_a_Nepa_hut_720P.mp4",
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration_s": 72.1,
+  "bitrate_kbps": 1782,
+  "has_audio": true,
+  "codec": "h264"
+ },
+ "cuts": {
+  "count": 3,
+  "shot_len_mean_s": 18.02,
+  "median_s": 6.13,
+  "min_s": 1.53,
+  "max_s": 58.3,
+  "cv": 1.31,
+  "under_1s": 0,
+  "1_2s": 2,
+  "2_4s": 0,
+  "4s_plus": 2,
+  "first_5s_cuts": 0,
+  "cuts_per_10s": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   1,
+   0
+  ],
+  "soft_events_thr0.1": 10,
+  "visual_change_events_per_10s": 1.4,
+  "edit_style": "continuous-camera"
+ },
+ "camera": {
+  "shots_by_class": {
+   "object-motion": 4
+  },
+  "seconds_by_class": {
+   "object-motion": 72.1
+  },
+  "moving_share_pct": 0.0,
+  "median_push_zoom_per_s": 0.0,
+  "shake_median": 0.033,
+  "flash_frames": 1,
+  "pattern_first_14": [
+   "object-motion",
+   "object-motion",
+   "object-motion",
+   "object-motion"
+  ],
+  "window_share_pct": {
+   "cut": 4.2,
+   "object-motion": 36.1,
+   "pan-L": 9.7,
+   "pan-R": 6.9,
+   "pull-out": 5.6,
+   "push-in": 12.5,
+   "shake": 4.2,
+   "tilt-down": 12.5,
+   "tilt-up": 8.3
+  },
+  "moving_windows_pct": 55.6
+ },
+ "sharpness": {
+  "lapvar_native_median": 959.2,
+  "lapvar_native_p10": 313.7,
+  "lapvar_at_1080w_median": 156.8,
+  "lapvar_at_1080w_p10": 53.9
+ },
+ "color": {
+  "palette": [
+   {
+    "hex": "#523e24",
+    "share": 0.199
+   },
+   {
+    "hex": "#796342",
+    "share": 0.189
+   },
+   {
+    "hex": "#232318",
+    "share": 0.153
+   },
+   {
+    "hex": "#214614",
+    "share": 0.117
+   },
+   {
+    "hex": "#406522",
+    "share": 0.114
+   },
+   {
+    "hex": "#a78340",
+    "share": 0.1
+   },
+   {
+    "hex": "#9c8e86",
+    "share": 0.085
+   },
+   {
+    "hex": "#e2d8d4",
+    "share": 0.042
+   }
+  ],
+  "mean_saturation": 0.609,
+  "mean_value": 0.428,
+  "luma_contrast_std": 0.183,
+  "warm_share_of_saturated": 0.63,
+  "vignette_corner_to_center": 0.79
+ },
+ "composition_proxy": {
+  "ball_head_detected_pct": 0.6,
+  "head_diameter_pct_width_median": 24.0,
+  "shot_size_share": {
+   "MCU": 100.0
+  },
+  "head_center_x_pct_median": 24.3,
+  "head_center_y_pct_median": 76.5,
+  "head_on_third_line_pct": 0.0
+ },
+ "captions": {
+  "present": true,
+  "line_center_y_pct": 70.8,
+  "letter_height_pct_of_frame": 2.34,
+  "frames_with_caption_pct": 89.8,
+  "caption_changes": 91,
+  "changes_per_s_when_on": 1.4,
+  "on_time_s": 64.8,
+  "sample_text": [
+   "jungle,",
+   "midnight,",
+   "ground",
+   "every",
+   "jungle",
+   "| drive",
+   "floor",
+   "| if “|, | Below, | fh in |",
+   "(|) |) tifaten) 0)",
+   "here ’ “eh"
+  ],
+  "text_rgb": [
+   254,
+   252,
+   253
+  ]
+ },
+ "audio": {
+  "present": true,
+  "lufs": -14.1,
+  "lra_lu": 2.6,
+  "true_peak_dbfs": -0.5,
+  "floor_db_p10": -28.5,
+  "median_db": -17.2,
+  "silence_pct(<-50dB)": 0.1,
+  "onsets_per_min": 68.3,
+  "spectral_centroid_hz": 1480,
+  "voice_band_share": 0.65
+ },
+ "edge": {
+  "edge_ratio_median": 0.424,
+  "edge_ratio_p10": 0.317,
+  "soft_share_pct(<0.6*median)": 1.4
+ }
+}

@@ -1,0 +1,11 @@
+[hook] Petugas SPBU ini hafal nama semua pelanggan, kecuali satu.
+[dimas] Namanya Dimas. Ia menyapa pelanggan satu per satu dengan nama.
+[topi] Tapi ada satu pengendara bertopi hitam yang selalu ia panggil: Pak.
+[tebak] Dimas mencoba menebak: Budi? Andi? Joko? Selalu salah.
+[tertawa] Setiap kali Dimas salah, si topi hitam malah tertawa kecil.
+[pergi] Si topi hitam hanya tersenyum, lalu pergi.
+[insomnia] Berbulan-bulan Dimas penasaran sampai tidak bisa tidur.
+[nak] Suatu pagi, ia akhirnya berkata: Nak, kembaliannya simpan saja.
+[ayah] Ternyata itu ayah Dimas, yang diam-diam mampir setiap hari.
+[bangga] Ia hanya ingin melihat anaknya bekerja dengan bangga.
+[bapak] Besoknya, Dimas menyapa: selamat pagi, Bapak.

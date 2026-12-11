@@ -1,0 +1,160 @@
+{
+ "file": "videoplayback__2_.mp4",
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration_s": 58.73,
+  "bitrate_kbps": 1669,
+  "has_audio": false,
+  "codec": "h264"
+ },
+ "cuts": {
+  "count": 6,
+  "shot_len_mean_s": 8.39,
+  "median_s": 5.6,
+  "min_s": 1.13,
+  "max_s": 20.3,
+  "cv": 0.9,
+  "under_1s": 0,
+  "1_2s": 2,
+  "2_4s": 1,
+  "4s_plus": 4,
+  "first_5s_cuts": 0,
+  "cuts_per_10s": [
+   1,
+   3,
+   0,
+   1,
+   0,
+   1
+  ],
+  "soft_events_thr0.1": 11,
+  "visual_change_events_per_10s": 1.9,
+  "edit_style": "mixed"
+ },
+ "camera": {
+  "shots_by_class": {
+   "object-motion": 4,
+   "pull-out": 1,
+   "push-in": 2
+  },
+  "seconds_by_class": {
+   "object-motion": 49.6,
+   "pull-out": 6.1,
+   "push-in": 2.9
+  },
+  "moving_share_pct": 15.3,
+  "median_push_zoom_per_s": 0.125,
+  "shake_median": 0.017,
+  "flash_frames": 0,
+  "pattern_first_14": [
+   "object-motion",
+   "pull-out",
+   "push-in",
+   "push-in",
+   "object-motion",
+   "object-motion",
+   "object-motion"
+  ],
+  "window_share_pct": {
+   "cut": 10.3,
+   "object-motion": 37.9,
+   "pan-L": 5.2,
+   "pull-out": 25.9,
+   "push-in": 19.0,
+   "tilt-up": 1.7
+  },
+  "moving_windows_pct": 51.7
+ },
+ "sharpness": {
+  "lapvar_native_median": 608.2,
+  "lapvar_native_p10": 267.5,
+  "lapvar_at_1080w_median": 94.3,
+  "lapvar_at_1080w_p10": 42.7
+ },
+ "color": {
+  "palette": [
+   {
+    "hex": "#687d41",
+    "share": 0.168
+   },
+   {
+    "hex": "#74b8ed",
+    "share": 0.159
+   },
+   {
+    "hex": "#92b34c",
+    "share": 0.154
+   },
+   {
+    "hex": "#404d45",
+    "share": 0.14
+   },
+   {
+    "hex": "#9aab96",
+    "share": 0.117
+   },
+   {
+    "hex": "#5b7c9c",
+    "share": 0.099
+   },
+   {
+    "hex": "#d9dfbb",
+    "share": 0.082
+   },
+   {
+    "hex": "#211e26",
+    "share": 0.08
+   }
+  ],
+  "mean_saturation": 0.475,
+  "mean_value": 0.624,
+  "luma_contrast_std": 0.17,
+  "warm_share_of_saturated": 0.14,
+  "vignette_corner_to_center": 0.71
+ },
+ "composition_proxy": {
+  "ball_head_detected_pct": 2.7,
+  "head_diameter_pct_width_median": 10.0,
+  "shot_size_share": {
+   "FS": 75.0,
+   "MS": 25.0
+  },
+  "head_center_x_pct_median": 53.6,
+  "head_center_y_pct_median": 44.7,
+  "head_on_third_line_pct": 100.0
+ },
+ "captions": {
+  "present": true,
+  "line_center_y_pct": 70.3,
+  "letter_height_pct_of_frame": 2.19,
+  "frames_with_caption_pct": 32.0,
+  "caption_changes": 14,
+  "changes_per_s_when_on": 0.74,
+  "on_time_s": 18.8,
+  "sample_text": [
+   "Di tiap",
+   "keel. |",
+   "Jadi begini.",
+   "itu adalah",
+   "Petak kecil",
+   "di sekelilingnya",
+   "7 Sa set | PleeIO | |",
+   "‘ Pies: i i OE pDe! mo : a -"
+  ],
+  "text_rgb": [
+   254,
+   255,
+   254
+  ]
+ },
+ "audio": {
+  "present": false
+ },
+ "edge": {
+  "edge_ratio_median": 0.417,
+  "edge_ratio_p10": 0.353,
+  "soft_share_pct(<0.6*median)": 0.0
+ }
+}

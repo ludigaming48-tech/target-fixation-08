@@ -1,0 +1,157 @@
+{
+ "file": "videoplayback__1___1_.mp4",
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration_s": 65.17,
+  "bitrate_kbps": 1581,
+  "has_audio": false,
+  "codec": "h264"
+ },
+ "cuts": {
+  "count": 1,
+  "shot_len_mean_s": 32.59,
+  "median_s": 32.59,
+  "min_s": 21.14,
+  "max_s": 44.03,
+  "cv": 0.35,
+  "under_1s": 0,
+  "1_2s": 0,
+  "2_4s": 0,
+  "4s_plus": 2,
+  "first_5s_cuts": 0,
+  "cuts_per_10s": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "soft_events_thr0.1": 8,
+  "visual_change_events_per_10s": 1.2,
+  "edit_style": "continuous-camera"
+ },
+ "camera": {
+  "shots_by_class": {
+   "object-motion": 2
+  },
+  "seconds_by_class": {
+   "object-motion": 65.1
+  },
+  "moving_share_pct": 0.0,
+  "median_push_zoom_per_s": 0.0,
+  "shake_median": 0.064,
+  "flash_frames": 1,
+  "pattern_first_14": [
+   "object-motion",
+   "object-motion"
+  ],
+  "window_share_pct": {
+   "cut": 1.5,
+   "object-motion": 16.9,
+   "pan-L": 10.8,
+   "pull-out": 15.4,
+   "push-in": 41.5,
+   "shake": 6.2,
+   "tilt-down": 3.1,
+   "tilt-up": 4.6
+  },
+  "moving_windows_pct": 75.4
+ },
+ "sharpness": {
+  "lapvar_native_median": 854.5,
+  "lapvar_native_p10": 350.7,
+  "lapvar_at_1080w_median": 133.8,
+  "lapvar_at_1080w_p10": 55.0
+ },
+ "color": {
+  "palette": [
+   {
+    "hex": "#4d2a35",
+    "share": 0.232
+   },
+   {
+    "hex": "#8b6161",
+    "share": 0.219
+   },
+   {
+    "hex": "#a9a6be",
+    "share": 0.145
+   },
+   {
+    "hex": "#5b81d2",
+    "share": 0.099
+   },
+   {
+    "hex": "#e28e4d",
+    "share": 0.093
+   },
+   {
+    "hex": "#c4492e",
+    "share": 0.081
+   },
+   {
+    "hex": "#e9d8ce",
+    "share": 0.073
+   },
+   {
+    "hex": "#3e388e",
+    "share": 0.057
+   }
+  ],
+  "mean_saturation": 0.485,
+  "mean_value": 0.643,
+  "luma_contrast_std": 0.2,
+  "warm_share_of_saturated": 0.6,
+  "vignette_corner_to_center": 0.87
+ },
+ "composition_proxy": {
+  "ball_head_detected_pct": 4.9,
+  "head_diameter_pct_width_median": 12.0,
+  "shot_size_share": {
+   "FS": 50.0,
+   "MCU": 12.5,
+   "MS": 37.5
+  },
+  "head_center_x_pct_median": 83.7,
+  "head_center_y_pct_median": 44.5,
+  "head_on_third_line_pct": 0.0
+ },
+ "captions": {
+  "present": true,
+  "line_center_y_pct": 70.6,
+  "letter_height_pct_of_frame": 2.03,
+  "frames_with_caption_pct": 98.5,
+  "caption_changes": 115,
+  "changes_per_s_when_on": 1.79,
+  "on_time_s": 64.2,
+  "sample_text": [
+   "| | into a | a",
+   "racing",
+   "finishes",
+   "| country's",
+   "| on the job. .",
+   "wide - 7",
+   "7 | my railroad. |",
+   "across",
+   "his go",
+   ". aa gap."
+  ],
+  "text_rgb": [
+   255,
+   255,
+   255
+  ]
+ },
+ "audio": {
+  "present": false
+ },
+ "edge": {
+  "edge_ratio_median": 0.388,
+  "edge_ratio_p10": 0.321,
+  "soft_share_pct(<0.6*median)": 3.1
+ }
+}

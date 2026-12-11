@@ -1,0 +1,11 @@
+[hook] Makin ditatap, makin nabrak.
+[setup] Jalan ini lurus, sepi, dan di ujung tikungannya berdiri satu tiang sendirian. Satu-satunya benda di sepanjang jalan. Tidak ada rumah, tidak ada pohon, tidak ada apa-apa.
+[mengejek] Tikungan kosong begini, masa ada yang nabrak tiang? kata Pak Darma, instruktur paling galak di lapangan ini.
+[rambu] Bimo, muridnya, pasang rambu raksasa: JANGAN LIHAT TIANG.
+[papan] Di bawahnya papan: tujuh hari tanpa tabrakan. Bimo yakin rambu sebesar itu tidak mungkin dilewatkan mata.
+[montase] Seminggu kemudian, tiga motor sudah menabrak tiang yang sama. Satu demi satu, persis di titik yang sama. Papan itu berubah: tujuh jadi nol.
+[tabrakan] Pak Darma turun tangan. Dua puluh empat kilometer per jam, dua tangan di stang, mata lurus ke depan, dan tetap saja, bruk, menabrak tiang.
+[tunggul] Tiang ditebang sampai tinggal tunggul. Seminggu kemudian, tunggul itu pun ditabrak lagi.
+[mekanisme] Ini namanya target fixation. Setelah jalan kosong bermil-mil, mata kita mengunci ke satu-satunya benda yang menonjol. Cukup dua detik mata terkunci, tangan ikut membelokkan stang ke arah yang ditatap. Otak kita mengira mata sedang menghindar, padahal mata sedang memandu tangan.
+[pov] Mata mengunci, tangan mengikuti. Makin keras kau menatap tiang itu, makin lurus motormu menuju tiang itu. Bukan remnya yang gagal, bukan jalannya yang licin.
+[penutup] Jadi kalau ada tiang di tikungan, lihat jalannya, bukan tiangnya.

@@ -1,0 +1,187 @@
+{
+ "file": "vidssave_com_Why_Warships_Were_Painted_Like_Zebras_720P.mp4",
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration_s": 64.83,
+  "bitrate_kbps": 1185,
+  "has_audio": true,
+  "codec": "h264"
+ },
+ "cuts": {
+  "count": 20,
+  "shot_len_mean_s": 3.09,
+  "median_s": 1.8,
+  "min_s": 0.03,
+  "max_s": 23.43,
+  "cv": 1.6,
+  "under_1s": 6,
+  "1_2s": 7,
+  "2_4s": 5,
+  "4s_plus": 3,
+  "first_5s_cuts": 2,
+  "cuts_per_10s": [
+   3,
+   0,
+   0,
+   2,
+   5,
+   9,
+   1
+  ],
+  "soft_events_thr0.1": 35,
+  "visual_change_events_per_10s": 5.4,
+  "edit_style": "hard-cut"
+ },
+ "camera": {
+  "shots_by_class": {
+   "flash-cut": 4,
+   "push-in": 2,
+   "object-motion": 9,
+   "pull-out": 5,
+   "pan-R": 1
+  },
+  "seconds_by_class": {
+   "flash-cut": 0.7,
+   "push-in": 6.7,
+   "object-motion": 19.6,
+   "pull-out": 35.8,
+   "pan-R": 1.8
+  },
+  "moving_share_pct": 68.3,
+  "median_push_zoom_per_s": 0.079,
+  "shake_median": 0.048,
+  "flash_frames": 0,
+  "pattern_first_14": [
+   "flash-cut",
+   "push-in",
+   "object-motion",
+   "pull-out",
+   "pull-out",
+   "object-motion",
+   "object-motion",
+   "object-motion",
+   "pull-out",
+   "pan-R",
+   "push-in",
+   "object-motion",
+   "flash-cut",
+   "pull-out"
+  ],
+  "window_share_pct": {
+   "cut": 26.6,
+   "object-motion": 17.2,
+   "pan-L": 6.2,
+   "pan-R": 7.8,
+   "pull-out": 17.2,
+   "push-in": 17.2,
+   "shake": 1.6,
+   "tilt-down": 3.1,
+   "tilt-up": 1.6,
+   "whip": 1.6
+  },
+  "moving_windows_pct": 54.7
+ },
+ "sharpness": {
+  "lapvar_native_median": 504.7,
+  "lapvar_native_p10": 236.7,
+  "lapvar_at_1080w_median": 78.4,
+  "lapvar_at_1080w_p10": 38.5
+ },
+ "color": {
+  "palette": [
+   {
+    "hex": "#a39b90",
+    "share": 0.186
+   },
+   {
+    "hex": "#201717",
+    "share": 0.175
+   },
+   {
+    "hex": "#4b352a",
+    "share": 0.165
+   },
+   {
+    "hex": "#93bfd5",
+    "share": 0.119
+   },
+   {
+    "hex": "#546172",
+    "share": 0.109
+   },
+   {
+    "hex": "#ede4d4",
+    "share": 0.101
+   },
+   {
+    "hex": "#ac6540",
+    "share": 0.077
+   },
+   {
+    "hex": "#508dc5",
+    "share": 0.069
+   }
+  ],
+  "mean_saturation": 0.402,
+  "mean_value": 0.549,
+  "luma_contrast_std": 0.224,
+  "warm_share_of_saturated": 0.62,
+  "vignette_corner_to_center": 0.8
+ },
+ "composition_proxy": {
+  "ball_head_detected_pct": 3.7,
+  "head_diameter_pct_width_median": 7.3,
+  "shot_size_share": {
+   "FS": 83.3,
+   "MS": 16.7
+  },
+  "head_center_x_pct_median": 53.3,
+  "head_center_y_pct_median": 46.9,
+  "head_on_third_line_pct": 83.3
+ },
+ "captions": {
+  "present": true,
+  "line_center_y_pct": 66.6,
+  "letter_height_pct_of_frame": 2.5,
+  "frames_with_caption_pct": 95.4,
+  "caption_changes": 193,
+  "changes_per_s_when_on": 3.12,
+  "on_time_s": 61.8,
+  "sample_text": [
+   "- “wacsue i",
+   "a, Sieur om",
+   ": CuEMARINES |",
+   ": Mount y |",
+   "| canting’ f |",
+   "Muy JUST |",
+   "oere | | |",
+   "} id ore way. a",
+   "FRONT -_ ‘",
+   "ee eum -"
+  ],
+  "text_rgb": [
+   255,
+   251,
+   247
+  ]
+ },
+ "audio": {
+  "present": true,
+  "lufs": -13.9,
+  "lra_lu": 3.0,
+  "true_peak_dbfs": 0.3,
+  "floor_db_p10": -25.8,
+  "median_db": -16.6,
+  "silence_pct(<-50dB)": 0.2,
+  "onsets_per_min": 97.2,
+  "spectral_centroid_hz": 1309,
+  "voice_band_share": 0.58
+ },
+ "edge": {
+  "edge_ratio_median": 0.406,
+  "edge_ratio_p10": 0.332,
+  "soft_share_pct(<0.6*median)": 0.0
+ }
+}

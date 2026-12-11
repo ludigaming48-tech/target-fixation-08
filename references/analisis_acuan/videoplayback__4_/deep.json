@@ -1,0 +1,176 @@
+{
+ "file": "videoplayback__4_.mp4",
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration_s": 59.47,
+  "bitrate_kbps": 1033,
+  "has_audio": false,
+  "codec": "h264"
+ },
+ "cuts": {
+  "count": 23,
+  "shot_len_mean_s": 2.48,
+  "median_s": 1.85,
+  "min_s": 1.07,
+  "max_s": 11.5,
+  "cv": 0.82,
+  "under_1s": 0,
+  "1_2s": 13,
+  "2_4s": 10,
+  "4s_plus": 1,
+  "first_5s_cuts": 0,
+  "cuts_per_10s": [
+   0,
+   4,
+   4,
+   7,
+   4,
+   4
+  ],
+  "soft_events_thr0.1": 28,
+  "visual_change_events_per_10s": 4.7,
+  "edit_style": "hard-cut"
+ },
+ "camera": {
+  "shots_by_class": {
+   "object-motion": 5,
+   "pan-R": 2,
+   "push-in": 11,
+   "pan-L": 1,
+   "pull-out": 4,
+   "tilt-up": 1
+  },
+  "seconds_by_class": {
+   "object-motion": 20.7,
+   "pan-R": 4.6,
+   "push-in": 21.6,
+   "pan-L": 1.2,
+   "pull-out": 7.6,
+   "tilt-up": 3.9
+  },
+  "moving_share_pct": 65.4,
+  "median_push_zoom_per_s": 0.153,
+  "shake_median": 0.028,
+  "flash_frames": 1,
+  "pattern_first_14": [
+   "object-motion",
+   "object-motion",
+   "pan-R",
+   "push-in",
+   "push-in",
+   "push-in",
+   "push-in",
+   "pan-R",
+   "push-in",
+   "push-in",
+   "push-in",
+   "pan-L",
+   "push-in",
+   "push-in"
+  ],
+  "window_share_pct": {
+   "cut": 39.0,
+   "object-motion": 11.9,
+   "pan-L": 5.1,
+   "pan-R": 5.1,
+   "pull-out": 11.9,
+   "push-in": 22.0,
+   "tilt-up": 5.1
+  },
+  "moving_windows_pct": 49.2
+ },
+ "sharpness": {
+  "lapvar_native_median": 568.1,
+  "lapvar_native_p10": 273.3,
+  "lapvar_at_1080w_median": 87.6,
+  "lapvar_at_1080w_p10": 41.3
+ },
+ "color": {
+  "palette": [
+   {
+    "hex": "#3f2b23",
+    "share": 0.173
+   },
+   {
+    "hex": "#845e3b",
+    "share": 0.171
+   },
+   {
+    "hex": "#5f3f29",
+    "share": 0.165
+   },
+   {
+    "hex": "#a27f5c",
+    "share": 0.139
+   },
+   {
+    "hex": "#1b151f",
+    "share": 0.126
+   },
+   {
+    "hex": "#d6a56a",
+    "share": 0.097
+   },
+   {
+    "hex": "#625561",
+    "share": 0.079
+   },
+   {
+    "hex": "#d6dad7",
+    "share": 0.05
+   }
+  ],
+  "mean_saturation": 0.514,
+  "mean_value": 0.465,
+  "luma_contrast_std": 0.214,
+  "warm_share_of_saturated": 0.86,
+  "vignette_corner_to_center": 0.87
+ },
+ "composition_proxy": {
+  "ball_head_detected_pct": 4.0,
+  "head_diameter_pct_width_median": 8.6,
+  "shot_size_share": {
+   "FS": 83.3,
+   "MS": 16.7
+  },
+  "head_center_x_pct_median": 28.5,
+  "head_center_y_pct_median": 61.1,
+  "head_on_third_line_pct": 66.7
+ },
+ "captions": {
+  "present": true,
+  "line_center_y_pct": 70.7,
+  "letter_height_pct_of_frame": 2.03,
+  "frames_with_caption_pct": 95.6,
+  "caption_changes": 113,
+  "changes_per_s_when_on": 1.99,
+  "on_time_s": 56.8,
+  "sample_text": [
+   "| castle",
+   "on purpose",
+   "too tall.",
+   "\\ stone.",
+   "“a fortress",
+   "$0 tight",
+   "The king",
+   "sunrise —",
+   "court laug he",
+   "Tower. |"
+  ],
+  "text_rgb": [
+   255,
+   255,
+   255
+  ]
+ },
+ "audio": {
+  "present": false
+ },
+ "edge": {
+  "edge_ratio_median": 0.437,
+  "edge_ratio_p10": 0.328,
+  "soft_share_pct(<0.6*median)": 3.4
+ }
+}

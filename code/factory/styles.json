@@ -1,0 +1,38 @@
+{
+  "note": "Narration styles. A spec picks one (\"style\") and labels every shot with a \"beat\" from that style, in order. The linter enforces the skeleton so ten episodes do not become the same episode ten times.",
+  "bongkar": {
+    "name": "Bongkar (kecurangan atau kebenaran yang tersembunyi)",
+    "beats": ["klaim", "tokoh", "korban", "bukti", "penyelidik", "penyebab", "penjelasan", "callback"],
+    "optional": ["bukti"], "needs_facts": false,
+    "hook": "klaim yang terdengar mustahil; penjelasan mekanisme datang SETELAH benda penyebab ditemukan",
+    "avoid": "meniru referensi SPBU: ganti pelaku, benda penyebab, dan twist"
+  },
+  "hangat": {
+    "name": "Hangat (salah paham yang berujung manis)",
+    "beats": ["hook", "tokoh", "keluhan", "usaha", "kejutan", "penjelasan", "penutup"],
+    "optional": [], "needs_facts": false,
+    "hook": "kontras: tampak buruk, tapi ada alasan baik (\"tapi tidak ada yang tega ...\")",
+    "avoid": "moral yang diucapkan langsung; biarkan gambar yang menunjukkan kebaikannya"
+  },
+  "sejarah": {
+    "name": "Sejarah singkat (penjelas fakta nyata)",
+    "beats": ["hook", "masalah", "tokoh", "rintangan", "terobosan", "dampak", "twist"],
+    "optional": ["tokoh"], "needs_facts": true,
+    "hook": "satu fakta yang mengejutkan dan benar; angka/tahun hanya yang bersumber",
+    "avoid": "klaim tanpa sumber; kata 'konon' sebagai pengganti riset"
+  },
+  "komedi": {
+    "name": "Komedi eskalasi",
+    "beats": ["hook", "setup", "eskalasi1", "eskalasi2", "eskalasi3", "ledakan", "tag"],
+    "optional": ["eskalasi3"], "needs_facts": false,
+    "hook": "premis kecil yang absurd; tiap eskalasi lebih besar dari sebelumnya (aturan tiga)",
+    "avoid": "menjelaskan lelucon; tag harus pendek (satu kalimat)"
+  },
+  "misteri": {
+    "name": "Misteri kecil sehari-hari",
+    "beats": ["hook", "keanehan", "saksi", "penyelidikan", "petunjuk", "jawaban", "penutup"],
+    "optional": ["saksi"], "needs_facts": false,
+    "hook": "fenomena sehari-hari yang janggal dan bisa dibayangkan siapa saja",
+    "avoid": "jawaban yang tidak pernah diberi petunjuk di gambar sebelumnya (adil pada penonton)"
+  }
+}

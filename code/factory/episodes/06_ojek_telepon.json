@@ -1,0 +1,861 @@
+{
+ "id": "06_ojek_telepon",
+ "title": "Dulu ojek online artinya menelepon",
+ "lang": "id",
+ "profile": "id-viral",
+ "style": "sejarah",
+ "theme": "kampung",
+ "fiction": false,
+ "claims": [
+  {
+   "text": "Gojek dimulai sebagai call center ojek dengan 20 pengemudi (2010).",
+   "source": "https://inet.detik.com/cyberlife/d-4635293/gojek-ganti-logo-awal-berdirinya-bikin-melongo"
+  },
+  {
+   "text": "Pemesan menelepon, CS menutup telepon, lalu menelepon pengemudi satu per satu sampai ada yang menerima; kalau beruntung pengemudi datang dalam 15 menit.",
+   "source": "https://inet.detik.com/cyberlife/d-4634984/gojek-di-masa-lalu-kantor-sempit-investor-pelit"
+  },
+  {
+   "text": "Nadiem, pengguna setia ojek, melihat pengemudi banyak menunggu penumpang sementara penumpang membuang waktu mencari ojek.",
+   "source": "https://en.wikipedia.org/wiki/Gojek"
+  },
+  {
+   "text": "Aplikasi Gojek diluncurkan pada Januari 2015.",
+   "source": "https://en.wikipedia.org/wiki/Gojek"
+  },
+  {
+   "text": "Mitra pengemudi Gojek lebih dari 2 juta (data 2019).",
+   "source": "https://inet.detik.com/cyberlife/d-4635293/gojek-ganti-logo-awal-berdirinya-bikin-melongo"
+  },
+  {
+   "text": "Kantor pertama Gojek berukuran sekitar 5 x 7 meter.",
+   "source": "https://inet.detik.com/cyberlife/d-4634984/gojek-di-masa-lalu-kantor-sempit-investor-pelit"
+  }
+ ],
+ "world": {
+  "warung": "CALL CENTER OJEK",
+  "bengkel": "PANGKALAN OJEK",
+  "bengkelBg": "#2a5f9a"
+ },
+ "props": {
+  "papan": {
+   "at": [
+    -24,
+    2.45,
+    1.75
+   ],
+   "r": 1.1
+  }
+ },
+ "shots": [
+  {
+   "name": "hook",
+   "beat": "hook",
+   "text": "Dulu, memesan ojek online berarti menelepon dan *berdoa*.",
+   "people": [
+    {
+     "who": "pelanggan",
+     "at": "road.kerb0",
+     "acts": [
+      [
+       0,
+       "think",
+       "worried"
+      ],
+      [
+       60,
+       "shrug",
+       "worried"
+      ]
+     ],
+     "gaze": "cam"
+    }
+   ],
+   "cam": [
+    {
+     "sub": "pelanggan",
+     "size": "MS",
+     "az": -20,
+     "el": 4,
+     "fov": 40,
+     "push": 1.06
+    }
+   ]
+  },
+  {
+   "name": "pangkalan",
+   "beat": "masalah",
+   "text": "Ojek pangkalan menunggu penumpang, sementara penumpang sibuk mencari ojek.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "park",
+     "at": [
+      1.6,
+      14.6
+     ],
+     "ry": "W",
+     "col": "rust"
+    }
+   ],
+   "people": [
+    {
+     "who": "koordinator",
+     "rider": "a",
+     "acts": [
+      [
+       0,
+       "idle",
+       "tired"
+      ]
+     ]
+    },
+    {
+     "who": "pelanggan",
+     "at": "road.kerbL",
+     "path": [
+      [
+       0,
+       -5,
+       13.3
+      ],
+      [
+       130,
+       4,
+       13.3
+      ]
+     ],
+     "act": "walk",
+     "expr": "worried"
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "koordinator",
+      "pelanggan"
+     ],
+     "size": "FS",
+     "az": -40,
+     "el": 6,
+     "fov": 46,
+     "move": "dolly",
+     "dur": 1.2,
+     "lead": 0.2
+    },
+    {
+     "sub": "pelanggan",
+     "size": "MS",
+     "az": -20,
+     "el": 4,
+     "fov": 40,
+     "at": "word:sibuk",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.7
+    }
+   ],
+   "transition": "whip",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "+0",
+     "src": "pop",
+     "vol": 0.45
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "ILUSTRASI",
+     "at": "+0",
+     "dur": 2.6,
+     "pos": "tl"
+    }
+   ]
+  },
+  {
+   "name": "kesal",
+   "beat": "masalah",
+   "text": "Nadiem sendiri sering naik ojek dan kesal melihat waktu terbuang.",
+   "people": [
+    {
+     "who": "pelanggan",
+     "at": "road.kerbR",
+     "acts": [
+      [
+       0,
+       "idle",
+       "tired"
+      ],
+      [
+       50,
+       "tired",
+       "angry"
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "sub": "pelanggan",
+     "size": "MCU",
+     "az": 15,
+     "el": 3,
+     "fov": 36,
+     "push": 1.06
+    },
+    {
+     "sub": "pelanggan",
+     "size": "CU",
+     "az": -10,
+     "el": 2,
+     "fov": 30,
+     "at": "word:terbuang",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.6
+    }
+   ],
+   "transition": "whip",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "whoosh",
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "name": "callcenter",
+   "beat": "tokoh",
+   "text": "Nadiem Makarim lalu membuka call center kecil dengan *dua puluh pengemudi*.",
+   "people": [
+    {
+     "who": "koordinator",
+     "at": "warung.C",
+     "act": "talk",
+     "expr": "happy",
+     "talk": true
+    },
+    {
+     "who": "rudi",
+     "at": "warung.L",
+     "act": "bounce",
+     "expr": "happy"
+    },
+    {
+     "who": "montir",
+     "at": "warung.R",
+     "act": "flex",
+     "expr": "neutral"
+    },
+    {
+     "who": "kakek",
+     "at": "warung.back2",
+     "act": "present",
+     "expr": "happy"
+    },
+    {
+     "who": "penjual",
+     "at": "warung.back",
+     "act": "wave",
+     "expr": "happy"
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "rudi",
+      "koordinator",
+      "montir"
+     ],
+     "size": "MS",
+     "az": 0,
+     "el": 5,
+     "fov": 44
+    },
+    {
+     "sub": "prop:papan",
+     "size": "CU",
+     "az": 0,
+     "el": -4,
+     "fov": 34,
+     "at": "word:kecil",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.6
+    }
+   ],
+   "transition": "whip",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "word:dua",
+     "src": "pop",
+     "vol": 0.45
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "counter",
+     "text": "20 PENGEMUDI",
+     "at": "word:dua",
+     "dur": 2.4,
+     "pos": "mid",
+     "sub": "CALL CENTER KECIL"
+    }
+   ]
+  },
+  {
+   "name": "telepon",
+   "beat": "rintangan",
+   "text": "Pemesan menelepon, operator bilang tunggu sebentar, lalu menghubungi pengemudi satu per satu.",
+   "people": [
+    {
+     "who": "koordinator",
+     "at": "warung.C",
+     "acts": [
+      [
+       0,
+       "talk",
+       "tired"
+      ],
+      [
+       80,
+       "point",
+       "tired"
+      ]
+     ],
+     "talk": true
+    },
+    {
+     "who": "rudi",
+     "at": "warung.L",
+     "act": "idle",
+     "expr": "neutral"
+    },
+    {
+     "who": "montir",
+     "at": "warung.R",
+     "act": "slump",
+     "expr": "tired"
+    }
+   ],
+   "cam": [
+    {
+     "sub": "koordinator",
+     "size": "MCU",
+     "az": -15,
+     "el": 3,
+     "fov": 38,
+     "push": 1.05
+    },
+    {
+     "sub": "rudi",
+     "size": "CU",
+     "az": 20,
+     "el": 3,
+     "fov": 32,
+     "at": "word:satu",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.7
+    }
+   ],
+   "transition": "whip",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "whoosh",
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "name": "lima_belas",
+   "beat": "rintangan",
+   "text": "Kalau beruntung, ojeknya tiba dalam *lima belas menit*.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "ride",
+     "path": [
+      [
+       0,
+       -14,
+       14.6
+      ],
+      [
+       120,
+       -2,
+       14.6
+      ]
+     ],
+     "col": "cyan",
+     "box": "orange"
+    }
+   ],
+   "people": [
+    {
+     "who": "pelanggan",
+     "at": "road.kerbL",
+     "act": "tired",
+     "expr": "angry"
+    },
+    {
+     "who": "rudi",
+     "rider": "a",
+     "expr": "happy"
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "pelanggan",
+      "rudi"
+     ],
+     "size": "FS",
+     "az": -35,
+     "el": 6,
+     "fov": 46
+    }
+   ],
+   "transition": "whip",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "word:lima",
+     "src": "pop",
+     "vol": 0.45
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "counter",
+     "text": "15 MENIT",
+     "at": "word:lima",
+     "dur": 2.2,
+     "pos": "mid",
+     "sub": "KALAU BERUNTUNG"
+    }
+   ]
+  },
+  {
+   "name": "aplikasi",
+   "beat": "terobosan",
+   "text": "Aplikasinya baru meluncur pada *Januari 2015*.",
+   "people": [
+    {
+     "who": "pelanggan",
+     "at": "road.kerb0",
+     "act": "cheer",
+     "expr": "happy"
+    },
+    {
+     "who": "rudi",
+     "at": "road.kerbR",
+     "act": "cheer",
+     "expr": "happy"
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "pelanggan",
+      "rudi"
+     ],
+     "size": "MS",
+     "az": 0,
+     "el": 5,
+     "fov": 42,
+     "push": 1.06
+    },
+    {
+     "sub": "rudi",
+     "size": "CU",
+     "az": 15,
+     "el": 3,
+     "fov": 32,
+     "at": "word:2015",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.7
+    }
+   ],
+   "transition": "flash",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "word:januari",
+     "src": "pop",
+     "vol": 0.45
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "callout",
+     "text": "JANUARI 2015",
+     "at": "word:januari",
+     "dur": 2.2,
+     "pos": "mid"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "kick",
+     "at": "word:meluncur",
+     "a": 1,
+     "z": 0.07
+    }
+   ]
+  },
+  {
+   "name": "ketuk",
+   "beat": "dampak",
+   "text": "Sekarang, cukup satu ketukan di layar ponsel.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "ride",
+     "path": [
+      [
+       0,
+       -8,
+       14.6
+      ],
+      [
+       60,
+       -0.5,
+       14.6
+      ]
+     ],
+     "col": "cyan",
+     "box": "orange"
+    }
+   ],
+   "people": [
+    {
+     "who": "pelanggan",
+     "at": "road.kerb0",
+     "acts": [
+      [
+       0,
+       "point",
+       "happy"
+      ]
+     ],
+     "gaze": "cam"
+    },
+    {
+     "who": "rudi",
+     "rider": "a",
+     "expr": "happy"
+    }
+   ],
+   "cam": [
+    {
+     "sub": "pelanggan",
+     "size": "MCU",
+     "az": -15,
+     "el": 3,
+     "fov": 36
+    },
+    {
+     "sub": "rudi",
+     "size": "FS",
+     "az": -35,
+     "el": 6,
+     "fov": 44,
+     "at": "word:ketukan",
+     "move": "arc",
+     "lead": 0.3,
+     "dur": 0.7
+    }
+   ],
+   "transition": "whip",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "whoosh",
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "name": "dua_juta",
+   "beat": "dampak",
+   "text": "Pada 2019, mitra pengemudinya sudah lebih dari *dua juta*.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "ride",
+     "path": [
+      [
+       0,
+       -18,
+       14.6
+      ],
+      [
+       110,
+       16,
+       14.6
+      ]
+     ],
+     "col": "cyan",
+     "box": "orange"
+    },
+    {
+     "id": "b",
+     "kind": "ride",
+     "path": [
+      [
+       0,
+       -24,
+       18
+      ],
+      [
+       110,
+       14,
+       18
+      ]
+     ],
+     "col": "orange",
+     "box": "cyan"
+    },
+    {
+     "id": "c",
+     "kind": "ride",
+     "path": [
+      [
+       0,
+       -30,
+       14.6
+      ],
+      [
+       110,
+       4,
+       14.6
+      ]
+     ],
+     "col": "rust",
+     "box": "orange"
+    }
+   ],
+   "people": [
+    {
+     "who": "rudi",
+     "rider": "a",
+     "expr": "happy"
+    },
+    {
+     "who": "koordinator",
+     "rider": "b",
+     "expr": "happy"
+    },
+    {
+     "who": "montir",
+     "rider": "c",
+     "expr": "happy"
+    }
+   ],
+   "cam": [
+    {
+     "sub": "rudi",
+     "size": "FS",
+     "az": -55,
+     "el": 6,
+     "fov": 48,
+     "move": "dolly",
+     "dur": 1.2,
+     "lead": 0.2,
+     "push": 0.93
+    }
+   ],
+   "transition": "whip",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "word:dua",
+     "src": "pop",
+     "vol": 0.45
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "counter",
+     "text": ">2 JUTA",
+     "at": "word:dua",
+     "dur": 2.4,
+     "pos": "mid",
+     "sub": "MITRA PENGEMUDI (2019)"
+    }
+   ]
+  },
+  {
+   "name": "lima_tujuh",
+   "beat": "twist",
+   "text": "Kantor pertama Gojek hanya seluas *lima kali tujuh meter*.",
+   "people": [
+    {
+     "who": "koordinator",
+     "at": "warung.C",
+     "act": "cheer",
+     "expr": "happy"
+    },
+    {
+     "who": "rudi",
+     "at": "warung.L",
+     "act": "cheer",
+     "expr": "happy"
+    },
+    {
+     "who": "montir",
+     "at": "warung.R",
+     "act": "flex",
+     "expr": "neutral"
+    },
+    {
+     "who": "kakek",
+     "at": "warung.back2",
+     "act": "present",
+     "expr": "happy"
+    },
+    {
+     "who": "penjual",
+     "at": "warung.back",
+     "act": "wave",
+     "expr": "happy"
+    }
+   ],
+   "cam": [
+    {
+     "sub": [
+      "rudi",
+      "koordinator",
+      "montir",
+      "kakek"
+     ],
+     "size": "FS",
+     "az": 0,
+     "el": 6,
+     "fov": 48,
+     "move": "dolly",
+     "dur": 1.2,
+     "lead": 0.2,
+     "push": 0.93
+    }
+   ],
+   "transition": "whip",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "word:lima",
+     "src": "pop",
+     "vol": 0.45
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "counter",
+     "text": "5 × 7 M",
+     "at": "word:lima",
+     "dur": 2.4,
+     "pos": "mid",
+     "sub": "KANTOR PERTAMA"
+    }
+   ]
+  },
+  {
+   "name": "doa",
+   "beat": "twist",
+   "text": "Sekarang tidak ada lagi yang perlu *berdoa*.",
+   "cars": [
+    {
+     "id": "a",
+     "kind": "park",
+     "at": "road.C",
+     "ry": "S",
+     "col": "cyan",
+     "box": "orange"
+    }
+   ],
+   "people": [
+    {
+     "who": "rudi",
+     "rider": "a",
+     "acts": [
+      [
+       0,
+       "idle",
+       "happy"
+      ],
+      [
+       60,
+       "wink",
+       "smug"
+      ]
+     ],
+     "gaze": "cam"
+    }
+   ],
+   "cam": [
+    {
+     "sub": "rudi",
+     "size": "MCU",
+     "az": 10,
+     "el": 3,
+     "fov": 36,
+     "push": 1.08
+    }
+   ],
+   "transition": "whip",
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "word:berdoa",
+     "src": "ding",
+     "vol": 0.4
+    }
+   ],
+   "tod": "golden"
+  }
+ ],
+ "look": "continuous",
+ "hd": {
+  "strict": true
+ },
+ "output": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ }
+}

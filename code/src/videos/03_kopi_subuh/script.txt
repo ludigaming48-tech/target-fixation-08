@@ -1,0 +1,11 @@
+[hook] Warung kopi ini selalu kehabisan kopi sebelum jam tujuh pagi.
+[suspect] Bu Ratna curiga ada yang mencuri kopinya setiap malam.
+[montir] Montir bengkel sebelah menawarkan diri berjaga semalaman.
+[stakeout] Subuh, mereka mengintip dari balik tiang warung.
+[arrive] Rudi dan teman-temannya datang, lalu minum kopi dengan tenang.
+[reveal] Ternyata para langganan diam-diam membayar kopi untuk mereka.
+[gantung] Kata kakek, itu namanya kopi gantung.
+[soften] Bu Ratna tidak jadi marah, malah menambah satu teko.
+[papan] Bu Ratna lalu menulis di papan: hari ini, kopi gantung tersedia.
+[tomorrow] Besoknya kopi habis jam enam, dan warungnya penuh tawa.
+[end] Sejak itu, kata habis di warung itu artinya kabar baik.
